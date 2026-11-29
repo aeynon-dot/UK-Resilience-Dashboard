@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-11-28T23:54:52.168081+00:00",
+  "updated_at": "2026-11-29T05:17:02.246030+00:00",
   "uk_weather": {
-    "summary": "National forecast available",
+    "summary": "Frequent showers, heaviest across western and northwestern areas, with a chance of thunder and hail near coasts. Eastern areas stay largely dry after early rain and fog clear. Winds generally moderate, with temperatures close to average for late November.",
     "source": "Met Office UK national forecast",
     "url": "https://weather.metoffice.gov.uk/forecast/uk"
   },
@@ -1006,8 +1006,52 @@
       ]
     },
     "usgs_earthquakes": {
-      "count": 10,
+      "count": 12,
       "items": [
+        {
+          "id": "us6000ue97",
+          "magnitude": 5,
+          "place": "36 km WNW of Naha, Japan",
+          "time": 1795925831625,
+          "updated": 1795927091040,
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue97",
+          "longitude": 127.3433,
+          "latitude": 26.3381,
+          "depth_km": 38.294
+        },
+        {
+          "id": "us6000ue96",
+          "magnitude": 5.1,
+          "place": "78 km SSW of Lakatoro, Vanuatu",
+          "time": 1795925650013,
+          "updated": 1795926558040,
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue96",
+          "longitude": 167.1811,
+          "latitude": -16.7684,
+          "depth_km": 10
+        },
+        {
+          "id": "us6000ue8s",
+          "magnitude": 5.1,
+          "place": "182 km N of Hicks Bay, New Zealand",
+          "time": 1795919279301,
+          "updated": 1795920265040,
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue8s",
+          "longitude": 178.4101,
+          "latitude": -35.9585,
+          "depth_km": 10
+        },
+        {
+          "id": "us6000ue8i",
+          "magnitude": 5.4,
+          "place": "170 km NW of Tobelo, Indonesia",
+          "time": 1795915850463,
+          "updated": 1795923393221,
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue8i",
+          "longitude": 126.851,
+          "latitude": 2.734,
+          "depth_km": 35
+        },
         {
           "id": "us6000ue77",
           "magnitude": 5.1,
@@ -1095,52 +1139,18 @@
           "longitude": 157.9928,
           "latitude": 53.7048,
           "depth_km": 191
-        },
-        {
-          "id": "us6000ue1h",
-          "magnitude": 5.2,
-          "place": "93 km W of San Antonio de los Cobres, Argentina",
-          "time": 1795832705520,
-          "updated": 1795833447040,
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue1h",
-          "longitude": -67.2363,
-          "latitude": -24.299,
-          "depth_km": 174.617
-        },
-        {
-          "id": "us6000ue1b",
-          "magnitude": 5.1,
-          "place": "73 km NNW of Phôngsali, Laos",
-          "time": 1795828662722,
-          "updated": 1795831084066,
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue1b",
-          "longitude": 101.7463,
-          "latitude": 22.2546,
-          "depth_km": 10
         }
       ]
     },
     "noaa_space_weather": {
       "headers": [],
       "latest": {
-        "time_tag": "2026-11-28T18:00:00",
-        "Kp": 4.67,
-        "a_running": 39,
+        "time_tag": "2026-11-29T00:00:00",
+        "Kp": 3.0,
+        "a_running": 15,
         "station_count": 8
       },
       "recent": [
-        {
-          "time_tag": "2026-11-25T21:00:00",
-          "Kp": 0.67,
-          "a_running": 3,
-          "station_count": 8
-        },
-        {
-          "time_tag": "2026-11-26T00:00:00",
-          "Kp": 0.33,
-          "a_running": 2,
-          "station_count": 8
-        },
         {
           "time_tag": "2026-11-26T03:00:00",
           "Kp": 2.0,
@@ -1271,6 +1281,18 @@
           "time_tag": "2026-11-28T18:00:00",
           "Kp": 4.67,
           "a_running": 39,
+          "station_count": 8
+        },
+        {
+          "time_tag": "2026-11-28T21:00:00",
+          "Kp": 3.33,
+          "a_running": 18,
+          "station_count": 8
+        },
+        {
+          "time_tag": "2026-11-29T00:00:00",
+          "Kp": 3.0,
+          "a_running": 15,
           "station_count": 8
         }
       ]
@@ -1833,57 +1855,57 @@
     "Met Office": {
       "ok": true,
       "stale": false,
-      "last_success_at": "2026-11-28T23:54:52.168081+00:00"
+      "last_success_at": "2026-11-29T05:17:02.246030+00:00"
     },
     "Environment Agency": {
       "ok": true,
       "stale": false,
-      "last_success_at": "2026-11-28T23:54:52.168081+00:00"
+      "last_success_at": "2026-11-29T05:17:02.246030+00:00"
     },
     "Natural Resources Wales": {
       "ok": true,
       "stale": false,
-      "last_success_at": "2026-11-28T23:54:52.168081+00:00"
+      "last_success_at": "2026-11-29T05:17:02.246030+00:00"
     },
     "SEPA": {
       "ok": true,
       "stale": false,
-      "last_success_at": "2026-11-28T23:54:52.168081+00:00"
+      "last_success_at": "2026-11-29T05:17:02.246030+00:00"
     },
     "CISA KEV": {
       "ok": true,
       "stale": false,
-      "last_success_at": "2026-11-28T23:54:52.168081+00:00"
+      "last_success_at": "2026-11-29T05:17:02.246030+00:00"
     },
     "NCSC": {
       "ok": true,
       "stale": false,
-      "last_success_at": "2026-11-28T23:54:52.168081+00:00"
+      "last_success_at": "2026-11-29T05:17:02.246030+00:00"
     },
     "UKHSA": {
       "ok": true,
       "stale": false,
-      "last_success_at": "2026-11-28T23:54:52.168081+00:00"
+      "last_success_at": "2026-11-29T05:17:02.246030+00:00"
     },
     "FSA Food Alerts": {
       "ok": true,
       "stale": false,
-      "last_success_at": "2026-11-28T23:54:52.168081+00:00"
+      "last_success_at": "2026-11-29T05:17:02.246030+00:00"
     },
     "USGS Earthquakes": {
       "ok": true,
       "stale": false,
-      "last_success_at": "2026-11-28T23:54:52.168081+00:00"
+      "last_success_at": "2026-11-29T05:17:02.246030+00:00"
     },
     "NOAA Space Weather": {
       "ok": true,
       "stale": false,
-      "last_success_at": "2026-11-28T23:54:52.168081+00:00"
+      "last_success_at": "2026-11-29T05:17:02.246030+00:00"
     },
     "NESO": {
       "ok": true,
       "stale": false,
-      "last_success_at": "2026-11-28T23:54:52.168081+00:00"
+      "last_success_at": "2026-11-29T05:17:02.246030+00:00"
     }
   },
   "risk_signals": [
@@ -1897,7 +1919,7 @@
       "source_url": "https://weather.metoffice.gov.uk/warnings-and-advice/uk-warnings",
       "published_at": null,
       "observed_at": null,
-      "collected_at": "2026-11-28T23:54:52.168081+00:00",
+      "collected_at": "2026-11-29T05:17:02.246030+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
@@ -1930,7 +1952,7 @@
       "source_url": "https://weather.metoffice.gov.uk/warnings-and-advice/uk-warnings",
       "published_at": null,
       "observed_at": null,
-      "collected_at": "2026-11-28T23:54:52.168081+00:00",
+      "collected_at": "2026-11-29T05:17:02.246030+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
@@ -1963,7 +1985,7 @@
       "source_url": "https://weather.metoffice.gov.uk/warnings-and-advice/uk-warnings",
       "published_at": null,
       "observed_at": null,
-      "collected_at": "2026-11-28T23:54:52.168081+00:00",
+      "collected_at": "2026-11-29T05:17:02.246030+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
@@ -1996,7 +2018,7 @@
       "source_url": "https://weather.metoffice.gov.uk/warnings-and-advice/uk-warnings",
       "published_at": null,
       "observed_at": null,
-      "collected_at": "2026-11-28T23:54:52.168081+00:00",
+      "collected_at": "2026-11-29T05:17:02.246030+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
@@ -2029,7 +2051,7 @@
       "source_url": "https://weather.metoffice.gov.uk/warnings-and-advice/uk-warnings",
       "published_at": null,
       "observed_at": null,
-      "collected_at": "2026-11-28T23:54:52.168081+00:00",
+      "collected_at": "2026-11-29T05:17:02.246030+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
@@ -2062,7 +2084,7 @@
       "source_url": "https://weather.metoffice.gov.uk/warnings-and-advice/uk-warnings",
       "published_at": null,
       "observed_at": null,
-      "collected_at": "2026-11-28T23:54:52.168081+00:00",
+      "collected_at": "2026-11-29T05:17:02.246030+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
@@ -2095,7 +2117,7 @@
       "source_url": "https://weather.metoffice.gov.uk/warnings-and-advice/uk-warnings",
       "published_at": null,
       "observed_at": null,
-      "collected_at": "2026-11-28T23:54:52.168081+00:00",
+      "collected_at": "2026-11-29T05:17:02.246030+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
@@ -2128,7 +2150,7 @@
       "source_url": "https://weather.metoffice.gov.uk/warnings-and-advice/uk-warnings",
       "published_at": null,
       "observed_at": null,
-      "collected_at": "2026-11-28T23:54:52.168081+00:00",
+      "collected_at": "2026-11-29T05:17:02.246030+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
@@ -2161,7 +2183,7 @@
       "source_url": "https://check-for-flooding.service.gov.uk/",
       "published_at": null,
       "observed_at": null,
-      "collected_at": "2026-11-28T23:54:52.168081+00:00",
+      "collected_at": "2026-11-29T05:17:02.246030+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
@@ -2194,7 +2216,7 @@
       "source_url": "https://check-for-flooding.service.gov.uk/",
       "published_at": null,
       "observed_at": null,
-      "collected_at": "2026-11-28T23:54:52.168081+00:00",
+      "collected_at": "2026-11-29T05:17:02.246030+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
@@ -2227,7 +2249,7 @@
       "source_url": "https://check-for-flooding.service.gov.uk/",
       "published_at": null,
       "observed_at": null,
-      "collected_at": "2026-11-28T23:54:52.168081+00:00",
+      "collected_at": "2026-11-29T05:17:02.246030+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
@@ -2260,7 +2282,7 @@
       "source_url": "https://check-for-flooding.service.gov.uk/",
       "published_at": null,
       "observed_at": null,
-      "collected_at": "2026-11-28T23:54:52.168081+00:00",
+      "collected_at": "2026-11-29T05:17:02.246030+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
@@ -2293,7 +2315,7 @@
       "source_url": "https://check-for-flooding.service.gov.uk/",
       "published_at": null,
       "observed_at": null,
-      "collected_at": "2026-11-28T23:54:52.168081+00:00",
+      "collected_at": "2026-11-29T05:17:02.246030+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
@@ -2326,7 +2348,7 @@
       "source_url": "https://check-for-flooding.service.gov.uk/",
       "published_at": null,
       "observed_at": null,
-      "collected_at": "2026-11-28T23:54:52.168081+00:00",
+      "collected_at": "2026-11-29T05:17:02.246030+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
@@ -2359,7 +2381,7 @@
       "source_url": "https://check-for-flooding.service.gov.uk/",
       "published_at": null,
       "observed_at": null,
-      "collected_at": "2026-11-28T23:54:52.168081+00:00",
+      "collected_at": "2026-11-29T05:17:02.246030+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
@@ -2392,7 +2414,7 @@
       "source_url": "https://check-for-flooding.service.gov.uk/",
       "published_at": null,
       "observed_at": null,
-      "collected_at": "2026-11-28T23:54:52.168081+00:00",
+      "collected_at": "2026-11-29T05:17:02.246030+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
@@ -2425,7 +2447,7 @@
       "source_url": "https://check-for-flooding.service.gov.uk/",
       "published_at": null,
       "observed_at": null,
-      "collected_at": "2026-11-28T23:54:52.168081+00:00",
+      "collected_at": "2026-11-29T05:17:02.246030+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
@@ -2458,7 +2480,7 @@
       "source_url": "https://check-for-flooding.service.gov.uk/",
       "published_at": null,
       "observed_at": null,
-      "collected_at": "2026-11-28T23:54:52.168081+00:00",
+      "collected_at": "2026-11-29T05:17:02.246030+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
@@ -2491,7 +2513,7 @@
       "source_url": "https://check-for-flooding.service.gov.uk/",
       "published_at": null,
       "observed_at": null,
-      "collected_at": "2026-11-28T23:54:52.168081+00:00",
+      "collected_at": "2026-11-29T05:17:02.246030+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
@@ -2524,7 +2546,7 @@
       "source_url": "https://check-for-flooding.service.gov.uk/",
       "published_at": null,
       "observed_at": null,
-      "collected_at": "2026-11-28T23:54:52.168081+00:00",
+      "collected_at": "2026-11-29T05:17:02.246030+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
@@ -2557,7 +2579,7 @@
       "source_url": "https://check-for-flooding.service.gov.uk/",
       "published_at": null,
       "observed_at": null,
-      "collected_at": "2026-11-28T23:54:52.168081+00:00",
+      "collected_at": "2026-11-29T05:17:02.246030+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
@@ -2590,7 +2612,7 @@
       "source_url": "https://check-for-flooding.service.gov.uk/",
       "published_at": null,
       "observed_at": null,
-      "collected_at": "2026-11-28T23:54:52.168081+00:00",
+      "collected_at": "2026-11-29T05:17:02.246030+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
@@ -2623,7 +2645,7 @@
       "source_url": "https://check-for-flooding.service.gov.uk/",
       "published_at": null,
       "observed_at": null,
-      "collected_at": "2026-11-28T23:54:52.168081+00:00",
+      "collected_at": "2026-11-29T05:17:02.246030+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
@@ -2656,7 +2678,7 @@
       "source_url": "https://check-for-flooding.service.gov.uk/",
       "published_at": null,
       "observed_at": null,
-      "collected_at": "2026-11-28T23:54:52.168081+00:00",
+      "collected_at": "2026-11-29T05:17:02.246030+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
@@ -2689,7 +2711,7 @@
       "source_url": "https://check-for-flooding.service.gov.uk/",
       "published_at": null,
       "observed_at": null,
-      "collected_at": "2026-11-28T23:54:52.168081+00:00",
+      "collected_at": "2026-11-29T05:17:02.246030+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
@@ -2722,7 +2744,7 @@
       "source_url": "https://check-for-flooding.service.gov.uk/",
       "published_at": null,
       "observed_at": null,
-      "collected_at": "2026-11-28T23:54:52.168081+00:00",
+      "collected_at": "2026-11-29T05:17:02.246030+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
@@ -2755,7 +2777,7 @@
       "source_url": "https://check-for-flooding.service.gov.uk/",
       "published_at": null,
       "observed_at": null,
-      "collected_at": "2026-11-28T23:54:52.168081+00:00",
+      "collected_at": "2026-11-29T05:17:02.246030+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
@@ -2788,7 +2810,7 @@
       "source_url": "https://check-for-flooding.service.gov.uk/",
       "published_at": null,
       "observed_at": null,
-      "collected_at": "2026-11-28T23:54:52.168081+00:00",
+      "collected_at": "2026-11-29T05:17:02.246030+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
@@ -2821,7 +2843,7 @@
       "source_url": "https://check-for-flooding.service.gov.uk/",
       "published_at": null,
       "observed_at": null,
-      "collected_at": "2026-11-28T23:54:52.168081+00:00",
+      "collected_at": "2026-11-29T05:17:02.246030+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
@@ -2854,7 +2876,7 @@
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "published_at": null,
       "observed_at": "2026-11-27T00:00:00+00:00",
-      "collected_at": "2026-11-28T23:54:52.168081+00:00",
+      "collected_at": "2026-11-29T05:17:02.246030+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -2887,7 +2909,7 @@
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "published_at": null,
       "observed_at": "2026-11-27T00:00:00+00:00",
-      "collected_at": "2026-11-28T23:54:52.168081+00:00",
+      "collected_at": "2026-11-29T05:17:02.246030+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -2920,7 +2942,7 @@
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "published_at": null,
       "observed_at": "2026-11-27T00:00:00+00:00",
-      "collected_at": "2026-11-28T23:54:52.168081+00:00",
+      "collected_at": "2026-11-29T05:17:02.246030+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -2953,7 +2975,7 @@
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "published_at": null,
       "observed_at": "2026-11-25T00:00:00+00:00",
-      "collected_at": "2026-11-28T23:54:52.168081+00:00",
+      "collected_at": "2026-11-29T05:17:02.246030+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -2986,7 +3008,7 @@
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "published_at": null,
       "observed_at": "2026-11-25T00:00:00+00:00",
-      "collected_at": "2026-11-28T23:54:52.168081+00:00",
+      "collected_at": "2026-11-29T05:17:02.246030+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -3019,7 +3041,7 @@
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "published_at": null,
       "observed_at": "2026-11-25T00:00:00+00:00",
-      "collected_at": "2026-11-28T23:54:52.168081+00:00",
+      "collected_at": "2026-11-29T05:17:02.246030+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -3052,7 +3074,7 @@
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "published_at": null,
       "observed_at": "2026-11-25T00:00:00+00:00",
-      "collected_at": "2026-11-28T23:54:52.168081+00:00",
+      "collected_at": "2026-11-29T05:17:02.246030+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -3085,7 +3107,7 @@
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "published_at": null,
       "observed_at": "2026-11-25T00:00:00+00:00",
-      "collected_at": "2026-11-28T23:54:52.168081+00:00",
+      "collected_at": "2026-11-29T05:17:02.246030+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -3118,7 +3140,7 @@
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "published_at": null,
       "observed_at": "2026-11-25T00:00:00+00:00",
-      "collected_at": "2026-11-28T23:54:52.168081+00:00",
+      "collected_at": "2026-11-29T05:17:02.246030+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -3151,7 +3173,7 @@
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "published_at": null,
       "observed_at": "2026-11-25T00:00:00+00:00",
-      "collected_at": "2026-11-28T23:54:52.168081+00:00",
+      "collected_at": "2026-11-29T05:17:02.246030+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -3184,7 +3206,7 @@
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "published_at": null,
       "observed_at": "2026-11-25T00:00:00+00:00",
-      "collected_at": "2026-11-28T23:54:52.168081+00:00",
+      "collected_at": "2026-11-29T05:17:02.246030+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -3217,7 +3239,7 @@
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "published_at": null,
       "observed_at": "2026-11-25T00:00:00+00:00",
-      "collected_at": "2026-11-28T23:54:52.168081+00:00",
+      "collected_at": "2026-11-29T05:17:02.246030+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -3250,7 +3272,7 @@
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "published_at": null,
       "observed_at": "2026-11-25T00:00:00+00:00",
-      "collected_at": "2026-11-28T23:54:52.168081+00:00",
+      "collected_at": "2026-11-29T05:17:02.246030+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -3283,7 +3305,7 @@
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "published_at": null,
       "observed_at": "2026-11-24T00:00:00+00:00",
-      "collected_at": "2026-11-28T23:54:52.168081+00:00",
+      "collected_at": "2026-11-29T05:17:02.246030+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -3316,7 +3338,7 @@
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "published_at": null,
       "observed_at": "2026-11-24T00:00:00+00:00",
-      "collected_at": "2026-11-28T23:54:52.168081+00:00",
+      "collected_at": "2026-11-29T05:17:02.246030+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -3349,7 +3371,7 @@
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "published_at": null,
       "observed_at": "2026-11-24T00:00:00+00:00",
-      "collected_at": "2026-11-28T23:54:52.168081+00:00",
+      "collected_at": "2026-11-29T05:17:02.246030+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -3382,7 +3404,7 @@
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "published_at": null,
       "observed_at": "2026-11-23T00:00:00+00:00",
-      "collected_at": "2026-11-28T23:54:52.168081+00:00",
+      "collected_at": "2026-11-29T05:17:02.246030+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -3415,7 +3437,7 @@
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "published_at": null,
       "observed_at": "2026-11-23T00:00:00+00:00",
-      "collected_at": "2026-11-28T23:54:52.168081+00:00",
+      "collected_at": "2026-11-29T05:17:02.246030+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -3448,7 +3470,7 @@
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "published_at": null,
       "observed_at": "2026-11-20T00:00:00+00:00",
-      "collected_at": "2026-11-28T23:54:52.168081+00:00",
+      "collected_at": "2026-11-29T05:17:02.246030+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -3481,7 +3503,7 @@
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "published_at": null,
       "observed_at": "2026-11-20T00:00:00+00:00",
-      "collected_at": "2026-11-28T23:54:52.168081+00:00",
+      "collected_at": "2026-11-29T05:17:02.246030+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -3514,7 +3536,7 @@
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "published_at": null,
       "observed_at": "2026-11-20T00:00:00+00:00",
-      "collected_at": "2026-11-28T23:54:52.168081+00:00",
+      "collected_at": "2026-11-29T05:17:02.246030+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -3547,7 +3569,7 @@
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "published_at": null,
       "observed_at": "2026-11-20T00:00:00+00:00",
-      "collected_at": "2026-11-28T23:54:52.168081+00:00",
+      "collected_at": "2026-11-29T05:17:02.246030+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -3580,7 +3602,7 @@
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "published_at": null,
       "observed_at": "2026-11-18T00:00:00+00:00",
-      "collected_at": "2026-11-28T23:54:52.168081+00:00",
+      "collected_at": "2026-11-29T05:17:02.246030+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -3613,7 +3635,7 @@
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "published_at": null,
       "observed_at": "2026-11-18T00:00:00+00:00",
-      "collected_at": "2026-11-28T23:54:52.168081+00:00",
+      "collected_at": "2026-11-29T05:17:02.246030+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -3646,7 +3668,7 @@
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "published_at": null,
       "observed_at": "2026-11-18T00:00:00+00:00",
-      "collected_at": "2026-11-28T23:54:52.168081+00:00",
+      "collected_at": "2026-11-29T05:17:02.246030+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -3679,7 +3701,7 @@
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "published_at": null,
       "observed_at": "2026-11-18T00:00:00+00:00",
-      "collected_at": "2026-11-28T23:54:52.168081+00:00",
+      "collected_at": "2026-11-29T05:17:02.246030+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -3712,7 +3734,7 @@
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "published_at": null,
       "observed_at": "2026-11-17T00:00:00+00:00",
-      "collected_at": "2026-11-28T23:54:52.168081+00:00",
+      "collected_at": "2026-11-29T05:17:02.246030+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -3745,7 +3767,7 @@
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "published_at": null,
       "observed_at": "2026-11-13T00:00:00+00:00",
-      "collected_at": "2026-11-28T23:54:52.168081+00:00",
+      "collected_at": "2026-11-29T05:17:02.246030+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -3778,7 +3800,7 @@
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "published_at": null,
       "observed_at": "2026-11-13T00:00:00+00:00",
-      "collected_at": "2026-11-28T23:54:52.168081+00:00",
+      "collected_at": "2026-11-29T05:17:02.246030+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -3811,7 +3833,7 @@
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "published_at": null,
       "observed_at": "2026-11-10T00:00:00+00:00",
-      "collected_at": "2026-11-28T23:54:52.168081+00:00",
+      "collected_at": "2026-11-29T05:17:02.246030+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -3844,7 +3866,7 @@
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "published_at": null,
       "observed_at": "2026-11-10T00:00:00+00:00",
-      "collected_at": "2026-11-28T23:54:52.168081+00:00",
+      "collected_at": "2026-11-29T05:17:02.246030+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -3877,7 +3899,7 @@
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "published_at": null,
       "observed_at": "2026-11-10T00:00:00+00:00",
-      "collected_at": "2026-11-28T23:54:52.168081+00:00",
+      "collected_at": "2026-11-29T05:17:02.246030+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -3910,7 +3932,7 @@
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "published_at": null,
       "observed_at": "2026-11-10T00:00:00+00:00",
-      "collected_at": "2026-11-28T23:54:52.168081+00:00",
+      "collected_at": "2026-11-29T05:17:02.246030+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -3943,7 +3965,7 @@
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "published_at": null,
       "observed_at": "2026-11-10T00:00:00+00:00",
-      "collected_at": "2026-11-28T23:54:52.168081+00:00",
+      "collected_at": "2026-11-29T05:17:02.246030+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -3976,7 +3998,7 @@
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "published_at": null,
       "observed_at": "2026-11-10T00:00:00+00:00",
-      "collected_at": "2026-11-28T23:54:52.168081+00:00",
+      "collected_at": "2026-11-29T05:17:02.246030+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -4009,7 +4031,7 @@
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "published_at": null,
       "observed_at": "2026-11-09T00:00:00+00:00",
-      "collected_at": "2026-11-28T23:54:52.168081+00:00",
+      "collected_at": "2026-11-29T05:17:02.246030+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -4042,7 +4064,7 @@
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "published_at": null,
       "observed_at": "2026-11-09T00:00:00+00:00",
-      "collected_at": "2026-11-28T23:54:52.168081+00:00",
+      "collected_at": "2026-11-29T05:17:02.246030+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -4075,7 +4097,7 @@
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "published_at": null,
       "observed_at": "2026-11-09T00:00:00+00:00",
-      "collected_at": "2026-11-28T23:54:52.168081+00:00",
+      "collected_at": "2026-11-29T05:17:02.246030+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -4108,7 +4130,7 @@
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "published_at": null,
       "observed_at": "2026-11-09T00:00:00+00:00",
-      "collected_at": "2026-11-28T23:54:52.168081+00:00",
+      "collected_at": "2026-11-29T05:17:02.246030+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -4141,7 +4163,7 @@
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "published_at": null,
       "observed_at": "2026-11-06T00:00:00+00:00",
-      "collected_at": "2026-11-28T23:54:52.168081+00:00",
+      "collected_at": "2026-11-29T05:17:02.246030+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -4174,7 +4196,7 @@
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "published_at": null,
       "observed_at": "2026-11-04T00:00:00+00:00",
-      "collected_at": "2026-11-28T23:54:52.168081+00:00",
+      "collected_at": "2026-11-29T05:17:02.246030+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -4207,7 +4229,7 @@
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "published_at": null,
       "observed_at": "2026-11-03T00:00:00+00:00",
-      "collected_at": "2026-11-28T23:54:52.168081+00:00",
+      "collected_at": "2026-11-29T05:17:02.246030+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -4240,7 +4262,7 @@
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "published_at": null,
       "observed_at": "2026-10-30T00:00:00+00:00",
-      "collected_at": "2026-11-28T23:54:52.168081+00:00",
+      "collected_at": "2026-11-29T05:17:02.246030+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -4254,11 +4276,11 @@
       "source_record_id": "CVE-2026-118527",
       "source_native_status": null,
       "priority_model_version": "1.0",
-      "priority_score": 5,
+      "priority_score": 2,
       "priority_band": "monitor",
       "priority_basis": [
         "severity:unknown",
-        "freshness:dated",
+        "freshness:old",
         "confidence:high",
         "scope:international"
       ]
@@ -4273,7 +4295,7 @@
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "published_at": null,
       "observed_at": "2026-10-30T00:00:00+00:00",
-      "collected_at": "2026-11-28T23:54:52.168081+00:00",
+      "collected_at": "2026-11-29T05:17:02.246030+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -4287,11 +4309,11 @@
       "source_record_id": "CVE-2026-111357",
       "source_native_status": null,
       "priority_model_version": "1.0",
-      "priority_score": 5,
+      "priority_score": 2,
       "priority_band": "monitor",
       "priority_basis": [
         "severity:unknown",
-        "freshness:dated",
+        "freshness:old",
         "confidence:high",
         "scope:international"
       ]
@@ -4306,7 +4328,7 @@
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "published_at": null,
       "observed_at": "2026-10-29T00:00:00+00:00",
-      "collected_at": "2026-11-28T23:54:52.168081+00:00",
+      "collected_at": "2026-11-29T05:17:02.246030+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -4339,7 +4361,7 @@
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "published_at": null,
       "observed_at": "2026-10-29T00:00:00+00:00",
-      "collected_at": "2026-11-28T23:54:52.168081+00:00",
+      "collected_at": "2026-11-29T05:17:02.246030+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -4372,7 +4394,7 @@
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "published_at": null,
       "observed_at": "2026-10-28T00:00:00+00:00",
-      "collected_at": "2026-11-28T23:54:52.168081+00:00",
+      "collected_at": "2026-11-29T05:17:02.246030+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -4405,7 +4427,7 @@
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "published_at": null,
       "observed_at": "2026-10-28T00:00:00+00:00",
-      "collected_at": "2026-11-28T23:54:52.168081+00:00",
+      "collected_at": "2026-11-29T05:17:02.246030+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -4438,7 +4460,7 @@
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "published_at": null,
       "observed_at": "2026-10-27T00:00:00+00:00",
-      "collected_at": "2026-11-28T23:54:52.168081+00:00",
+      "collected_at": "2026-11-29T05:17:02.246030+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -4471,7 +4493,7 @@
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "published_at": null,
       "observed_at": "2026-10-27T00:00:00+00:00",
-      "collected_at": "2026-11-28T23:54:52.168081+00:00",
+      "collected_at": "2026-11-29T05:17:02.246030+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -4504,7 +4526,7 @@
       "source_url": "https://ukhsa-dashboard.data.gov.uk/syndromic-surveillance/respiratory-conditions",
       "published_at": null,
       "observed_at": "2026-11-22T00:00:00+00:00",
-      "collected_at": "2026-11-28T23:54:52.168081+00:00",
+      "collected_at": "2026-11-29T05:17:02.246030+00:00",
       "status": "monitoring",
       "severity": "unknown",
       "geography": {
@@ -4518,7 +4540,7 @@
       "source_record_id": "ukhsa:nhs111-respiratory:2026-11-22",
       "source_native_status": null,
       "priority_model_version": "1.0",
-      "priority_score": 10,
+      "priority_score": 7,
       "priority_band": "monitor",
       "priority_basis": [
         "severity:unknown",
@@ -4537,7 +4559,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-55-2026",
       "published_at": "2026-11-26T18:43:15.12Z",
       "observed_at": null,
-      "collected_at": "2026-11-28T23:54:52.168081+00:00",
+      "collected_at": "2026-11-29T05:17:02.246030+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -4570,7 +4592,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-prin-55-2026",
       "published_at": "2026-11-25T16:48:45.905Z",
       "observed_at": null,
-      "collected_at": "2026-11-28T23:54:52.168081+00:00",
+      "collected_at": "2026-11-29T05:17:02.246030+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -4603,7 +4625,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-54-2026",
       "published_at": "2026-11-25T12:08:12.251Z",
       "observed_at": null,
-      "collected_at": "2026-11-28T23:54:52.168081+00:00",
+      "collected_at": "2026-11-29T05:17:02.246030+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -4636,7 +4658,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-prin-54-2026",
       "published_at": "2026-11-21T17:53:41.153Z",
       "observed_at": null,
-      "collected_at": "2026-11-28T23:54:52.168081+00:00",
+      "collected_at": "2026-11-29T05:17:02.246030+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -4669,7 +4691,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-prin-53-2026",
       "published_at": "2026-11-18T18:16:36.249Z",
       "observed_at": null,
-      "collected_at": "2026-11-28T23:54:52.168081+00:00",
+      "collected_at": "2026-11-29T05:17:02.246030+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -4702,7 +4724,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-53-2026",
       "published_at": "2026-11-13T18:29:17.594Z",
       "observed_at": null,
-      "collected_at": "2026-11-28T23:54:52.168081+00:00",
+      "collected_at": "2026-11-29T05:17:02.246030+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -4735,7 +4757,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-52-2026",
       "published_at": "2026-11-10T20:44:14.168Z",
       "observed_at": null,
-      "collected_at": "2026-11-28T23:54:52.168081+00:00",
+      "collected_at": "2026-11-29T05:17:02.246030+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -4768,7 +4790,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-prin-52-2026",
       "published_at": "2026-11-10T12:26:09.762Z",
       "observed_at": null,
-      "collected_at": "2026-11-28T23:54:52.168081+00:00",
+      "collected_at": "2026-11-29T05:17:02.246030+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -4801,7 +4823,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-51-2026",
       "published_at": "2026-11-05T12:46:12.397Z",
       "observed_at": null,
-      "collected_at": "2026-11-28T23:54:52.168081+00:00",
+      "collected_at": "2026-11-29T05:17:02.246030+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -4834,7 +4856,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-50-2026-update-1",
       "published_at": "2026-11-01T17:25:55.185Z",
       "observed_at": null,
-      "collected_at": "2026-11-28T23:54:52.168081+00:00",
+      "collected_at": "2026-11-29T05:17:02.246030+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -4867,7 +4889,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-50-2026",
       "published_at": "2026-10-30T18:35:29.237Z",
       "observed_at": null,
-      "collected_at": "2026-11-28T23:54:52.168081+00:00",
+      "collected_at": "2026-11-29T05:17:02.246030+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -4900,7 +4922,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-49-2026",
       "published_at": "2026-10-24T13:04:38.17Z",
       "observed_at": null,
-      "collected_at": "2026-11-28T23:54:52.168081+00:00",
+      "collected_at": "2026-11-29T05:17:02.246030+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -4933,7 +4955,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-prin-51-2026",
       "published_at": "2026-10-23T17:50:45.95Z",
       "observed_at": null,
-      "collected_at": "2026-11-28T23:54:52.168081+00:00",
+      "collected_at": "2026-11-29T05:17:02.246030+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -4966,7 +4988,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-prin-50-2026",
       "published_at": "2026-10-21T14:45:34.157Z",
       "observed_at": null,
-      "collected_at": "2026-11-28T23:54:52.168081+00:00",
+      "collected_at": "2026-11-29T05:17:02.246030+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -4999,7 +5021,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-48-2026",
       "published_at": "2026-10-21T11:39:29.034Z",
       "observed_at": null,
-      "collected_at": "2026-11-28T23:54:52.168081+00:00",
+      "collected_at": "2026-11-29T05:17:02.246030+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -5032,7 +5054,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-47-2026",
       "published_at": "2026-10-18T12:15:39.76Z",
       "observed_at": null,
-      "collected_at": "2026-11-28T23:54:52.168081+00:00",
+      "collected_at": "2026-11-29T05:17:02.246030+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -5065,7 +5087,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-46-2026",
       "published_at": "2026-10-15T12:42:16.282Z",
       "observed_at": null,
-      "collected_at": "2026-11-28T23:54:52.168081+00:00",
+      "collected_at": "2026-11-29T05:17:02.246030+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -5098,7 +5120,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-45-2026-update-1",
       "published_at": "2026-10-14T18:48:17.157Z",
       "observed_at": null,
-      "collected_at": "2026-11-28T23:54:52.168081+00:00",
+      "collected_at": "2026-11-29T05:17:02.246030+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -5131,7 +5153,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-prin-49-2026",
       "published_at": "2026-10-13T18:21:06.975Z",
       "observed_at": null,
-      "collected_at": "2026-11-28T23:54:52.168081+00:00",
+      "collected_at": "2026-11-29T05:17:02.246030+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -5164,7 +5186,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-45-2026",
       "published_at": "2026-10-13T16:34:52.072Z",
       "observed_at": null,
-      "collected_at": "2026-11-28T23:54:52.168081+00:00",
+      "collected_at": "2026-11-29T05:17:02.246030+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -5197,7 +5219,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-fafa-03-2026",
       "published_at": "2026-10-11T09:42:12.916Z",
       "observed_at": null,
-      "collected_at": "2026-11-28T23:54:52.168081+00:00",
+      "collected_at": "2026-11-29T05:17:02.246030+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -5230,7 +5252,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-prin-48-2026",
       "published_at": "2026-10-08T20:51:06.928Z",
       "observed_at": null,
-      "collected_at": "2026-11-28T23:54:52.168081+00:00",
+      "collected_at": "2026-11-29T05:17:02.246030+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -5263,7 +5285,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-44-2026",
       "published_at": "2026-10-03T15:32:31.29Z",
       "observed_at": null,
-      "collected_at": "2026-11-28T23:54:52.168081+00:00",
+      "collected_at": "2026-11-29T05:17:02.246030+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -5296,7 +5318,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-43-2026",
       "published_at": "2026-10-02T16:39:31.821Z",
       "observed_at": null,
-      "collected_at": "2026-11-28T23:54:52.168081+00:00",
+      "collected_at": "2026-11-29T05:17:02.246030+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -5329,7 +5351,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-prin-47-2026-update-1",
       "published_at": "2026-09-25T13:00:40.592Z",
       "observed_at": null,
-      "collected_at": "2026-11-28T23:54:52.168081+00:00",
+      "collected_at": "2026-11-29T05:17:02.246030+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -5353,6 +5375,138 @@
       ]
     },
     {
+      "id": "risk:d4997d43e2ab3ae4",
+      "schema_version": "1.0",
+      "risk_theme": "natural_and_environmental_hazards",
+      "risk_domain": "other",
+      "hazard": "earthquake",
+      "source": "USGS Earthquake Hazards Program",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/feed/",
+      "published_at": null,
+      "observed_at": "2026-11-29T04:17:11.625000+00:00",
+      "collected_at": "2026-11-29T05:17:02.246030+00:00",
+      "status": "active",
+      "severity": "moderate",
+      "geography": {
+        "scope": "international"
+      },
+      "confidence": "high",
+      "description": "M5 earthquake: 36 km WNW of Naha, Japan.",
+      "change_type": "new",
+      "raw_reference": null,
+      "tags": [],
+      "source_record_id": "us6000ue97",
+      "source_native_status": null,
+      "priority_model_version": "1.0",
+      "priority_score": 30,
+      "priority_band": "moderate",
+      "priority_basis": [
+        "severity:moderate",
+        "freshness:current",
+        "confidence:high",
+        "scope:international"
+      ]
+    },
+    {
+      "id": "risk:9c12ee89d6d25ba1",
+      "schema_version": "1.0",
+      "risk_theme": "natural_and_environmental_hazards",
+      "risk_domain": "other",
+      "hazard": "earthquake",
+      "source": "USGS Earthquake Hazards Program",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/feed/",
+      "published_at": null,
+      "observed_at": "2026-11-29T04:14:10.013000+00:00",
+      "collected_at": "2026-11-29T05:17:02.246030+00:00",
+      "status": "active",
+      "severity": "moderate",
+      "geography": {
+        "scope": "international"
+      },
+      "confidence": "high",
+      "description": "M5.1 earthquake: 78 km SSW of Lakatoro, Vanuatu.",
+      "change_type": "new",
+      "raw_reference": null,
+      "tags": [],
+      "source_record_id": "us6000ue96",
+      "source_native_status": null,
+      "priority_model_version": "1.0",
+      "priority_score": 30,
+      "priority_band": "moderate",
+      "priority_basis": [
+        "severity:moderate",
+        "freshness:current",
+        "confidence:high",
+        "scope:international"
+      ]
+    },
+    {
+      "id": "risk:21d9ec07ffe42fa4",
+      "schema_version": "1.0",
+      "risk_theme": "natural_and_environmental_hazards",
+      "risk_domain": "other",
+      "hazard": "earthquake",
+      "source": "USGS Earthquake Hazards Program",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/feed/",
+      "published_at": null,
+      "observed_at": "2026-11-29T02:27:59.301000+00:00",
+      "collected_at": "2026-11-29T05:17:02.246030+00:00",
+      "status": "active",
+      "severity": "moderate",
+      "geography": {
+        "scope": "international"
+      },
+      "confidence": "high",
+      "description": "M5.1 earthquake: 182 km N of Hicks Bay, New Zealand.",
+      "change_type": "new",
+      "raw_reference": null,
+      "tags": [],
+      "source_record_id": "us6000ue8s",
+      "source_native_status": null,
+      "priority_model_version": "1.0",
+      "priority_score": 30,
+      "priority_band": "moderate",
+      "priority_basis": [
+        "severity:moderate",
+        "freshness:current",
+        "confidence:high",
+        "scope:international"
+      ]
+    },
+    {
+      "id": "risk:e136e9cb83e4638a",
+      "schema_version": "1.0",
+      "risk_theme": "natural_and_environmental_hazards",
+      "risk_domain": "other",
+      "hazard": "earthquake",
+      "source": "USGS Earthquake Hazards Program",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/feed/",
+      "published_at": null,
+      "observed_at": "2026-11-29T01:30:50.463000+00:00",
+      "collected_at": "2026-11-29T05:17:02.246030+00:00",
+      "status": "active",
+      "severity": "moderate",
+      "geography": {
+        "scope": "international"
+      },
+      "confidence": "high",
+      "description": "M5.4 earthquake: 170 km NW of Tobelo, Indonesia.",
+      "change_type": "new",
+      "raw_reference": null,
+      "tags": [],
+      "source_record_id": "us6000ue8i",
+      "source_native_status": null,
+      "priority_model_version": "1.0",
+      "priority_score": 30,
+      "priority_band": "moderate",
+      "priority_basis": [
+        "severity:moderate",
+        "freshness:current",
+        "confidence:high",
+        "scope:international"
+      ]
+    },
+    {
       "id": "risk:155321934fb69e66",
       "schema_version": "1.0",
       "risk_theme": "natural_and_environmental_hazards",
@@ -5362,7 +5516,7 @@
       "source_url": "https://earthquake.usgs.gov/earthquakes/feed/",
       "published_at": null,
       "observed_at": "2026-11-28T21:14:25.196000+00:00",
-      "collected_at": "2026-11-28T23:54:52.168081+00:00",
+      "collected_at": "2026-11-29T05:17:02.246030+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
@@ -5376,11 +5530,11 @@
       "source_record_id": "us6000ue77",
       "source_native_status": null,
       "priority_model_version": "1.0",
-      "priority_score": 30,
+      "priority_score": 27,
       "priority_band": "moderate",
       "priority_basis": [
         "severity:moderate",
-        "freshness:current",
+        "freshness:recent",
         "confidence:high",
         "scope:international"
       ]
@@ -5395,7 +5549,7 @@
       "source_url": "https://earthquake.usgs.gov/earthquakes/feed/",
       "published_at": null,
       "observed_at": "2026-11-28T21:12:46.768000+00:00",
-      "collected_at": "2026-11-28T23:54:52.168081+00:00",
+      "collected_at": "2026-11-29T05:17:02.246030+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
@@ -5409,11 +5563,11 @@
       "source_record_id": "us6000ue76",
       "source_native_status": null,
       "priority_model_version": "1.0",
-      "priority_score": 30,
+      "priority_score": 27,
       "priority_band": "moderate",
       "priority_basis": [
         "severity:moderate",
-        "freshness:current",
+        "freshness:recent",
         "confidence:high",
         "scope:international"
       ]
@@ -5428,7 +5582,7 @@
       "source_url": "https://earthquake.usgs.gov/earthquakes/feed/",
       "published_at": null,
       "observed_at": "2026-11-28T21:03:26.866000+00:00",
-      "collected_at": "2026-11-28T23:54:52.168081+00:00",
+      "collected_at": "2026-11-29T05:17:02.246030+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
@@ -5442,11 +5596,11 @@
       "source_record_id": "us6000ue72",
       "source_native_status": null,
       "priority_model_version": "1.0",
-      "priority_score": 30,
+      "priority_score": 27,
       "priority_band": "moderate",
       "priority_basis": [
         "severity:moderate",
-        "freshness:current",
+        "freshness:recent",
         "confidence:high",
         "scope:international"
       ]
@@ -5461,7 +5615,7 @@
       "source_url": "https://earthquake.usgs.gov/earthquakes/feed/",
       "published_at": null,
       "observed_at": "2026-11-28T20:13:33.040000+00:00",
-      "collected_at": "2026-11-28T23:54:52.168081+00:00",
+      "collected_at": "2026-11-29T05:17:02.246030+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
@@ -5475,11 +5629,11 @@
       "source_record_id": "us6000ue6n",
       "source_native_status": null,
       "priority_model_version": "1.0",
-      "priority_score": 30,
+      "priority_score": 27,
       "priority_band": "moderate",
       "priority_basis": [
         "severity:moderate",
-        "freshness:current",
+        "freshness:recent",
         "confidence:high",
         "scope:international"
       ]
@@ -5494,7 +5648,7 @@
       "source_url": "https://earthquake.usgs.gov/earthquakes/feed/",
       "published_at": null,
       "observed_at": "2026-11-28T17:38:14.430000+00:00",
-      "collected_at": "2026-11-28T23:54:52.168081+00:00",
+      "collected_at": "2026-11-29T05:17:02.246030+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
@@ -5527,7 +5681,7 @@
       "source_url": "https://earthquake.usgs.gov/earthquakes/feed/",
       "published_at": null,
       "observed_at": "2026-11-28T17:30:29.730000+00:00",
-      "collected_at": "2026-11-28T23:54:52.168081+00:00",
+      "collected_at": "2026-11-29T05:17:02.246030+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
@@ -5560,7 +5714,7 @@
       "source_url": "https://earthquake.usgs.gov/earthquakes/feed/",
       "published_at": null,
       "observed_at": "2026-11-28T17:10:04.081000+00:00",
-      "collected_at": "2026-11-28T23:54:52.168081+00:00",
+      "collected_at": "2026-11-29T05:17:02.246030+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
@@ -5593,7 +5747,7 @@
       "source_url": "https://earthquake.usgs.gov/earthquakes/feed/",
       "published_at": null,
       "observed_at": "2026-11-28T13:15:07.475000+00:00",
-      "collected_at": "2026-11-28T23:54:52.168081+00:00",
+      "collected_at": "2026-11-29T05:17:02.246030+00:00",
       "status": "active",
       "severity": "high",
       "geography": {
@@ -5617,72 +5771,6 @@
       ]
     },
     {
-      "id": "risk:99e41c83ddfabf7a",
-      "schema_version": "1.0",
-      "risk_theme": "natural_and_environmental_hazards",
-      "risk_domain": "other",
-      "hazard": "earthquake",
-      "source": "USGS Earthquake Hazards Program",
-      "source_url": "https://earthquake.usgs.gov/earthquakes/feed/",
-      "published_at": null,
-      "observed_at": "2026-11-28T02:25:05.520000+00:00",
-      "collected_at": "2026-11-28T23:54:52.168081+00:00",
-      "status": "active",
-      "severity": "moderate",
-      "geography": {
-        "scope": "international"
-      },
-      "confidence": "high",
-      "description": "M5.2 earthquake: 93 km W of San Antonio de los Cobres, Argentina.",
-      "change_type": "new",
-      "raw_reference": null,
-      "tags": [],
-      "source_record_id": "us6000ue1h",
-      "source_native_status": null,
-      "priority_model_version": "1.0",
-      "priority_score": 27,
-      "priority_band": "moderate",
-      "priority_basis": [
-        "severity:moderate",
-        "freshness:recent",
-        "confidence:high",
-        "scope:international"
-      ]
-    },
-    {
-      "id": "risk:4087be050bf827f8",
-      "schema_version": "1.0",
-      "risk_theme": "natural_and_environmental_hazards",
-      "risk_domain": "other",
-      "hazard": "earthquake",
-      "source": "USGS Earthquake Hazards Program",
-      "source_url": "https://earthquake.usgs.gov/earthquakes/feed/",
-      "published_at": null,
-      "observed_at": "2026-11-28T01:17:42.722000+00:00",
-      "collected_at": "2026-11-28T23:54:52.168081+00:00",
-      "status": "active",
-      "severity": "moderate",
-      "geography": {
-        "scope": "international"
-      },
-      "confidence": "high",
-      "description": "M5.1 earthquake: 73 km NNW of Phôngsali, Laos.",
-      "change_type": "new",
-      "raw_reference": null,
-      "tags": [],
-      "source_record_id": "us6000ue1b",
-      "source_native_status": null,
-      "priority_model_version": "1.0",
-      "priority_score": 27,
-      "priority_band": "moderate",
-      "priority_basis": [
-        "severity:moderate",
-        "freshness:recent",
-        "confidence:high",
-        "scope:international"
-      ]
-    },
-    {
       "id": "risk:3375ecdafb10e4da",
       "schema_version": "1.0",
       "risk_theme": "natural_and_environmental_hazards",
@@ -5692,7 +5780,7 @@
       "source_url": "https://www.swpc.noaa.gov/",
       "published_at": null,
       "observed_at": null,
-      "collected_at": "2026-11-28T23:54:52.168081+00:00",
+      "collected_at": "2026-11-29T05:17:02.246030+00:00",
       "status": "monitoring",
       "severity": "unknown",
       "geography": {
@@ -5725,7 +5813,7 @@
       "source_url": "https://www.neso.energy/data-portal",
       "published_at": null,
       "observed_at": null,
-      "collected_at": "2026-11-28T23:54:52.168081+00:00",
+      "collected_at": "2026-11-29T05:17:02.246030+00:00",
       "status": "monitoring",
       "severity": "unknown",
       "geography": {
