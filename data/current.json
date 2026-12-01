@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T13:33:31.510442+00:00",
+  "updated_at": "2026-12-01T04:13:32.978954+00:00",
   "uk_weather": {
     "summary": "Persistent and occasionally heavy rain spreads eastwards, with localised flooding possible. Only the far southeast of England will see a mostly dry day. Strong winds become more widespread, although northern areas will see a slight easing of the strongest gusts.",
     "source": "Met Office UK national forecast",
@@ -95,8 +95,8 @@
     ]
   },
   "england": {
-    "warnings": 0,
-    "alerts": 6,
+    "warnings": 2,
+    "alerts": 30,
     "severe": 0,
     "items": [
       {
@@ -105,7 +105,87 @@
       },
       {
         "level": "Alert",
+        "title": "River Axe area"
+      },
+      {
+        "level": "Alert",
+        "title": "Rivers Otter and Sid, and Exmouth area"
+      },
+      {
+        "level": "Alert",
+        "title": "West Dorset Rivers and Streams"
+      },
+      {
+        "level": "Alert",
+        "title": "North Somerset area"
+      },
+      {
+        "level": "Alert",
+        "title": "River Teign area"
+      },
+      {
+        "level": "Alert",
+        "title": "South Somerset Rivers, Upper Reaches"
+      },
+      {
+        "level": "Alert",
+        "title": "East Somerset Rivers"
+      },
+      {
+        "level": "Alert",
+        "title": "South East Somerset Rivers, Upper Reaches"
+      },
+      {
+        "level": "Alert",
+        "title": "Upper River Tamar"
+      },
+      {
+        "level": "Alert",
+        "title": "Chertsey Bourne"
+      },
+      {
+        "level": "Alert",
+        "title": "River Lynher"
+      },
+      {
+        "level": "Alert",
+        "title": "Mid Bristol Avon area"
+      },
+      {
+        "level": "Alert",
         "title": "Clanfield Brook for Clanfield Village and the Shill Brook for Bampton"
+      },
+      {
+        "level": "Alert",
+        "title": "Upper River Derwent, Stonethwaite Beck and Derwent Water"
+      },
+      {
+        "level": "Alert",
+        "title": "Severn Vyrnwy confluence"
+      },
+      {
+        "level": "Alert",
+        "title": "River Dart area"
+      },
+      {
+        "level": "Alert",
+        "title": "West Cornwall Rivers"
+      },
+      {
+        "level": "Alert",
+        "title": "South Devon Rivers"
+      },
+      {
+        "level": "Alert",
+        "title": "River Yealm"
+      },
+      {
+        "level": "Alert",
+        "title": "Purbeck Rivers and Streams"
+      },
+      {
+        "level": "Warning",
+        "title": "Keswick Campsite"
       },
       {
         "level": "Alert",
@@ -113,7 +193,19 @@
       },
       {
         "level": "Alert",
+        "title": "Rivers Kent and Bela"
+      },
+      {
+        "level": "Alert",
         "title": "Rivers Brathay, Rothay and Winster"
+      },
+      {
+        "level": "Alert",
+        "title": "Rivers Lowther and Eamont"
+      },
+      {
+        "level": "Alert",
+        "title": "Lower River Eden"
       },
       {
         "level": "Alert",
@@ -122,6 +214,18 @@
       {
         "level": "Alert",
         "title": "Upper River Lune"
+      },
+      {
+        "level": "Alert",
+        "title": "Rivers Ehen, Calder, Irt and Esk"
+      },
+      {
+        "level": "Alert",
+        "title": "Rivers Cocker, Marron and Derwent"
+      },
+      {
+        "level": "Warning",
+        "title": "River Avon from Didworthy to Aveton Gifford"
       }
     ]
   },
@@ -132,16 +236,32 @@
     "items": []
   },
   "scotland": {
-    "warnings": 15,
+    "warnings": 5,
     "alerts": 13,
     "severe": 0,
     "items": []
   },
   "multi_domain": {
     "cisa_kev": {
-      "catalog_version": "2026.11.27",
-      "count": 1808,
+      "catalog_version": "2026.11.30",
+      "count": 1810,
       "items": [
+        {
+          "cveID": "CVE-2026-125160",
+          "vendorProject": "TYPO3",
+          "product": "TYPO3 CMS",
+          "vulnerabilityName": "TYPO3 CMS Information Disclosure Vulnerability",
+          "dateAdded": "2026-11-30",
+          "dueDate": "2026-12-14"
+        },
+        {
+          "cveID": "CVE-2026-61500",
+          "vendorProject": "Rejetto",
+          "product": "HTTP File Server (HFS)",
+          "vulnerabilityName": "Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability",
+          "dateAdded": "2026-11-30",
+          "dueDate": "2026-12-03"
+        },
         {
           "cveID": "CVE-2026-120705",
           "vendorProject": "OSGeo",
@@ -525,22 +645,6 @@
           "vulnerabilityName": "Linux Kernel Missing Initialization of a Variable Vulnerability",
           "dateAdded": "2026-10-28",
           "dueDate": "2026-10-31"
-        },
-        {
-          "cveID": "CVE-2026-48356",
-          "vendorProject": "Adobe",
-          "product": "Commerce and Magento",
-          "vulnerabilityName": "Adobe Commerce and Magento Unrestricted Upload of File with Dangerous Type Vulnerability",
-          "dateAdded": "2026-10-27",
-          "dueDate": "2026-11-10"
-        },
-        {
-          "cveID": "CVE-2026-111497",
-          "vendorProject": "Google",
-          "product": "Brotli",
-          "vulnerabilityName": "Google Brotli Unchecked Return Value Vulnerability",
-          "dateAdded": "2026-10-27",
-          "dueDate": "2026-11-10"
         }
       ]
     },
@@ -548,13 +652,13 @@
       "count": 20,
       "items": [
         {
-          "title": "Familiar weaknesses, exploited faster: defending against agentic cyber attacks",
-          "link": "https://www.ncsc.gov.uk/blogs/familiar-weaknesses-exploited-faster-defending-against-agentic-cyber-attacks",
+          "title": "Introducing CORNERSTONE: delivering external services for the NCSC",
+          "link": "https://www.ncsc.gov.uk/blogs/introducing-cornerstone-delivering-external-services-for-the-ncsc",
           "published_at": "2026-11-24T12:00:00+00:00"
         },
         {
-          "title": "Introducing CORNERSTONE: delivering external services for the NCSC",
-          "link": "https://www.ncsc.gov.uk/blogs/introducing-cornerstone-delivering-external-services-for-the-ncsc",
+          "title": "Familiar weaknesses, exploited faster: defending against agentic cyber attacks",
+          "link": "https://www.ncsc.gov.uk/blogs/familiar-weaknesses-exploited-faster-defending-against-agentic-cyber-attacks",
           "published_at": "2026-11-24T12:00:00+00:00"
         },
         {
@@ -974,14 +1078,47 @@
       ]
     },
     "usgs_earthquakes": {
-      "count": 15,
+      "count": 11,
       "items": [
+        {
+          "id": "us6000uemg",
+          "magnitude": 5,
+          "place": "South Sandwich Islands region",
+          "time": 1796075557421,
+          "updated": 1796096065040,
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uemg",
+          "longitude": -26.2283,
+          "latitude": -58.2571,
+          "depth_km": 122.991
+        },
+        {
+          "id": "us6000ueli",
+          "magnitude": 5.2,
+          "place": "269 km ESE of Attu Station, Alaska",
+          "time": 1796070258219,
+          "updated": 1796078033157,
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ueli",
+          "longitude": 176.6398,
+          "latitude": 51.668,
+          "depth_km": 10
+        },
+        {
+          "id": "us6000uei4",
+          "magnitude": 6.8,
+          "place": "4 km ESE of Nueva Palestina, Mexico",
+          "time": 1796045761024,
+          "updated": 1796092218933,
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uei4",
+          "longitude": -93.598,
+          "latitude": 16.475,
+          "depth_km": 138.61
+        },
         {
           "id": "us6000uei0",
           "magnitude": 5,
           "place": "275 km ESE of Attu Station, Alaska",
           "time": 1796043600599,
-          "updated": 1796045214447,
+          "updated": 1796051151475,
           "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uei0",
           "longitude": 177.0991,
           "latitude": 52.1757,
@@ -992,7 +1129,7 @@
           "magnitude": 5.2,
           "place": "261 km ESE of Attu Station, Alaska",
           "time": 1796043196359,
-          "updated": 1796045409530,
+          "updated": 1796081504976,
           "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uehy",
           "longitude": 176.5827,
           "latitude": 51.7523,
@@ -1063,125 +1200,18 @@
           "longitude": 177.2714,
           "latitude": 51.7009,
           "depth_km": 10
-        },
-        {
-          "id": "us6000ueee",
-          "magnitude": 5.6,
-          "place": "287 km ESE of Attu Station, Alaska",
-          "time": 1796009707213,
-          "updated": 1796017272379,
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ueee",
-          "longitude": 177.0082,
-          "latitude": 51.7667,
-          "depth_km": 10
-        },
-        {
-          "id": "us6000ueea",
-          "magnitude": 5.4,
-          "place": "284 km ESE of Attu Station, Alaska",
-          "time": 1796008691468,
-          "updated": 1796016401956,
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ueea",
-          "longitude": 176.7658,
-          "latitude": 51.5397,
-          "depth_km": 19.348
-        },
-        {
-          "id": "us6000uee7",
-          "magnitude": 6,
-          "place": "287 km ESE of Attu Station, Alaska",
-          "time": 1796008370907,
-          "updated": 1796015937733,
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uee7",
-          "longitude": 177.1265,
-          "latitude": 51.9239,
-          "depth_km": 10
-        },
-        {
-          "id": "us6000uee5",
-          "magnitude": 7.4,
-          "place": "295 km ESE of Attu Station, Alaska",
-          "time": 1796008061480,
-          "updated": 1796030266309,
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uee5",
-          "longitude": 177.1494,
-          "latitude": 51.7693,
-          "depth_km": 10
-        },
-        {
-          "id": "us6000uee1",
-          "magnitude": 5.1,
-          "place": "78 km NNW of Thang, India",
-          "time": 1796006910339,
-          "updated": 1796014846040,
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uee1",
-          "longitude": 76.535,
-          "latitude": 35.598,
-          "depth_km": 37.861
-        },
-        {
-          "id": "us6000ued7",
-          "magnitude": 5,
-          "place": "104 km ENE of Georgetown, Saint Helena",
-          "time": 1795988899702,
-          "updated": 1796011286040,
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ued7",
-          "longitude": -13.5129,
-          "latitude": -7.6218,
-          "depth_km": 10
-        },
-        {
-          "id": "us6000uecw",
-          "magnitude": 5.2,
-          "place": "173 km NW of Sola, Vanuatu",
-          "time": 1795984147811,
-          "updated": 1795985216040,
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uecw",
-          "longitude": 166.345,
-          "latitude": -12.8423,
-          "depth_km": 10
         }
       ]
     },
     "noaa_space_weather": {
       "headers": [],
       "latest": {
-        "time_tag": "2026-11-30T09:00:00",
-        "Kp": 1.33,
-        "a_running": 5,
+        "time_tag": "2026-12-01T00:00:00",
+        "Kp": 0.67,
+        "a_running": 3,
         "station_count": 8
       },
       "recent": [
-        {
-          "time_tag": "2026-11-27T12:00:00",
-          "Kp": 0.33,
-          "a_running": 2,
-          "station_count": 8
-        },
-        {
-          "time_tag": "2026-11-27T15:00:00",
-          "Kp": 0.33,
-          "a_running": 2,
-          "station_count": 8
-        },
-        {
-          "time_tag": "2026-11-27T18:00:00",
-          "Kp": 1.0,
-          "a_running": 4,
-          "station_count": 8
-        },
-        {
-          "time_tag": "2026-11-27T21:00:00",
-          "Kp": 2.33,
-          "a_running": 9,
-          "station_count": 8
-        },
-        {
-          "time_tag": "2026-11-28T00:00:00",
-          "Kp": 4.0,
-          "a_running": 27,
-          "station_count": 8
-        },
         {
           "time_tag": "2026-11-28T03:00:00",
           "Kp": 2.67,
@@ -1294,6 +1324,36 @@
           "time_tag": "2026-11-30T09:00:00",
           "Kp": 1.33,
           "a_running": 5,
+          "station_count": 8
+        },
+        {
+          "time_tag": "2026-11-30T12:00:00",
+          "Kp": 0.67,
+          "a_running": 3,
+          "station_count": 8
+        },
+        {
+          "time_tag": "2026-11-30T15:00:00",
+          "Kp": 1.67,
+          "a_running": 6,
+          "station_count": 8
+        },
+        {
+          "time_tag": "2026-11-30T18:00:00",
+          "Kp": 1.33,
+          "a_running": 5,
+          "station_count": 8
+        },
+        {
+          "time_tag": "2026-11-30T21:00:00",
+          "Kp": 1.33,
+          "a_running": 5,
+          "station_count": 8
+        },
+        {
+          "time_tag": "2026-12-01T00:00:00",
+          "Kp": 0.67,
+          "a_running": 3,
           "station_count": 8
         }
       ]
@@ -1856,57 +1916,57 @@
     "Met Office": {
       "ok": true,
       "stale": false,
-      "last_success_at": "2026-11-30T13:33:31.510442+00:00"
+      "last_success_at": "2026-12-01T04:13:32.978954+00:00"
     },
     "Environment Agency": {
       "ok": true,
       "stale": false,
-      "last_success_at": "2026-11-30T13:33:31.510442+00:00"
+      "last_success_at": "2026-12-01T04:13:32.978954+00:00"
     },
     "Natural Resources Wales": {
       "ok": true,
       "stale": false,
-      "last_success_at": "2026-11-30T13:33:31.510442+00:00"
+      "last_success_at": "2026-12-01T04:13:32.978954+00:00"
     },
     "SEPA": {
       "ok": true,
       "stale": false,
-      "last_success_at": "2026-11-30T13:33:31.510442+00:00"
+      "last_success_at": "2026-12-01T04:13:32.978954+00:00"
     },
     "CISA KEV": {
       "ok": true,
       "stale": false,
-      "last_success_at": "2026-11-30T13:33:31.510442+00:00"
+      "last_success_at": "2026-12-01T04:13:32.978954+00:00"
     },
     "NCSC": {
       "ok": true,
       "stale": false,
-      "last_success_at": "2026-11-30T13:33:31.510442+00:00"
+      "last_success_at": "2026-12-01T04:13:32.978954+00:00"
     },
     "UKHSA": {
       "ok": true,
       "stale": false,
-      "last_success_at": "2026-11-30T13:33:31.510442+00:00"
+      "last_success_at": "2026-12-01T04:13:32.978954+00:00"
     },
     "FSA Food Alerts": {
       "ok": true,
       "stale": false,
-      "last_success_at": "2026-11-30T13:33:31.510442+00:00"
+      "last_success_at": "2026-12-01T04:13:32.978954+00:00"
     },
     "USGS Earthquakes": {
       "ok": true,
       "stale": false,
-      "last_success_at": "2026-11-30T13:33:31.510442+00:00"
+      "last_success_at": "2026-12-01T04:13:32.978954+00:00"
     },
     "NOAA Space Weather": {
       "ok": true,
       "stale": false,
-      "last_success_at": "2026-11-30T13:33:31.510442+00:00"
+      "last_success_at": "2026-12-01T04:13:32.978954+00:00"
     },
     "NESO": {
       "ok": true,
       "stale": false,
-      "last_success_at": "2026-11-30T13:33:31.510442+00:00"
+      "last_success_at": "2026-12-01T04:13:32.978954+00:00"
     }
   },
   "risk_signals": [
@@ -1920,7 +1980,7 @@
       "source_url": "https://weather.metoffice.gov.uk/warnings-and-advice/uk-warnings",
       "published_at": null,
       "observed_at": null,
-      "collected_at": "2026-11-30T13:33:31.510442+00:00",
+      "collected_at": "2026-12-01T04:13:32.978954+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
@@ -1953,7 +2013,7 @@
       "source_url": "https://weather.metoffice.gov.uk/warnings-and-advice/uk-warnings",
       "published_at": null,
       "observed_at": null,
-      "collected_at": "2026-11-30T13:33:31.510442+00:00",
+      "collected_at": "2026-12-01T04:13:32.978954+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
@@ -1986,7 +2046,7 @@
       "source_url": "https://weather.metoffice.gov.uk/warnings-and-advice/uk-warnings",
       "published_at": null,
       "observed_at": null,
-      "collected_at": "2026-11-30T13:33:31.510442+00:00",
+      "collected_at": "2026-12-01T04:13:32.978954+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
@@ -2019,7 +2079,7 @@
       "source_url": "https://weather.metoffice.gov.uk/warnings-and-advice/uk-warnings",
       "published_at": null,
       "observed_at": null,
-      "collected_at": "2026-11-30T13:33:31.510442+00:00",
+      "collected_at": "2026-12-01T04:13:32.978954+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
@@ -2052,7 +2112,7 @@
       "source_url": "https://weather.metoffice.gov.uk/warnings-and-advice/uk-warnings",
       "published_at": null,
       "observed_at": null,
-      "collected_at": "2026-11-30T13:33:31.510442+00:00",
+      "collected_at": "2026-12-01T04:13:32.978954+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
@@ -2085,7 +2145,7 @@
       "source_url": "https://weather.metoffice.gov.uk/warnings-and-advice/uk-warnings",
       "published_at": null,
       "observed_at": null,
-      "collected_at": "2026-11-30T13:33:31.510442+00:00",
+      "collected_at": "2026-12-01T04:13:32.978954+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
@@ -2118,7 +2178,7 @@
       "source_url": "https://weather.metoffice.gov.uk/warnings-and-advice/uk-warnings",
       "published_at": null,
       "observed_at": null,
-      "collected_at": "2026-11-30T13:33:31.510442+00:00",
+      "collected_at": "2026-12-01T04:13:32.978954+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
@@ -2151,7 +2211,7 @@
       "source_url": "https://weather.metoffice.gov.uk/warnings-and-advice/uk-warnings",
       "published_at": null,
       "observed_at": null,
-      "collected_at": "2026-11-30T13:33:31.510442+00:00",
+      "collected_at": "2026-12-01T04:13:32.978954+00:00",
       "status": "active",
       "severity": "high",
       "geography": {
@@ -2184,7 +2244,7 @@
       "source_url": "https://weather.metoffice.gov.uk/warnings-and-advice/uk-warnings",
       "published_at": null,
       "observed_at": null,
-      "collected_at": "2026-11-30T13:33:31.510442+00:00",
+      "collected_at": "2026-12-01T04:13:32.978954+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
@@ -2217,7 +2277,7 @@
       "source_url": "https://weather.metoffice.gov.uk/warnings-and-advice/uk-warnings",
       "published_at": null,
       "observed_at": null,
-      "collected_at": "2026-11-30T13:33:31.510442+00:00",
+      "collected_at": "2026-12-01T04:13:32.978954+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
@@ -2250,7 +2310,7 @@
       "source_url": "https://weather.metoffice.gov.uk/warnings-and-advice/uk-warnings",
       "published_at": null,
       "observed_at": null,
-      "collected_at": "2026-11-30T13:33:31.510442+00:00",
+      "collected_at": "2026-12-01T04:13:32.978954+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
@@ -2283,7 +2343,7 @@
       "source_url": "https://weather.metoffice.gov.uk/warnings-and-advice/uk-warnings",
       "published_at": null,
       "observed_at": null,
-      "collected_at": "2026-11-30T13:33:31.510442+00:00",
+      "collected_at": "2026-12-01T04:13:32.978954+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
@@ -2316,7 +2376,7 @@
       "source_url": "https://check-for-flooding.service.gov.uk/",
       "published_at": null,
       "observed_at": null,
-      "collected_at": "2026-11-30T13:33:31.510442+00:00",
+      "collected_at": "2026-12-01T04:13:32.978954+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
@@ -2340,6 +2400,402 @@
       ]
     },
     {
+      "id": "risk:48a9917b6e1ab5ef",
+      "schema_version": "1.0",
+      "risk_theme": "natural_and_environmental_hazards",
+      "risk_domain": "flooding",
+      "hazard": "flooding",
+      "source": "Environment Agency",
+      "source_url": "https://check-for-flooding.service.gov.uk/",
+      "published_at": null,
+      "observed_at": null,
+      "collected_at": "2026-12-01T04:13:32.978954+00:00",
+      "status": "active",
+      "severity": "moderate",
+      "geography": {
+        "scope": "England"
+      },
+      "confidence": "high",
+      "description": "River Axe area",
+      "change_type": "new",
+      "raw_reference": null,
+      "tags": [],
+      "source_record_id": "ea:86c3eb798286bc3a",
+      "source_native_status": "Alert",
+      "priority_model_version": "1.0",
+      "priority_score": 52,
+      "priority_band": "high",
+      "priority_basis": [
+        "severity:moderate",
+        "freshness:current",
+        "confidence:high",
+        "scope:England"
+      ]
+    },
+    {
+      "id": "risk:e9dce9d5457c86a8",
+      "schema_version": "1.0",
+      "risk_theme": "natural_and_environmental_hazards",
+      "risk_domain": "flooding",
+      "hazard": "flooding",
+      "source": "Environment Agency",
+      "source_url": "https://check-for-flooding.service.gov.uk/",
+      "published_at": null,
+      "observed_at": null,
+      "collected_at": "2026-12-01T04:13:32.978954+00:00",
+      "status": "active",
+      "severity": "moderate",
+      "geography": {
+        "scope": "England"
+      },
+      "confidence": "high",
+      "description": "Rivers Otter and Sid, and Exmouth area",
+      "change_type": "new",
+      "raw_reference": null,
+      "tags": [],
+      "source_record_id": "ea:7c49577998dfd42a",
+      "source_native_status": "Alert",
+      "priority_model_version": "1.0",
+      "priority_score": 52,
+      "priority_band": "high",
+      "priority_basis": [
+        "severity:moderate",
+        "freshness:current",
+        "confidence:high",
+        "scope:England"
+      ]
+    },
+    {
+      "id": "risk:62e814b6b45358c4",
+      "schema_version": "1.0",
+      "risk_theme": "natural_and_environmental_hazards",
+      "risk_domain": "flooding",
+      "hazard": "flooding",
+      "source": "Environment Agency",
+      "source_url": "https://check-for-flooding.service.gov.uk/",
+      "published_at": null,
+      "observed_at": null,
+      "collected_at": "2026-12-01T04:13:32.978954+00:00",
+      "status": "active",
+      "severity": "moderate",
+      "geography": {
+        "scope": "England"
+      },
+      "confidence": "high",
+      "description": "West Dorset Rivers and Streams",
+      "change_type": "new",
+      "raw_reference": null,
+      "tags": [],
+      "source_record_id": "ea:32ecc0f810a3f7e4",
+      "source_native_status": "Alert",
+      "priority_model_version": "1.0",
+      "priority_score": 52,
+      "priority_band": "high",
+      "priority_basis": [
+        "severity:moderate",
+        "freshness:current",
+        "confidence:high",
+        "scope:England"
+      ]
+    },
+    {
+      "id": "risk:ace0041dd3a6d46a",
+      "schema_version": "1.0",
+      "risk_theme": "natural_and_environmental_hazards",
+      "risk_domain": "flooding",
+      "hazard": "flooding",
+      "source": "Environment Agency",
+      "source_url": "https://check-for-flooding.service.gov.uk/",
+      "published_at": null,
+      "observed_at": null,
+      "collected_at": "2026-12-01T04:13:32.978954+00:00",
+      "status": "active",
+      "severity": "moderate",
+      "geography": {
+        "scope": "England"
+      },
+      "confidence": "high",
+      "description": "North Somerset area",
+      "change_type": "new",
+      "raw_reference": null,
+      "tags": [],
+      "source_record_id": "ea:06cb7cd78b1acd8f",
+      "source_native_status": "Alert",
+      "priority_model_version": "1.0",
+      "priority_score": 52,
+      "priority_band": "high",
+      "priority_basis": [
+        "severity:moderate",
+        "freshness:current",
+        "confidence:high",
+        "scope:England"
+      ]
+    },
+    {
+      "id": "risk:8bae4418dffbc98f",
+      "schema_version": "1.0",
+      "risk_theme": "natural_and_environmental_hazards",
+      "risk_domain": "flooding",
+      "hazard": "flooding",
+      "source": "Environment Agency",
+      "source_url": "https://check-for-flooding.service.gov.uk/",
+      "published_at": null,
+      "observed_at": null,
+      "collected_at": "2026-12-01T04:13:32.978954+00:00",
+      "status": "active",
+      "severity": "moderate",
+      "geography": {
+        "scope": "England"
+      },
+      "confidence": "high",
+      "description": "River Teign area",
+      "change_type": "new",
+      "raw_reference": null,
+      "tags": [],
+      "source_record_id": "ea:c90a0022212b8891",
+      "source_native_status": "Alert",
+      "priority_model_version": "1.0",
+      "priority_score": 52,
+      "priority_band": "high",
+      "priority_basis": [
+        "severity:moderate",
+        "freshness:current",
+        "confidence:high",
+        "scope:England"
+      ]
+    },
+    {
+      "id": "risk:6feb0e71d5596edf",
+      "schema_version": "1.0",
+      "risk_theme": "natural_and_environmental_hazards",
+      "risk_domain": "flooding",
+      "hazard": "flooding",
+      "source": "Environment Agency",
+      "source_url": "https://check-for-flooding.service.gov.uk/",
+      "published_at": null,
+      "observed_at": null,
+      "collected_at": "2026-12-01T04:13:32.978954+00:00",
+      "status": "active",
+      "severity": "moderate",
+      "geography": {
+        "scope": "England"
+      },
+      "confidence": "high",
+      "description": "South Somerset Rivers, Upper Reaches",
+      "change_type": "new",
+      "raw_reference": null,
+      "tags": [],
+      "source_record_id": "ea:d525cf858d6e964f",
+      "source_native_status": "Alert",
+      "priority_model_version": "1.0",
+      "priority_score": 52,
+      "priority_band": "high",
+      "priority_basis": [
+        "severity:moderate",
+        "freshness:current",
+        "confidence:high",
+        "scope:England"
+      ]
+    },
+    {
+      "id": "risk:35d90619185d6041",
+      "schema_version": "1.0",
+      "risk_theme": "natural_and_environmental_hazards",
+      "risk_domain": "flooding",
+      "hazard": "flooding",
+      "source": "Environment Agency",
+      "source_url": "https://check-for-flooding.service.gov.uk/",
+      "published_at": null,
+      "observed_at": null,
+      "collected_at": "2026-12-01T04:13:32.978954+00:00",
+      "status": "active",
+      "severity": "moderate",
+      "geography": {
+        "scope": "England"
+      },
+      "confidence": "high",
+      "description": "East Somerset Rivers",
+      "change_type": "new",
+      "raw_reference": null,
+      "tags": [],
+      "source_record_id": "ea:e004e1a06c3d03bf",
+      "source_native_status": "Alert",
+      "priority_model_version": "1.0",
+      "priority_score": 52,
+      "priority_band": "high",
+      "priority_basis": [
+        "severity:moderate",
+        "freshness:current",
+        "confidence:high",
+        "scope:England"
+      ]
+    },
+    {
+      "id": "risk:c5296fb2b9d78c93",
+      "schema_version": "1.0",
+      "risk_theme": "natural_and_environmental_hazards",
+      "risk_domain": "flooding",
+      "hazard": "flooding",
+      "source": "Environment Agency",
+      "source_url": "https://check-for-flooding.service.gov.uk/",
+      "published_at": null,
+      "observed_at": null,
+      "collected_at": "2026-12-01T04:13:32.978954+00:00",
+      "status": "active",
+      "severity": "moderate",
+      "geography": {
+        "scope": "England"
+      },
+      "confidence": "high",
+      "description": "South East Somerset Rivers, Upper Reaches",
+      "change_type": "new",
+      "raw_reference": null,
+      "tags": [],
+      "source_record_id": "ea:c12205c972bae28b",
+      "source_native_status": "Alert",
+      "priority_model_version": "1.0",
+      "priority_score": 52,
+      "priority_band": "high",
+      "priority_basis": [
+        "severity:moderate",
+        "freshness:current",
+        "confidence:high",
+        "scope:England"
+      ]
+    },
+    {
+      "id": "risk:06a8309f270ac909",
+      "schema_version": "1.0",
+      "risk_theme": "natural_and_environmental_hazards",
+      "risk_domain": "flooding",
+      "hazard": "flooding",
+      "source": "Environment Agency",
+      "source_url": "https://check-for-flooding.service.gov.uk/",
+      "published_at": null,
+      "observed_at": null,
+      "collected_at": "2026-12-01T04:13:32.978954+00:00",
+      "status": "active",
+      "severity": "moderate",
+      "geography": {
+        "scope": "England"
+      },
+      "confidence": "high",
+      "description": "Upper River Tamar",
+      "change_type": "new",
+      "raw_reference": null,
+      "tags": [],
+      "source_record_id": "ea:41667257e85dbd77",
+      "source_native_status": "Alert",
+      "priority_model_version": "1.0",
+      "priority_score": 52,
+      "priority_band": "high",
+      "priority_basis": [
+        "severity:moderate",
+        "freshness:current",
+        "confidence:high",
+        "scope:England"
+      ]
+    },
+    {
+      "id": "risk:cb23296a571c1508",
+      "schema_version": "1.0",
+      "risk_theme": "natural_and_environmental_hazards",
+      "risk_domain": "flooding",
+      "hazard": "flooding",
+      "source": "Environment Agency",
+      "source_url": "https://check-for-flooding.service.gov.uk/",
+      "published_at": null,
+      "observed_at": null,
+      "collected_at": "2026-12-01T04:13:32.978954+00:00",
+      "status": "active",
+      "severity": "moderate",
+      "geography": {
+        "scope": "England"
+      },
+      "confidence": "high",
+      "description": "Chertsey Bourne",
+      "change_type": "new",
+      "raw_reference": null,
+      "tags": [],
+      "source_record_id": "ea:b6fde2549f5ad46c",
+      "source_native_status": "Alert",
+      "priority_model_version": "1.0",
+      "priority_score": 52,
+      "priority_band": "high",
+      "priority_basis": [
+        "severity:moderate",
+        "freshness:current",
+        "confidence:high",
+        "scope:England"
+      ]
+    },
+    {
+      "id": "risk:dd0025d90df88930",
+      "schema_version": "1.0",
+      "risk_theme": "natural_and_environmental_hazards",
+      "risk_domain": "flooding",
+      "hazard": "flooding",
+      "source": "Environment Agency",
+      "source_url": "https://check-for-flooding.service.gov.uk/",
+      "published_at": null,
+      "observed_at": null,
+      "collected_at": "2026-12-01T04:13:32.978954+00:00",
+      "status": "active",
+      "severity": "moderate",
+      "geography": {
+        "scope": "England"
+      },
+      "confidence": "high",
+      "description": "River Lynher",
+      "change_type": "new",
+      "raw_reference": null,
+      "tags": [],
+      "source_record_id": "ea:1b3a29ae939077f5",
+      "source_native_status": "Alert",
+      "priority_model_version": "1.0",
+      "priority_score": 52,
+      "priority_band": "high",
+      "priority_basis": [
+        "severity:moderate",
+        "freshness:current",
+        "confidence:high",
+        "scope:England"
+      ]
+    },
+    {
+      "id": "risk:37f6bffe6db0401a",
+      "schema_version": "1.0",
+      "risk_theme": "natural_and_environmental_hazards",
+      "risk_domain": "flooding",
+      "hazard": "flooding",
+      "source": "Environment Agency",
+      "source_url": "https://check-for-flooding.service.gov.uk/",
+      "published_at": null,
+      "observed_at": null,
+      "collected_at": "2026-12-01T04:13:32.978954+00:00",
+      "status": "active",
+      "severity": "moderate",
+      "geography": {
+        "scope": "England"
+      },
+      "confidence": "high",
+      "description": "Mid Bristol Avon area",
+      "change_type": "new",
+      "raw_reference": null,
+      "tags": [],
+      "source_record_id": "ea:61f260d8e9afc1a1",
+      "source_native_status": "Alert",
+      "priority_model_version": "1.0",
+      "priority_score": 52,
+      "priority_band": "high",
+      "priority_basis": [
+        "severity:moderate",
+        "freshness:current",
+        "confidence:high",
+        "scope:England"
+      ]
+    },
+    {
       "id": "risk:6a8577054b9a5f8d",
       "schema_version": "1.0",
       "risk_theme": "natural_and_environmental_hazards",
@@ -2349,7 +2805,7 @@
       "source_url": "https://check-for-flooding.service.gov.uk/",
       "published_at": null,
       "observed_at": null,
-      "collected_at": "2026-11-30T13:33:31.510442+00:00",
+      "collected_at": "2026-12-01T04:13:32.978954+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
@@ -2373,6 +2829,270 @@
       ]
     },
     {
+      "id": "risk:8806b18bde839454",
+      "schema_version": "1.0",
+      "risk_theme": "natural_and_environmental_hazards",
+      "risk_domain": "flooding",
+      "hazard": "flooding",
+      "source": "Environment Agency",
+      "source_url": "https://check-for-flooding.service.gov.uk/",
+      "published_at": null,
+      "observed_at": null,
+      "collected_at": "2026-12-01T04:13:32.978954+00:00",
+      "status": "active",
+      "severity": "moderate",
+      "geography": {
+        "scope": "England"
+      },
+      "confidence": "high",
+      "description": "Upper River Derwent, Stonethwaite Beck and Derwent Water",
+      "change_type": "new",
+      "raw_reference": null,
+      "tags": [],
+      "source_record_id": "ea:a03e4f912b37df9f",
+      "source_native_status": "Alert",
+      "priority_model_version": "1.0",
+      "priority_score": 52,
+      "priority_band": "high",
+      "priority_basis": [
+        "severity:moderate",
+        "freshness:current",
+        "confidence:high",
+        "scope:England"
+      ]
+    },
+    {
+      "id": "risk:d632bd90f66db951",
+      "schema_version": "1.0",
+      "risk_theme": "natural_and_environmental_hazards",
+      "risk_domain": "flooding",
+      "hazard": "flooding",
+      "source": "Environment Agency",
+      "source_url": "https://check-for-flooding.service.gov.uk/",
+      "published_at": null,
+      "observed_at": null,
+      "collected_at": "2026-12-01T04:13:32.978954+00:00",
+      "status": "active",
+      "severity": "moderate",
+      "geography": {
+        "scope": "England"
+      },
+      "confidence": "high",
+      "description": "Severn Vyrnwy confluence",
+      "change_type": "new",
+      "raw_reference": null,
+      "tags": [],
+      "source_record_id": "ea:670e2101291a24ee",
+      "source_native_status": "Alert",
+      "priority_model_version": "1.0",
+      "priority_score": 52,
+      "priority_band": "high",
+      "priority_basis": [
+        "severity:moderate",
+        "freshness:current",
+        "confidence:high",
+        "scope:England"
+      ]
+    },
+    {
+      "id": "risk:f7abc539eb5346f4",
+      "schema_version": "1.0",
+      "risk_theme": "natural_and_environmental_hazards",
+      "risk_domain": "flooding",
+      "hazard": "flooding",
+      "source": "Environment Agency",
+      "source_url": "https://check-for-flooding.service.gov.uk/",
+      "published_at": null,
+      "observed_at": null,
+      "collected_at": "2026-12-01T04:13:32.978954+00:00",
+      "status": "active",
+      "severity": "moderate",
+      "geography": {
+        "scope": "England"
+      },
+      "confidence": "high",
+      "description": "River Dart area",
+      "change_type": "new",
+      "raw_reference": null,
+      "tags": [],
+      "source_record_id": "ea:c259fb3b8d2b83b0",
+      "source_native_status": "Alert",
+      "priority_model_version": "1.0",
+      "priority_score": 52,
+      "priority_band": "high",
+      "priority_basis": [
+        "severity:moderate",
+        "freshness:current",
+        "confidence:high",
+        "scope:England"
+      ]
+    },
+    {
+      "id": "risk:b13e56105ed471ae",
+      "schema_version": "1.0",
+      "risk_theme": "natural_and_environmental_hazards",
+      "risk_domain": "flooding",
+      "hazard": "flooding",
+      "source": "Environment Agency",
+      "source_url": "https://check-for-flooding.service.gov.uk/",
+      "published_at": null,
+      "observed_at": null,
+      "collected_at": "2026-12-01T04:13:32.978954+00:00",
+      "status": "active",
+      "severity": "moderate",
+      "geography": {
+        "scope": "England"
+      },
+      "confidence": "high",
+      "description": "West Cornwall Rivers",
+      "change_type": "new",
+      "raw_reference": null,
+      "tags": [],
+      "source_record_id": "ea:cf9a25be9683bfd6",
+      "source_native_status": "Alert",
+      "priority_model_version": "1.0",
+      "priority_score": 52,
+      "priority_band": "high",
+      "priority_basis": [
+        "severity:moderate",
+        "freshness:current",
+        "confidence:high",
+        "scope:England"
+      ]
+    },
+    {
+      "id": "risk:c9042600b76e3aa3",
+      "schema_version": "1.0",
+      "risk_theme": "natural_and_environmental_hazards",
+      "risk_domain": "flooding",
+      "hazard": "flooding",
+      "source": "Environment Agency",
+      "source_url": "https://check-for-flooding.service.gov.uk/",
+      "published_at": null,
+      "observed_at": null,
+      "collected_at": "2026-12-01T04:13:32.978954+00:00",
+      "status": "active",
+      "severity": "moderate",
+      "geography": {
+        "scope": "England"
+      },
+      "confidence": "high",
+      "description": "South Devon Rivers",
+      "change_type": "new",
+      "raw_reference": null,
+      "tags": [],
+      "source_record_id": "ea:4bca899c5f7ae2f7",
+      "source_native_status": "Alert",
+      "priority_model_version": "1.0",
+      "priority_score": 52,
+      "priority_band": "high",
+      "priority_basis": [
+        "severity:moderate",
+        "freshness:current",
+        "confidence:high",
+        "scope:England"
+      ]
+    },
+    {
+      "id": "risk:91ebe8bf6307f043",
+      "schema_version": "1.0",
+      "risk_theme": "natural_and_environmental_hazards",
+      "risk_domain": "flooding",
+      "hazard": "flooding",
+      "source": "Environment Agency",
+      "source_url": "https://check-for-flooding.service.gov.uk/",
+      "published_at": null,
+      "observed_at": null,
+      "collected_at": "2026-12-01T04:13:32.978954+00:00",
+      "status": "active",
+      "severity": "moderate",
+      "geography": {
+        "scope": "England"
+      },
+      "confidence": "high",
+      "description": "River Yealm",
+      "change_type": "new",
+      "raw_reference": null,
+      "tags": [],
+      "source_record_id": "ea:dd00e61544ffd3f2",
+      "source_native_status": "Alert",
+      "priority_model_version": "1.0",
+      "priority_score": 52,
+      "priority_band": "high",
+      "priority_basis": [
+        "severity:moderate",
+        "freshness:current",
+        "confidence:high",
+        "scope:England"
+      ]
+    },
+    {
+      "id": "risk:b2267145e747ca79",
+      "schema_version": "1.0",
+      "risk_theme": "natural_and_environmental_hazards",
+      "risk_domain": "flooding",
+      "hazard": "flooding",
+      "source": "Environment Agency",
+      "source_url": "https://check-for-flooding.service.gov.uk/",
+      "published_at": null,
+      "observed_at": null,
+      "collected_at": "2026-12-01T04:13:32.978954+00:00",
+      "status": "active",
+      "severity": "moderate",
+      "geography": {
+        "scope": "England"
+      },
+      "confidence": "high",
+      "description": "Purbeck Rivers and Streams",
+      "change_type": "new",
+      "raw_reference": null,
+      "tags": [],
+      "source_record_id": "ea:3dccf40f03fe7d1e",
+      "source_native_status": "Alert",
+      "priority_model_version": "1.0",
+      "priority_score": 52,
+      "priority_band": "high",
+      "priority_basis": [
+        "severity:moderate",
+        "freshness:current",
+        "confidence:high",
+        "scope:England"
+      ]
+    },
+    {
+      "id": "risk:971ef98319756703",
+      "schema_version": "1.0",
+      "risk_theme": "natural_and_environmental_hazards",
+      "risk_domain": "flooding",
+      "hazard": "flooding",
+      "source": "Environment Agency",
+      "source_url": "https://check-for-flooding.service.gov.uk/",
+      "published_at": null,
+      "observed_at": null,
+      "collected_at": "2026-12-01T04:13:32.978954+00:00",
+      "status": "active",
+      "severity": "high",
+      "geography": {
+        "scope": "England"
+      },
+      "confidence": "high",
+      "description": "Keswick Campsite",
+      "change_type": "new",
+      "raw_reference": null,
+      "tags": [],
+      "source_record_id": "ea:97fc6dd38a1f5a58",
+      "source_native_status": "Warning",
+      "priority_model_version": "1.0",
+      "priority_score": 78,
+      "priority_band": "immediate",
+      "priority_basis": [
+        "severity:high",
+        "freshness:current",
+        "confidence:high",
+        "scope:England"
+      ]
+    },
+    {
       "id": "risk:cd6c489ac0bc44a1",
       "schema_version": "1.0",
       "risk_theme": "natural_and_environmental_hazards",
@@ -2382,7 +3102,7 @@
       "source_url": "https://check-for-flooding.service.gov.uk/",
       "published_at": null,
       "observed_at": null,
-      "collected_at": "2026-11-30T13:33:31.510442+00:00",
+      "collected_at": "2026-12-01T04:13:32.978954+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
@@ -2406,6 +3126,39 @@
       ]
     },
     {
+      "id": "risk:ff38154a4aa840c1",
+      "schema_version": "1.0",
+      "risk_theme": "natural_and_environmental_hazards",
+      "risk_domain": "flooding",
+      "hazard": "flooding",
+      "source": "Environment Agency",
+      "source_url": "https://check-for-flooding.service.gov.uk/",
+      "published_at": null,
+      "observed_at": null,
+      "collected_at": "2026-12-01T04:13:32.978954+00:00",
+      "status": "active",
+      "severity": "moderate",
+      "geography": {
+        "scope": "England"
+      },
+      "confidence": "high",
+      "description": "Rivers Kent and Bela",
+      "change_type": "new",
+      "raw_reference": null,
+      "tags": [],
+      "source_record_id": "ea:d6dad2df06654d08",
+      "source_native_status": "Alert",
+      "priority_model_version": "1.0",
+      "priority_score": 52,
+      "priority_band": "high",
+      "priority_basis": [
+        "severity:moderate",
+        "freshness:current",
+        "confidence:high",
+        "scope:England"
+      ]
+    },
+    {
       "id": "risk:93d06fed97410a3e",
       "schema_version": "1.0",
       "risk_theme": "natural_and_environmental_hazards",
@@ -2415,7 +3168,7 @@
       "source_url": "https://check-for-flooding.service.gov.uk/",
       "published_at": null,
       "observed_at": null,
-      "collected_at": "2026-11-30T13:33:31.510442+00:00",
+      "collected_at": "2026-12-01T04:13:32.978954+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
@@ -2439,6 +3192,72 @@
       ]
     },
     {
+      "id": "risk:d57985a0401fe9a2",
+      "schema_version": "1.0",
+      "risk_theme": "natural_and_environmental_hazards",
+      "risk_domain": "flooding",
+      "hazard": "flooding",
+      "source": "Environment Agency",
+      "source_url": "https://check-for-flooding.service.gov.uk/",
+      "published_at": null,
+      "observed_at": null,
+      "collected_at": "2026-12-01T04:13:32.978954+00:00",
+      "status": "active",
+      "severity": "moderate",
+      "geography": {
+        "scope": "England"
+      },
+      "confidence": "high",
+      "description": "Rivers Lowther and Eamont",
+      "change_type": "new",
+      "raw_reference": null,
+      "tags": [],
+      "source_record_id": "ea:906940c79c1db503",
+      "source_native_status": "Alert",
+      "priority_model_version": "1.0",
+      "priority_score": 52,
+      "priority_band": "high",
+      "priority_basis": [
+        "severity:moderate",
+        "freshness:current",
+        "confidence:high",
+        "scope:England"
+      ]
+    },
+    {
+      "id": "risk:d7de249ea6d4023a",
+      "schema_version": "1.0",
+      "risk_theme": "natural_and_environmental_hazards",
+      "risk_domain": "flooding",
+      "hazard": "flooding",
+      "source": "Environment Agency",
+      "source_url": "https://check-for-flooding.service.gov.uk/",
+      "published_at": null,
+      "observed_at": null,
+      "collected_at": "2026-12-01T04:13:32.978954+00:00",
+      "status": "active",
+      "severity": "moderate",
+      "geography": {
+        "scope": "England"
+      },
+      "confidence": "high",
+      "description": "Lower River Eden",
+      "change_type": "new",
+      "raw_reference": null,
+      "tags": [],
+      "source_record_id": "ea:22ab069f16a907d9",
+      "source_native_status": "Alert",
+      "priority_model_version": "1.0",
+      "priority_score": 52,
+      "priority_band": "high",
+      "priority_basis": [
+        "severity:moderate",
+        "freshness:current",
+        "confidence:high",
+        "scope:England"
+      ]
+    },
+    {
       "id": "risk:5d9106807c83b110",
       "schema_version": "1.0",
       "risk_theme": "natural_and_environmental_hazards",
@@ -2448,7 +3267,7 @@
       "source_url": "https://check-for-flooding.service.gov.uk/",
       "published_at": null,
       "observed_at": null,
-      "collected_at": "2026-11-30T13:33:31.510442+00:00",
+      "collected_at": "2026-12-01T04:13:32.978954+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
@@ -2481,7 +3300,7 @@
       "source_url": "https://check-for-flooding.service.gov.uk/",
       "published_at": null,
       "observed_at": null,
-      "collected_at": "2026-11-30T13:33:31.510442+00:00",
+      "collected_at": "2026-12-01T04:13:32.978954+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
@@ -2505,6 +3324,105 @@
       ]
     },
     {
+      "id": "risk:2da7699cee61e544",
+      "schema_version": "1.0",
+      "risk_theme": "natural_and_environmental_hazards",
+      "risk_domain": "flooding",
+      "hazard": "flooding",
+      "source": "Environment Agency",
+      "source_url": "https://check-for-flooding.service.gov.uk/",
+      "published_at": null,
+      "observed_at": null,
+      "collected_at": "2026-12-01T04:13:32.978954+00:00",
+      "status": "active",
+      "severity": "moderate",
+      "geography": {
+        "scope": "England"
+      },
+      "confidence": "high",
+      "description": "Rivers Ehen, Calder, Irt and Esk",
+      "change_type": "new",
+      "raw_reference": null,
+      "tags": [],
+      "source_record_id": "ea:4b1b43c37758709b",
+      "source_native_status": "Alert",
+      "priority_model_version": "1.0",
+      "priority_score": 52,
+      "priority_band": "high",
+      "priority_basis": [
+        "severity:moderate",
+        "freshness:current",
+        "confidence:high",
+        "scope:England"
+      ]
+    },
+    {
+      "id": "risk:73d5efaf617833c9",
+      "schema_version": "1.0",
+      "risk_theme": "natural_and_environmental_hazards",
+      "risk_domain": "flooding",
+      "hazard": "flooding",
+      "source": "Environment Agency",
+      "source_url": "https://check-for-flooding.service.gov.uk/",
+      "published_at": null,
+      "observed_at": null,
+      "collected_at": "2026-12-01T04:13:32.978954+00:00",
+      "status": "active",
+      "severity": "moderate",
+      "geography": {
+        "scope": "England"
+      },
+      "confidence": "high",
+      "description": "Rivers Cocker, Marron and Derwent",
+      "change_type": "new",
+      "raw_reference": null,
+      "tags": [],
+      "source_record_id": "ea:93b2220a10913ffe",
+      "source_native_status": "Alert",
+      "priority_model_version": "1.0",
+      "priority_score": 52,
+      "priority_band": "high",
+      "priority_basis": [
+        "severity:moderate",
+        "freshness:current",
+        "confidence:high",
+        "scope:England"
+      ]
+    },
+    {
+      "id": "risk:1dc9238e730add48",
+      "schema_version": "1.0",
+      "risk_theme": "natural_and_environmental_hazards",
+      "risk_domain": "flooding",
+      "hazard": "flooding",
+      "source": "Environment Agency",
+      "source_url": "https://check-for-flooding.service.gov.uk/",
+      "published_at": null,
+      "observed_at": null,
+      "collected_at": "2026-12-01T04:13:32.978954+00:00",
+      "status": "active",
+      "severity": "high",
+      "geography": {
+        "scope": "England"
+      },
+      "confidence": "high",
+      "description": "River Avon from Didworthy to Aveton Gifford",
+      "change_type": "new",
+      "raw_reference": null,
+      "tags": [],
+      "source_record_id": "ea:efdc40b6997152fd",
+      "source_native_status": "Warning",
+      "priority_model_version": "1.0",
+      "priority_score": 78,
+      "priority_band": "immediate",
+      "priority_basis": [
+        "severity:high",
+        "freshness:current",
+        "confidence:high",
+        "scope:England"
+      ]
+    },
+    {
       "id": "risk:4a31503b97c2ccc6",
       "schema_version": "1.0",
       "risk_theme": "natural_and_environmental_hazards",
@@ -2514,14 +3432,14 @@
       "source_url": "https://beta.sepa.scot/flooding",
       "published_at": null,
       "observed_at": null,
-      "collected_at": "2026-11-30T13:33:31.510442+00:00",
+      "collected_at": "2026-12-01T04:13:32.978954+00:00",
       "status": "active",
       "severity": "high",
       "geography": {
         "scope": "Scotland"
       },
       "confidence": "high",
-      "description": "SEPA reports 28 current flood warning/alert item(s).",
+      "description": "SEPA reports 18 current flood warning/alert item(s).",
       "change_type": "new",
       "raw_reference": null,
       "tags": [],
@@ -2538,6 +3456,72 @@
       ]
     },
     {
+      "id": "risk:77493cd1cceaa624",
+      "schema_version": "1.0",
+      "risk_theme": "cyber",
+      "risk_domain": "cyber",
+      "hazard": "known_exploited_vulnerability",
+      "source": "CISA Known Exploited Vulnerabilities",
+      "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "published_at": null,
+      "observed_at": "2026-11-30T00:00:00+00:00",
+      "collected_at": "2026-12-01T04:13:32.978954+00:00",
+      "status": "active",
+      "severity": "unknown",
+      "geography": {
+        "scope": "international"
+      },
+      "confidence": "high",
+      "description": "CVE-2026-125160: TYPO3 CMS Information Disclosure Vulnerability",
+      "change_type": "new",
+      "raw_reference": null,
+      "tags": [],
+      "source_record_id": "CVE-2026-125160",
+      "source_native_status": null,
+      "priority_model_version": "1.0",
+      "priority_score": 9,
+      "priority_band": "monitor",
+      "priority_basis": [
+        "severity:unknown",
+        "freshness:recent",
+        "confidence:high",
+        "scope:international"
+      ]
+    },
+    {
+      "id": "risk:60594d83b21fd44b",
+      "schema_version": "1.0",
+      "risk_theme": "cyber",
+      "risk_domain": "cyber",
+      "hazard": "known_exploited_vulnerability",
+      "source": "CISA Known Exploited Vulnerabilities",
+      "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "published_at": null,
+      "observed_at": "2026-11-30T00:00:00+00:00",
+      "collected_at": "2026-12-01T04:13:32.978954+00:00",
+      "status": "active",
+      "severity": "unknown",
+      "geography": {
+        "scope": "international"
+      },
+      "confidence": "high",
+      "description": "CVE-2026-61500: Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability",
+      "change_type": "new",
+      "raw_reference": null,
+      "tags": [],
+      "source_record_id": "CVE-2026-61500",
+      "source_native_status": null,
+      "priority_model_version": "1.0",
+      "priority_score": 9,
+      "priority_band": "monitor",
+      "priority_basis": [
+        "severity:unknown",
+        "freshness:recent",
+        "confidence:high",
+        "scope:international"
+      ]
+    },
+    {
       "id": "risk:d5a049b3c8c01dad",
       "schema_version": "1.0",
       "risk_theme": "cyber",
@@ -2547,7 +3531,7 @@
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "published_at": null,
       "observed_at": "2026-11-27T00:00:00+00:00",
-      "collected_at": "2026-11-30T13:33:31.510442+00:00",
+      "collected_at": "2026-12-01T04:13:32.978954+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -2580,7 +3564,7 @@
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "published_at": null,
       "observed_at": "2026-11-27T00:00:00+00:00",
-      "collected_at": "2026-11-30T13:33:31.510442+00:00",
+      "collected_at": "2026-12-01T04:13:32.978954+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -2613,7 +3597,7 @@
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "published_at": null,
       "observed_at": "2026-11-27T00:00:00+00:00",
-      "collected_at": "2026-11-30T13:33:31.510442+00:00",
+      "collected_at": "2026-12-01T04:13:32.978954+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -2646,7 +3630,7 @@
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "published_at": null,
       "observed_at": "2026-11-25T00:00:00+00:00",
-      "collected_at": "2026-11-30T13:33:31.510442+00:00",
+      "collected_at": "2026-12-01T04:13:32.978954+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -2679,7 +3663,7 @@
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "published_at": null,
       "observed_at": "2026-11-25T00:00:00+00:00",
-      "collected_at": "2026-11-30T13:33:31.510442+00:00",
+      "collected_at": "2026-12-01T04:13:32.978954+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -2712,7 +3696,7 @@
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "published_at": null,
       "observed_at": "2026-11-25T00:00:00+00:00",
-      "collected_at": "2026-11-30T13:33:31.510442+00:00",
+      "collected_at": "2026-12-01T04:13:32.978954+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -2745,7 +3729,7 @@
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "published_at": null,
       "observed_at": "2026-11-25T00:00:00+00:00",
-      "collected_at": "2026-11-30T13:33:31.510442+00:00",
+      "collected_at": "2026-12-01T04:13:32.978954+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -2778,7 +3762,7 @@
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "published_at": null,
       "observed_at": "2026-11-25T00:00:00+00:00",
-      "collected_at": "2026-11-30T13:33:31.510442+00:00",
+      "collected_at": "2026-12-01T04:13:32.978954+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -2811,7 +3795,7 @@
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "published_at": null,
       "observed_at": "2026-11-25T00:00:00+00:00",
-      "collected_at": "2026-11-30T13:33:31.510442+00:00",
+      "collected_at": "2026-12-01T04:13:32.978954+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -2844,7 +3828,7 @@
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "published_at": null,
       "observed_at": "2026-11-25T00:00:00+00:00",
-      "collected_at": "2026-11-30T13:33:31.510442+00:00",
+      "collected_at": "2026-12-01T04:13:32.978954+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -2877,7 +3861,7 @@
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "published_at": null,
       "observed_at": "2026-11-25T00:00:00+00:00",
-      "collected_at": "2026-11-30T13:33:31.510442+00:00",
+      "collected_at": "2026-12-01T04:13:32.978954+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -2910,7 +3894,7 @@
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "published_at": null,
       "observed_at": "2026-11-25T00:00:00+00:00",
-      "collected_at": "2026-11-30T13:33:31.510442+00:00",
+      "collected_at": "2026-12-01T04:13:32.978954+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -2943,7 +3927,7 @@
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "published_at": null,
       "observed_at": "2026-11-25T00:00:00+00:00",
-      "collected_at": "2026-11-30T13:33:31.510442+00:00",
+      "collected_at": "2026-12-01T04:13:32.978954+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -2976,7 +3960,7 @@
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "published_at": null,
       "observed_at": "2026-11-24T00:00:00+00:00",
-      "collected_at": "2026-11-30T13:33:31.510442+00:00",
+      "collected_at": "2026-12-01T04:13:32.978954+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -2990,7 +3974,7 @@
       "source_record_id": "CVE-2026-132224",
       "source_native_status": null,
       "priority_model_version": "1.0",
-      "priority_score": 7,
+      "priority_score": 5,
       "priority_band": "monitor",
       "priority_basis": [
         "severity:unknown",
@@ -3009,7 +3993,7 @@
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "published_at": null,
       "observed_at": "2026-11-24T00:00:00+00:00",
-      "collected_at": "2026-11-30T13:33:31.510442+00:00",
+      "collected_at": "2026-12-01T04:13:32.978954+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -3023,7 +4007,7 @@
       "source_record_id": "CVE-2026-131914",
       "source_native_status": null,
       "priority_model_version": "1.0",
-      "priority_score": 7,
+      "priority_score": 5,
       "priority_band": "monitor",
       "priority_basis": [
         "severity:unknown",
@@ -3042,7 +4026,7 @@
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "published_at": null,
       "observed_at": "2026-11-24T00:00:00+00:00",
-      "collected_at": "2026-11-30T13:33:31.510442+00:00",
+      "collected_at": "2026-12-01T04:13:32.978954+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -3056,7 +4040,7 @@
       "source_record_id": "CVE-2026-132165",
       "source_native_status": null,
       "priority_model_version": "1.0",
-      "priority_score": 7,
+      "priority_score": 5,
       "priority_band": "monitor",
       "priority_basis": [
         "severity:unknown",
@@ -3075,7 +4059,7 @@
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "published_at": null,
       "observed_at": "2026-11-23T00:00:00+00:00",
-      "collected_at": "2026-11-30T13:33:31.510442+00:00",
+      "collected_at": "2026-12-01T04:13:32.978954+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -3108,7 +4092,7 @@
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "published_at": null,
       "observed_at": "2026-11-23T00:00:00+00:00",
-      "collected_at": "2026-11-30T13:33:31.510442+00:00",
+      "collected_at": "2026-12-01T04:13:32.978954+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -3141,7 +4125,7 @@
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "published_at": null,
       "observed_at": "2026-11-20T00:00:00+00:00",
-      "collected_at": "2026-11-30T13:33:31.510442+00:00",
+      "collected_at": "2026-12-01T04:13:32.978954+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -3174,7 +4158,7 @@
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "published_at": null,
       "observed_at": "2026-11-20T00:00:00+00:00",
-      "collected_at": "2026-11-30T13:33:31.510442+00:00",
+      "collected_at": "2026-12-01T04:13:32.978954+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -3207,7 +4191,7 @@
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "published_at": null,
       "observed_at": "2026-11-20T00:00:00+00:00",
-      "collected_at": "2026-11-30T13:33:31.510442+00:00",
+      "collected_at": "2026-12-01T04:13:32.978954+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -3240,7 +4224,7 @@
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "published_at": null,
       "observed_at": "2026-11-20T00:00:00+00:00",
-      "collected_at": "2026-11-30T13:33:31.510442+00:00",
+      "collected_at": "2026-12-01T04:13:32.978954+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -3273,7 +4257,7 @@
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "published_at": null,
       "observed_at": "2026-11-18T00:00:00+00:00",
-      "collected_at": "2026-11-30T13:33:31.510442+00:00",
+      "collected_at": "2026-12-01T04:13:32.978954+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -3306,7 +4290,7 @@
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "published_at": null,
       "observed_at": "2026-11-18T00:00:00+00:00",
-      "collected_at": "2026-11-30T13:33:31.510442+00:00",
+      "collected_at": "2026-12-01T04:13:32.978954+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -3339,7 +4323,7 @@
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "published_at": null,
       "observed_at": "2026-11-18T00:00:00+00:00",
-      "collected_at": "2026-11-30T13:33:31.510442+00:00",
+      "collected_at": "2026-12-01T04:13:32.978954+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -3372,7 +4356,7 @@
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "published_at": null,
       "observed_at": "2026-11-18T00:00:00+00:00",
-      "collected_at": "2026-11-30T13:33:31.510442+00:00",
+      "collected_at": "2026-12-01T04:13:32.978954+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -3405,7 +4389,7 @@
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "published_at": null,
       "observed_at": "2026-11-17T00:00:00+00:00",
-      "collected_at": "2026-11-30T13:33:31.510442+00:00",
+      "collected_at": "2026-12-01T04:13:32.978954+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -3438,7 +4422,7 @@
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "published_at": null,
       "observed_at": "2026-11-13T00:00:00+00:00",
-      "collected_at": "2026-11-30T13:33:31.510442+00:00",
+      "collected_at": "2026-12-01T04:13:32.978954+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -3471,7 +4455,7 @@
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "published_at": null,
       "observed_at": "2026-11-13T00:00:00+00:00",
-      "collected_at": "2026-11-30T13:33:31.510442+00:00",
+      "collected_at": "2026-12-01T04:13:32.978954+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -3504,7 +4488,7 @@
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "published_at": null,
       "observed_at": "2026-11-10T00:00:00+00:00",
-      "collected_at": "2026-11-30T13:33:31.510442+00:00",
+      "collected_at": "2026-12-01T04:13:32.978954+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -3537,7 +4521,7 @@
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "published_at": null,
       "observed_at": "2026-11-10T00:00:00+00:00",
-      "collected_at": "2026-11-30T13:33:31.510442+00:00",
+      "collected_at": "2026-12-01T04:13:32.978954+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -3570,7 +4554,7 @@
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "published_at": null,
       "observed_at": "2026-11-10T00:00:00+00:00",
-      "collected_at": "2026-11-30T13:33:31.510442+00:00",
+      "collected_at": "2026-12-01T04:13:32.978954+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -3603,7 +4587,7 @@
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "published_at": null,
       "observed_at": "2026-11-10T00:00:00+00:00",
-      "collected_at": "2026-11-30T13:33:31.510442+00:00",
+      "collected_at": "2026-12-01T04:13:32.978954+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -3636,7 +4620,7 @@
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "published_at": null,
       "observed_at": "2026-11-10T00:00:00+00:00",
-      "collected_at": "2026-11-30T13:33:31.510442+00:00",
+      "collected_at": "2026-12-01T04:13:32.978954+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -3669,7 +4653,7 @@
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "published_at": null,
       "observed_at": "2026-11-10T00:00:00+00:00",
-      "collected_at": "2026-11-30T13:33:31.510442+00:00",
+      "collected_at": "2026-12-01T04:13:32.978954+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -3702,7 +4686,7 @@
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "published_at": null,
       "observed_at": "2026-11-09T00:00:00+00:00",
-      "collected_at": "2026-11-30T13:33:31.510442+00:00",
+      "collected_at": "2026-12-01T04:13:32.978954+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -3735,7 +4719,7 @@
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "published_at": null,
       "observed_at": "2026-11-09T00:00:00+00:00",
-      "collected_at": "2026-11-30T13:33:31.510442+00:00",
+      "collected_at": "2026-12-01T04:13:32.978954+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -3768,7 +4752,7 @@
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "published_at": null,
       "observed_at": "2026-11-09T00:00:00+00:00",
-      "collected_at": "2026-11-30T13:33:31.510442+00:00",
+      "collected_at": "2026-12-01T04:13:32.978954+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -3801,7 +4785,7 @@
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "published_at": null,
       "observed_at": "2026-11-09T00:00:00+00:00",
-      "collected_at": "2026-11-30T13:33:31.510442+00:00",
+      "collected_at": "2026-12-01T04:13:32.978954+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -3834,7 +4818,7 @@
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "published_at": null,
       "observed_at": "2026-11-06T00:00:00+00:00",
-      "collected_at": "2026-11-30T13:33:31.510442+00:00",
+      "collected_at": "2026-12-01T04:13:32.978954+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -3867,7 +4851,7 @@
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "published_at": null,
       "observed_at": "2026-11-04T00:00:00+00:00",
-      "collected_at": "2026-11-30T13:33:31.510442+00:00",
+      "collected_at": "2026-12-01T04:13:32.978954+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -3900,7 +4884,7 @@
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "published_at": null,
       "observed_at": "2026-11-03T00:00:00+00:00",
-      "collected_at": "2026-11-30T13:33:31.510442+00:00",
+      "collected_at": "2026-12-01T04:13:32.978954+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -3933,7 +4917,7 @@
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "published_at": null,
       "observed_at": "2026-10-30T00:00:00+00:00",
-      "collected_at": "2026-11-30T13:33:31.510442+00:00",
+      "collected_at": "2026-12-01T04:13:32.978954+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -3966,7 +4950,7 @@
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "published_at": null,
       "observed_at": "2026-10-30T00:00:00+00:00",
-      "collected_at": "2026-11-30T13:33:31.510442+00:00",
+      "collected_at": "2026-12-01T04:13:32.978954+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -3999,7 +4983,7 @@
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "published_at": null,
       "observed_at": "2026-10-29T00:00:00+00:00",
-      "collected_at": "2026-11-30T13:33:31.510442+00:00",
+      "collected_at": "2026-12-01T04:13:32.978954+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -4032,7 +5016,7 @@
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "published_at": null,
       "observed_at": "2026-10-29T00:00:00+00:00",
-      "collected_at": "2026-11-30T13:33:31.510442+00:00",
+      "collected_at": "2026-12-01T04:13:32.978954+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -4065,7 +5049,7 @@
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "published_at": null,
       "observed_at": "2026-10-28T00:00:00+00:00",
-      "collected_at": "2026-11-30T13:33:31.510442+00:00",
+      "collected_at": "2026-12-01T04:13:32.978954+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -4098,7 +5082,7 @@
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "published_at": null,
       "observed_at": "2026-10-28T00:00:00+00:00",
-      "collected_at": "2026-11-30T13:33:31.510442+00:00",
+      "collected_at": "2026-12-01T04:13:32.978954+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -4122,72 +5106,6 @@
       ]
     },
     {
-      "id": "risk:5eaaf79b83142eab",
-      "schema_version": "1.0",
-      "risk_theme": "cyber",
-      "risk_domain": "cyber",
-      "hazard": "known_exploited_vulnerability",
-      "source": "CISA Known Exploited Vulnerabilities",
-      "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-      "published_at": null,
-      "observed_at": "2026-10-27T00:00:00+00:00",
-      "collected_at": "2026-11-30T13:33:31.510442+00:00",
-      "status": "active",
-      "severity": "unknown",
-      "geography": {
-        "scope": "international"
-      },
-      "confidence": "high",
-      "description": "CVE-2026-48356: Adobe Commerce and Magento Unrestricted Upload of File with Dangerous Type Vulnerability",
-      "change_type": "new",
-      "raw_reference": null,
-      "tags": [],
-      "source_record_id": "CVE-2026-48356",
-      "source_native_status": null,
-      "priority_model_version": "1.0",
-      "priority_score": 2,
-      "priority_band": "monitor",
-      "priority_basis": [
-        "severity:unknown",
-        "freshness:old",
-        "confidence:high",
-        "scope:international"
-      ]
-    },
-    {
-      "id": "risk:9bf7394ccd5a072e",
-      "schema_version": "1.0",
-      "risk_theme": "cyber",
-      "risk_domain": "cyber",
-      "hazard": "known_exploited_vulnerability",
-      "source": "CISA Known Exploited Vulnerabilities",
-      "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-      "published_at": null,
-      "observed_at": "2026-10-27T00:00:00+00:00",
-      "collected_at": "2026-11-30T13:33:31.510442+00:00",
-      "status": "active",
-      "severity": "unknown",
-      "geography": {
-        "scope": "international"
-      },
-      "confidence": "high",
-      "description": "CVE-2026-111497: Google Brotli Unchecked Return Value Vulnerability",
-      "change_type": "new",
-      "raw_reference": null,
-      "tags": [],
-      "source_record_id": "CVE-2026-111497",
-      "source_native_status": null,
-      "priority_model_version": "1.0",
-      "priority_score": 2,
-      "priority_band": "monitor",
-      "priority_basis": [
-        "severity:unknown",
-        "freshness:old",
-        "confidence:high",
-        "scope:international"
-      ]
-    },
-    {
       "id": "risk:b4eac95b7e87b46b",
       "schema_version": "1.0",
       "risk_theme": "human_animal_and_plant_health",
@@ -4197,7 +5115,7 @@
       "source_url": "https://ukhsa-dashboard.data.gov.uk/syndromic-surveillance/respiratory-conditions",
       "published_at": null,
       "observed_at": "2026-11-22T00:00:00+00:00",
-      "collected_at": "2026-11-30T13:33:31.510442+00:00",
+      "collected_at": "2026-12-01T04:13:32.978954+00:00",
       "status": "monitoring",
       "severity": "unknown",
       "geography": {
@@ -4230,7 +5148,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-55-2026",
       "published_at": "2026-11-26T18:43:15.12Z",
       "observed_at": null,
-      "collected_at": "2026-11-30T13:33:31.510442+00:00",
+      "collected_at": "2026-12-01T04:13:32.978954+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -4263,7 +5181,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-prin-55-2026",
       "published_at": "2026-11-25T16:48:45.905Z",
       "observed_at": null,
-      "collected_at": "2026-11-30T13:33:31.510442+00:00",
+      "collected_at": "2026-12-01T04:13:32.978954+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -4296,7 +5214,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-54-2026",
       "published_at": "2026-11-25T12:08:12.251Z",
       "observed_at": null,
-      "collected_at": "2026-11-30T13:33:31.510442+00:00",
+      "collected_at": "2026-12-01T04:13:32.978954+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -4329,7 +5247,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-prin-54-2026",
       "published_at": "2026-11-21T17:53:41.153Z",
       "observed_at": null,
-      "collected_at": "2026-11-30T13:33:31.510442+00:00",
+      "collected_at": "2026-12-01T04:13:32.978954+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -4362,7 +5280,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-prin-53-2026",
       "published_at": "2026-11-18T18:16:36.249Z",
       "observed_at": null,
-      "collected_at": "2026-11-30T13:33:31.510442+00:00",
+      "collected_at": "2026-12-01T04:13:32.978954+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -4395,7 +5313,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-53-2026",
       "published_at": "2026-11-13T18:29:17.594Z",
       "observed_at": null,
-      "collected_at": "2026-11-30T13:33:31.510442+00:00",
+      "collected_at": "2026-12-01T04:13:32.978954+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -4428,7 +5346,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-52-2026",
       "published_at": "2026-11-10T20:44:14.168Z",
       "observed_at": null,
-      "collected_at": "2026-11-30T13:33:31.510442+00:00",
+      "collected_at": "2026-12-01T04:13:32.978954+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -4461,7 +5379,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-prin-52-2026",
       "published_at": "2026-11-10T12:26:09.762Z",
       "observed_at": null,
-      "collected_at": "2026-11-30T13:33:31.510442+00:00",
+      "collected_at": "2026-12-01T04:13:32.978954+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -4494,7 +5412,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-51-2026",
       "published_at": "2026-11-05T12:46:12.397Z",
       "observed_at": null,
-      "collected_at": "2026-11-30T13:33:31.510442+00:00",
+      "collected_at": "2026-12-01T04:13:32.978954+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -4527,7 +5445,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-50-2026-update-1",
       "published_at": "2026-11-01T17:25:55.185Z",
       "observed_at": null,
-      "collected_at": "2026-11-30T13:33:31.510442+00:00",
+      "collected_at": "2026-12-01T04:13:32.978954+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -4560,7 +5478,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-50-2026",
       "published_at": "2026-10-30T18:35:29.237Z",
       "observed_at": null,
-      "collected_at": "2026-11-30T13:33:31.510442+00:00",
+      "collected_at": "2026-12-01T04:13:32.978954+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -4593,7 +5511,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-49-2026",
       "published_at": "2026-10-24T13:04:38.17Z",
       "observed_at": null,
-      "collected_at": "2026-11-30T13:33:31.510442+00:00",
+      "collected_at": "2026-12-01T04:13:32.978954+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -4626,7 +5544,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-prin-51-2026",
       "published_at": "2026-10-23T17:50:45.95Z",
       "observed_at": null,
-      "collected_at": "2026-11-30T13:33:31.510442+00:00",
+      "collected_at": "2026-12-01T04:13:32.978954+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -4659,7 +5577,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-prin-50-2026",
       "published_at": "2026-10-21T14:45:34.157Z",
       "observed_at": null,
-      "collected_at": "2026-11-30T13:33:31.510442+00:00",
+      "collected_at": "2026-12-01T04:13:32.978954+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -4692,7 +5610,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-48-2026",
       "published_at": "2026-10-21T11:39:29.034Z",
       "observed_at": null,
-      "collected_at": "2026-11-30T13:33:31.510442+00:00",
+      "collected_at": "2026-12-01T04:13:32.978954+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -4725,7 +5643,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-47-2026",
       "published_at": "2026-10-18T12:15:39.76Z",
       "observed_at": null,
-      "collected_at": "2026-11-30T13:33:31.510442+00:00",
+      "collected_at": "2026-12-01T04:13:32.978954+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -4758,7 +5676,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-46-2026",
       "published_at": "2026-10-15T12:42:16.282Z",
       "observed_at": null,
-      "collected_at": "2026-11-30T13:33:31.510442+00:00",
+      "collected_at": "2026-12-01T04:13:32.978954+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -4791,7 +5709,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-45-2026-update-1",
       "published_at": "2026-10-14T18:48:17.157Z",
       "observed_at": null,
-      "collected_at": "2026-11-30T13:33:31.510442+00:00",
+      "collected_at": "2026-12-01T04:13:32.978954+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -4824,7 +5742,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-prin-49-2026",
       "published_at": "2026-10-13T18:21:06.975Z",
       "observed_at": null,
-      "collected_at": "2026-11-30T13:33:31.510442+00:00",
+      "collected_at": "2026-12-01T04:13:32.978954+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -4857,7 +5775,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-45-2026",
       "published_at": "2026-10-13T16:34:52.072Z",
       "observed_at": null,
-      "collected_at": "2026-11-30T13:33:31.510442+00:00",
+      "collected_at": "2026-12-01T04:13:32.978954+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -4890,7 +5808,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-fafa-03-2026",
       "published_at": "2026-10-11T09:42:12.916Z",
       "observed_at": null,
-      "collected_at": "2026-11-30T13:33:31.510442+00:00",
+      "collected_at": "2026-12-01T04:13:32.978954+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -4923,7 +5841,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-prin-48-2026",
       "published_at": "2026-10-08T20:51:06.928Z",
       "observed_at": null,
-      "collected_at": "2026-11-30T13:33:31.510442+00:00",
+      "collected_at": "2026-12-01T04:13:32.978954+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -4956,7 +5874,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-44-2026",
       "published_at": "2026-10-03T15:32:31.29Z",
       "observed_at": null,
-      "collected_at": "2026-11-30T13:33:31.510442+00:00",
+      "collected_at": "2026-12-01T04:13:32.978954+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -4989,7 +5907,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-43-2026",
       "published_at": "2026-10-02T16:39:31.821Z",
       "observed_at": null,
-      "collected_at": "2026-11-30T13:33:31.510442+00:00",
+      "collected_at": "2026-12-01T04:13:32.978954+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -5022,7 +5940,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-prin-47-2026-update-1",
       "published_at": "2026-09-25T13:00:40.592Z",
       "observed_at": null,
-      "collected_at": "2026-11-30T13:33:31.510442+00:00",
+      "collected_at": "2026-12-01T04:13:32.978954+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -5046,6 +5964,105 @@
       ]
     },
     {
+      "id": "risk:9bd031231a784fec",
+      "schema_version": "1.0",
+      "risk_theme": "natural_and_environmental_hazards",
+      "risk_domain": "other",
+      "hazard": "earthquake",
+      "source": "USGS Earthquake Hazards Program",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/feed/",
+      "published_at": null,
+      "observed_at": "2026-11-30T21:52:37.421000+00:00",
+      "collected_at": "2026-12-01T04:13:32.978954+00:00",
+      "status": "active",
+      "severity": "moderate",
+      "geography": {
+        "scope": "international"
+      },
+      "confidence": "high",
+      "description": "M5 earthquake: South Sandwich Islands region.",
+      "change_type": "new",
+      "raw_reference": null,
+      "tags": [],
+      "source_record_id": "us6000uemg",
+      "source_native_status": null,
+      "priority_model_version": "1.0",
+      "priority_score": 27,
+      "priority_band": "moderate",
+      "priority_basis": [
+        "severity:moderate",
+        "freshness:recent",
+        "confidence:high",
+        "scope:international"
+      ]
+    },
+    {
+      "id": "risk:f27b6135dd54c662",
+      "schema_version": "1.0",
+      "risk_theme": "natural_and_environmental_hazards",
+      "risk_domain": "other",
+      "hazard": "earthquake",
+      "source": "USGS Earthquake Hazards Program",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/feed/",
+      "published_at": null,
+      "observed_at": "2026-11-30T20:24:18.219000+00:00",
+      "collected_at": "2026-12-01T04:13:32.978954+00:00",
+      "status": "active",
+      "severity": "moderate",
+      "geography": {
+        "scope": "international"
+      },
+      "confidence": "high",
+      "description": "M5.2 earthquake: 269 km ESE of Attu Station, Alaska.",
+      "change_type": "new",
+      "raw_reference": null,
+      "tags": [],
+      "source_record_id": "us6000ueli",
+      "source_native_status": null,
+      "priority_model_version": "1.0",
+      "priority_score": 27,
+      "priority_band": "moderate",
+      "priority_basis": [
+        "severity:moderate",
+        "freshness:recent",
+        "confidence:high",
+        "scope:international"
+      ]
+    },
+    {
+      "id": "risk:66431f827194346a",
+      "schema_version": "1.0",
+      "risk_theme": "natural_and_environmental_hazards",
+      "risk_domain": "other",
+      "hazard": "earthquake",
+      "source": "USGS Earthquake Hazards Program",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/feed/",
+      "published_at": null,
+      "observed_at": "2026-11-30T13:36:01.024000+00:00",
+      "collected_at": "2026-12-01T04:13:32.978954+00:00",
+      "status": "active",
+      "severity": "high",
+      "geography": {
+        "scope": "international"
+      },
+      "confidence": "high",
+      "description": "M6.8 earthquake: 4 km ESE of Nueva Palestina, Mexico.",
+      "change_type": "new",
+      "raw_reference": null,
+      "tags": [],
+      "source_record_id": "us6000uei4",
+      "source_native_status": null,
+      "priority_model_version": "1.0",
+      "priority_score": 41,
+      "priority_band": "moderate",
+      "priority_basis": [
+        "severity:high",
+        "freshness:recent",
+        "confidence:high",
+        "scope:international"
+      ]
+    },
+    {
       "id": "risk:0fc81db5cf055928",
       "schema_version": "1.0",
       "risk_theme": "natural_and_environmental_hazards",
@@ -5055,7 +6072,7 @@
       "source_url": "https://earthquake.usgs.gov/earthquakes/feed/",
       "published_at": null,
       "observed_at": "2026-11-30T13:00:00.599000+00:00",
-      "collected_at": "2026-11-30T13:33:31.510442+00:00",
+      "collected_at": "2026-12-01T04:13:32.978954+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
@@ -5069,11 +6086,11 @@
       "source_record_id": "us6000uei0",
       "source_native_status": null,
       "priority_model_version": "1.0",
-      "priority_score": 30,
+      "priority_score": 27,
       "priority_band": "moderate",
       "priority_basis": [
         "severity:moderate",
-        "freshness:current",
+        "freshness:recent",
         "confidence:high",
         "scope:international"
       ]
@@ -5088,7 +6105,7 @@
       "source_url": "https://earthquake.usgs.gov/earthquakes/feed/",
       "published_at": null,
       "observed_at": "2026-11-30T12:53:16.359000+00:00",
-      "collected_at": "2026-11-30T13:33:31.510442+00:00",
+      "collected_at": "2026-12-01T04:13:32.978954+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
@@ -5102,11 +6119,11 @@
       "source_record_id": "us6000uehy",
       "source_native_status": null,
       "priority_model_version": "1.0",
-      "priority_score": 30,
+      "priority_score": 27,
       "priority_band": "moderate",
       "priority_basis": [
         "severity:moderate",
-        "freshness:current",
+        "freshness:recent",
         "confidence:high",
         "scope:international"
       ]
@@ -5121,7 +6138,7 @@
       "source_url": "https://earthquake.usgs.gov/earthquakes/feed/",
       "published_at": null,
       "observed_at": "2026-11-30T10:33:59.363000+00:00",
-      "collected_at": "2026-11-30T13:33:31.510442+00:00",
+      "collected_at": "2026-12-01T04:13:32.978954+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
@@ -5135,11 +6152,11 @@
       "source_record_id": "us6000uehk",
       "source_native_status": null,
       "priority_model_version": "1.0",
-      "priority_score": 30,
+      "priority_score": 27,
       "priority_band": "moderate",
       "priority_basis": [
         "severity:moderate",
-        "freshness:current",
+        "freshness:recent",
         "confidence:high",
         "scope:international"
       ]
@@ -5154,7 +6171,7 @@
       "source_url": "https://earthquake.usgs.gov/earthquakes/feed/",
       "published_at": null,
       "observed_at": "2026-11-30T10:32:20.269000+00:00",
-      "collected_at": "2026-11-30T13:33:31.510442+00:00",
+      "collected_at": "2026-12-01T04:13:32.978954+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
@@ -5168,11 +6185,11 @@
       "source_record_id": "us6000uehf",
       "source_native_status": null,
       "priority_model_version": "1.0",
-      "priority_score": 30,
+      "priority_score": 27,
       "priority_band": "moderate",
       "priority_basis": [
         "severity:moderate",
-        "freshness:current",
+        "freshness:recent",
         "confidence:high",
         "scope:international"
       ]
@@ -5187,7 +6204,7 @@
       "source_url": "https://earthquake.usgs.gov/earthquakes/feed/",
       "published_at": null,
       "observed_at": "2026-11-30T07:12:25.239000+00:00",
-      "collected_at": "2026-11-30T13:33:31.510442+00:00",
+      "collected_at": "2026-12-01T04:13:32.978954+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
@@ -5220,7 +6237,7 @@
       "source_url": "https://earthquake.usgs.gov/earthquakes/feed/",
       "published_at": null,
       "observed_at": "2026-11-30T06:52:54.844000+00:00",
-      "collected_at": "2026-11-30T13:33:31.510442+00:00",
+      "collected_at": "2026-12-01T04:13:32.978954+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
@@ -5253,7 +6270,7 @@
       "source_url": "https://earthquake.usgs.gov/earthquakes/feed/",
       "published_at": null,
       "observed_at": "2026-11-30T05:21:59.417000+00:00",
-      "collected_at": "2026-11-30T13:33:31.510442+00:00",
+      "collected_at": "2026-12-01T04:13:32.978954+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
@@ -5286,7 +6303,7 @@
       "source_url": "https://earthquake.usgs.gov/earthquakes/feed/",
       "published_at": null,
       "observed_at": "2026-11-30T05:18:25.936000+00:00",
-      "collected_at": "2026-11-30T13:33:31.510442+00:00",
+      "collected_at": "2026-12-01T04:13:32.978954+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
@@ -5310,237 +6327,6 @@
       ]
     },
     {
-      "id": "risk:f928524d7746848d",
-      "schema_version": "1.0",
-      "risk_theme": "natural_and_environmental_hazards",
-      "risk_domain": "other",
-      "hazard": "earthquake",
-      "source": "USGS Earthquake Hazards Program",
-      "source_url": "https://earthquake.usgs.gov/earthquakes/feed/",
-      "published_at": null,
-      "observed_at": "2026-11-30T03:35:07.213000+00:00",
-      "collected_at": "2026-11-30T13:33:31.510442+00:00",
-      "status": "active",
-      "severity": "moderate",
-      "geography": {
-        "scope": "international"
-      },
-      "confidence": "high",
-      "description": "M5.6 earthquake: 287 km ESE of Attu Station, Alaska.",
-      "change_type": "new",
-      "raw_reference": null,
-      "tags": [],
-      "source_record_id": "us6000ueee",
-      "source_native_status": null,
-      "priority_model_version": "1.0",
-      "priority_score": 27,
-      "priority_band": "moderate",
-      "priority_basis": [
-        "severity:moderate",
-        "freshness:recent",
-        "confidence:high",
-        "scope:international"
-      ]
-    },
-    {
-      "id": "risk:d455037c73e71e69",
-      "schema_version": "1.0",
-      "risk_theme": "natural_and_environmental_hazards",
-      "risk_domain": "other",
-      "hazard": "earthquake",
-      "source": "USGS Earthquake Hazards Program",
-      "source_url": "https://earthquake.usgs.gov/earthquakes/feed/",
-      "published_at": null,
-      "observed_at": "2026-11-30T03:18:11.468000+00:00",
-      "collected_at": "2026-11-30T13:33:31.510442+00:00",
-      "status": "active",
-      "severity": "moderate",
-      "geography": {
-        "scope": "international"
-      },
-      "confidence": "high",
-      "description": "M5.4 earthquake: 284 km ESE of Attu Station, Alaska.",
-      "change_type": "new",
-      "raw_reference": null,
-      "tags": [],
-      "source_record_id": "us6000ueea",
-      "source_native_status": null,
-      "priority_model_version": "1.0",
-      "priority_score": 27,
-      "priority_band": "moderate",
-      "priority_basis": [
-        "severity:moderate",
-        "freshness:recent",
-        "confidence:high",
-        "scope:international"
-      ]
-    },
-    {
-      "id": "risk:f82f664e66c67265",
-      "schema_version": "1.0",
-      "risk_theme": "natural_and_environmental_hazards",
-      "risk_domain": "other",
-      "hazard": "earthquake",
-      "source": "USGS Earthquake Hazards Program",
-      "source_url": "https://earthquake.usgs.gov/earthquakes/feed/",
-      "published_at": null,
-      "observed_at": "2026-11-30T03:12:50.907000+00:00",
-      "collected_at": "2026-11-30T13:33:31.510442+00:00",
-      "status": "active",
-      "severity": "high",
-      "geography": {
-        "scope": "international"
-      },
-      "confidence": "high",
-      "description": "M6 earthquake: 287 km ESE of Attu Station, Alaska.",
-      "change_type": "new",
-      "raw_reference": null,
-      "tags": [],
-      "source_record_id": "us6000uee7",
-      "source_native_status": null,
-      "priority_model_version": "1.0",
-      "priority_score": 41,
-      "priority_band": "moderate",
-      "priority_basis": [
-        "severity:high",
-        "freshness:recent",
-        "confidence:high",
-        "scope:international"
-      ]
-    },
-    {
-      "id": "risk:11667d0df086b062",
-      "schema_version": "1.0",
-      "risk_theme": "natural_and_environmental_hazards",
-      "risk_domain": "other",
-      "hazard": "earthquake",
-      "source": "USGS Earthquake Hazards Program",
-      "source_url": "https://earthquake.usgs.gov/earthquakes/feed/",
-      "published_at": null,
-      "observed_at": "2026-11-30T03:07:41.480000+00:00",
-      "collected_at": "2026-11-30T13:33:31.510442+00:00",
-      "status": "active",
-      "severity": "high",
-      "geography": {
-        "scope": "international"
-      },
-      "confidence": "high",
-      "description": "M7.4 earthquake: 295 km ESE of Attu Station, Alaska.",
-      "change_type": "new",
-      "raw_reference": null,
-      "tags": [],
-      "source_record_id": "us6000uee5",
-      "source_native_status": null,
-      "priority_model_version": "1.0",
-      "priority_score": 41,
-      "priority_band": "moderate",
-      "priority_basis": [
-        "severity:high",
-        "freshness:recent",
-        "confidence:high",
-        "scope:international"
-      ]
-    },
-    {
-      "id": "risk:186f1d108936d0b2",
-      "schema_version": "1.0",
-      "risk_theme": "natural_and_environmental_hazards",
-      "risk_domain": "other",
-      "hazard": "earthquake",
-      "source": "USGS Earthquake Hazards Program",
-      "source_url": "https://earthquake.usgs.gov/earthquakes/feed/",
-      "published_at": null,
-      "observed_at": "2026-11-30T02:48:30.339000+00:00",
-      "collected_at": "2026-11-30T13:33:31.510442+00:00",
-      "status": "active",
-      "severity": "moderate",
-      "geography": {
-        "scope": "international"
-      },
-      "confidence": "high",
-      "description": "M5.1 earthquake: 78 km NNW of Thang, India.",
-      "change_type": "new",
-      "raw_reference": null,
-      "tags": [],
-      "source_record_id": "us6000uee1",
-      "source_native_status": null,
-      "priority_model_version": "1.0",
-      "priority_score": 27,
-      "priority_band": "moderate",
-      "priority_basis": [
-        "severity:moderate",
-        "freshness:recent",
-        "confidence:high",
-        "scope:international"
-      ]
-    },
-    {
-      "id": "risk:5e65644a974b3c3e",
-      "schema_version": "1.0",
-      "risk_theme": "natural_and_environmental_hazards",
-      "risk_domain": "other",
-      "hazard": "earthquake",
-      "source": "USGS Earthquake Hazards Program",
-      "source_url": "https://earthquake.usgs.gov/earthquakes/feed/",
-      "published_at": null,
-      "observed_at": "2026-11-29T21:48:19.702000+00:00",
-      "collected_at": "2026-11-30T13:33:31.510442+00:00",
-      "status": "active",
-      "severity": "moderate",
-      "geography": {
-        "scope": "international"
-      },
-      "confidence": "high",
-      "description": "M5 earthquake: 104 km ENE of Georgetown, Saint Helena.",
-      "change_type": "new",
-      "raw_reference": null,
-      "tags": [],
-      "source_record_id": "us6000ued7",
-      "source_native_status": null,
-      "priority_model_version": "1.0",
-      "priority_score": 27,
-      "priority_band": "moderate",
-      "priority_basis": [
-        "severity:moderate",
-        "freshness:recent",
-        "confidence:high",
-        "scope:international"
-      ]
-    },
-    {
-      "id": "risk:425f1a9ee3a62fb9",
-      "schema_version": "1.0",
-      "risk_theme": "natural_and_environmental_hazards",
-      "risk_domain": "other",
-      "hazard": "earthquake",
-      "source": "USGS Earthquake Hazards Program",
-      "source_url": "https://earthquake.usgs.gov/earthquakes/feed/",
-      "published_at": null,
-      "observed_at": "2026-11-29T20:29:07.811000+00:00",
-      "collected_at": "2026-11-30T13:33:31.510442+00:00",
-      "status": "active",
-      "severity": "moderate",
-      "geography": {
-        "scope": "international"
-      },
-      "confidence": "high",
-      "description": "M5.2 earthquake: 173 km NW of Sola, Vanuatu.",
-      "change_type": "new",
-      "raw_reference": null,
-      "tags": [],
-      "source_record_id": "us6000uecw",
-      "source_native_status": null,
-      "priority_model_version": "1.0",
-      "priority_score": 27,
-      "priority_band": "moderate",
-      "priority_basis": [
-        "severity:moderate",
-        "freshness:recent",
-        "confidence:high",
-        "scope:international"
-      ]
-    },
-    {
       "id": "risk:3375ecdafb10e4da",
       "schema_version": "1.0",
       "risk_theme": "natural_and_environmental_hazards",
@@ -5550,7 +6336,7 @@
       "source_url": "https://www.swpc.noaa.gov/",
       "published_at": null,
       "observed_at": null,
-      "collected_at": "2026-11-30T13:33:31.510442+00:00",
+      "collected_at": "2026-12-01T04:13:32.978954+00:00",
       "status": "monitoring",
       "severity": "unknown",
       "geography": {
@@ -5583,7 +6369,7 @@
       "source_url": "https://www.neso.energy/data-portal",
       "published_at": null,
       "observed_at": null,
-      "collected_at": "2026-11-30T13:33:31.510442+00:00",
+      "collected_at": "2026-12-01T04:13:32.978954+00:00",
       "status": "monitoring",
       "severity": "unknown",
       "geography": {
