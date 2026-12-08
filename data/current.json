@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T15:32:36.341157+00:00",
+  "updated_at": "2026-12-08T04:38:10.123942+00:00",
   "uk_weather": {
     "summary": "National forecast available",
     "source": "Met Office UK national forecast",
@@ -34,9 +34,17 @@
   },
   "multi_domain": {
     "cisa_kev": {
-      "catalog_version": "2026.12.04",
-      "count": 1814,
+      "catalog_version": "2026.12.07",
+      "count": 1815,
       "items": [
+        {
+          "cveID": "CVE-2026-145693",
+          "vendorProject": "Microsoft",
+          "product": "Exchange Server",
+          "vulnerabilityName": "Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability",
+          "dateAdded": "2026-12-07",
+          "dueDate": "2026-12-10"
+        },
         {
           "cveID": "CVE-2026-139934",
           "vendorProject": "Microsoft",
@@ -428,14 +436,6 @@
           "vulnerabilityName": "Ivanti Connect Secure Generation of Predictable Numbers or Identifiers Vulnerability",
           "dateAdded": "2026-10-30",
           "dueDate": "2026-11-13"
-        },
-        {
-          "cveID": "CVE-2026-111357",
-          "vendorProject": "Ivanti",
-          "product": "Connect Secure",
-          "vulnerabilityName": "Ivanti Connect Secure Missing Authentication for Critical Function Vulnerability",
-          "dateAdded": "2026-10-30",
-          "dueDate": "2026-11-02"
         }
       ]
     },
@@ -869,8 +869,30 @@
       ]
     },
     "usgs_earthquakes": {
-      "count": 4,
+      "count": 3,
       "items": [
+        {
+          "id": "us6000ugx6",
+          "magnitude": 5,
+          "place": "180 km SE of Hihifo, Tonga",
+          "time": 1796693331251,
+          "updated": 1796694368040,
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugx6",
+          "longitude": -172.6446,
+          "latitude": -17.1496,
+          "depth_km": 10
+        },
+        {
+          "id": "us6000ugww",
+          "magnitude": 5,
+          "place": "18 km NNE of Labuan Lombok, Indonesia",
+          "time": 1796691825602,
+          "updated": 1796692736040,
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugww",
+          "longitude": 116.7154,
+          "latitude": -8.3377,
+          "depth_km": 10
+        },
         {
           "id": "us6000ug9m",
           "magnitude": 5,
@@ -881,75 +903,18 @@
           "longitude": -68.8516,
           "latitude": -25.8565,
           "depth_km": 106.647
-        },
-        {
-          "id": "us6000ug75",
-          "magnitude": 5,
-          "place": "6 km WNW of Santa Ana Huista, Guatemala",
-          "time": 1796605725021,
-          "updated": 1796606655040,
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug75",
-          "longitude": -91.8821,
-          "latitude": 15.697,
-          "depth_km": 222.646
-        },
-        {
-          "id": "us6000ug4w",
-          "magnitude": 5,
-          "place": "west of the Galapagos Islands",
-          "time": 1796581884661,
-          "updated": 1796582817040,
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug4w",
-          "longitude": -99.14,
-          "latitude": 2.1259,
-          "depth_km": 10
-        },
-        {
-          "id": "us6000ug4r",
-          "magnitude": 5.2,
-          "place": "57 km NW of Baa, Indonesia",
-          "time": 1796578437347,
-          "updated": 1796598934040,
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug4r",
-          "longitude": 122.7149,
-          "latitude": -10.3308,
-          "depth_km": 55.58
         }
       ]
     },
     "noaa_space_weather": {
       "headers": [],
       "latest": {
-        "time_tag": "2026-12-07T12:00:00",
+        "time_tag": "2026-12-08T00:00:00",
         "Kp": 1.0,
         "a_running": 4,
         "station_count": 8
       },
       "recent": [
-        {
-          "time_tag": "2026-12-04T15:00:00",
-          "Kp": 1.67,
-          "a_running": 6,
-          "station_count": 8
-        },
-        {
-          "time_tag": "2026-12-04T18:00:00",
-          "Kp": 3.33,
-          "a_running": 18,
-          "station_count": 8
-        },
-        {
-          "time_tag": "2026-12-04T21:00:00",
-          "Kp": 2.33,
-          "a_running": 9,
-          "station_count": 8
-        },
-        {
-          "time_tag": "2026-12-05T00:00:00",
-          "Kp": 3.0,
-          "a_running": 15,
-          "station_count": 8
-        },
         {
           "time_tag": "2026-12-05T03:00:00",
           "Kp": 2.33,
@@ -1066,6 +1031,30 @@
         },
         {
           "time_tag": "2026-12-07T12:00:00",
+          "Kp": 1.0,
+          "a_running": 4,
+          "station_count": 8
+        },
+        {
+          "time_tag": "2026-12-07T15:00:00",
+          "Kp": 1.33,
+          "a_running": 5,
+          "station_count": 8
+        },
+        {
+          "time_tag": "2026-12-07T18:00:00",
+          "Kp": 2.67,
+          "a_running": 12,
+          "station_count": 8
+        },
+        {
+          "time_tag": "2026-12-07T21:00:00",
+          "Kp": 1.67,
+          "a_running": 6,
+          "station_count": 8
+        },
+        {
+          "time_tag": "2026-12-08T00:00:00",
           "Kp": 1.0,
           "a_running": 4,
           "station_count": 8
@@ -1630,57 +1619,57 @@
     "Met Office": {
       "ok": true,
       "stale": false,
-      "last_success_at": "2026-12-07T15:32:36.341157+00:00"
+      "last_success_at": "2026-12-08T04:38:10.123942+00:00"
     },
     "Environment Agency": {
       "ok": true,
       "stale": false,
-      "last_success_at": "2026-12-07T15:32:36.341157+00:00"
+      "last_success_at": "2026-12-08T04:38:10.123942+00:00"
     },
     "Natural Resources Wales": {
       "ok": true,
       "stale": false,
-      "last_success_at": "2026-12-07T15:32:36.341157+00:00"
+      "last_success_at": "2026-12-08T04:38:10.123942+00:00"
     },
     "SEPA": {
       "ok": true,
       "stale": false,
-      "last_success_at": "2026-12-07T15:32:36.341157+00:00"
+      "last_success_at": "2026-12-08T04:38:10.123942+00:00"
     },
     "CISA KEV": {
       "ok": true,
       "stale": false,
-      "last_success_at": "2026-12-07T15:32:36.341157+00:00"
+      "last_success_at": "2026-12-08T04:38:10.123942+00:00"
     },
     "NCSC": {
       "ok": true,
       "stale": false,
-      "last_success_at": "2026-12-07T15:32:36.341157+00:00"
+      "last_success_at": "2026-12-08T04:38:10.123942+00:00"
     },
     "UKHSA": {
       "ok": true,
       "stale": false,
-      "last_success_at": "2026-12-07T15:32:36.341157+00:00"
+      "last_success_at": "2026-12-08T04:38:10.123942+00:00"
     },
     "FSA Food Alerts": {
       "ok": true,
       "stale": false,
-      "last_success_at": "2026-12-07T15:32:36.341157+00:00"
+      "last_success_at": "2026-12-08T04:38:10.123942+00:00"
     },
     "USGS Earthquakes": {
       "ok": true,
       "stale": false,
-      "last_success_at": "2026-12-07T15:32:36.341157+00:00"
+      "last_success_at": "2026-12-08T04:38:10.123942+00:00"
     },
     "NOAA Space Weather": {
       "ok": true,
       "stale": false,
-      "last_success_at": "2026-12-07T15:32:36.341157+00:00"
+      "last_success_at": "2026-12-08T04:38:10.123942+00:00"
     },
     "NESO": {
       "ok": true,
       "stale": false,
-      "last_success_at": "2026-12-07T15:32:36.341157+00:00"
+      "last_success_at": "2026-12-08T04:38:10.123942+00:00"
     }
   },
   "risk_signals": [
@@ -1694,7 +1683,7 @@
       "source_url": "https://check-for-flooding.service.gov.uk/",
       "published_at": null,
       "observed_at": null,
-      "collected_at": "2026-12-07T15:32:36.341157+00:00",
+      "collected_at": "2026-12-08T04:38:10.123942+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
@@ -1718,6 +1707,39 @@
       ]
     },
     {
+      "id": "risk:8a85e616e3703eb8",
+      "schema_version": "1.0",
+      "risk_theme": "cyber",
+      "risk_domain": "cyber",
+      "hazard": "known_exploited_vulnerability",
+      "source": "CISA Known Exploited Vulnerabilities",
+      "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "published_at": null,
+      "observed_at": "2026-12-07T00:00:00+00:00",
+      "collected_at": "2026-12-08T04:38:10.123942+00:00",
+      "status": "active",
+      "severity": "unknown",
+      "geography": {
+        "scope": "international"
+      },
+      "confidence": "high",
+      "description": "CVE-2026-145693: Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability",
+      "change_type": "new",
+      "raw_reference": null,
+      "tags": [],
+      "source_record_id": "CVE-2026-145693",
+      "source_native_status": null,
+      "priority_model_version": "1.0",
+      "priority_score": 9,
+      "priority_band": "monitor",
+      "priority_basis": [
+        "severity:unknown",
+        "freshness:recent",
+        "confidence:high",
+        "scope:international"
+      ]
+    },
+    {
       "id": "risk:731cb885146a2d8d",
       "schema_version": "1.0",
       "risk_theme": "cyber",
@@ -1727,7 +1749,7 @@
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "published_at": null,
       "observed_at": "2026-12-04T00:00:00+00:00",
-      "collected_at": "2026-12-07T15:32:36.341157+00:00",
+      "collected_at": "2026-12-08T04:38:10.123942+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -1760,7 +1782,7 @@
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "published_at": null,
       "observed_at": "2026-12-04T00:00:00+00:00",
-      "collected_at": "2026-12-07T15:32:36.341157+00:00",
+      "collected_at": "2026-12-08T04:38:10.123942+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -1793,7 +1815,7 @@
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "published_at": null,
       "observed_at": "2026-12-04T00:00:00+00:00",
-      "collected_at": "2026-12-07T15:32:36.341157+00:00",
+      "collected_at": "2026-12-08T04:38:10.123942+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -1826,7 +1848,7 @@
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "published_at": null,
       "observed_at": "2026-12-03T00:00:00+00:00",
-      "collected_at": "2026-12-07T15:32:36.341157+00:00",
+      "collected_at": "2026-12-08T04:38:10.123942+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -1859,7 +1881,7 @@
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "published_at": null,
       "observed_at": "2026-11-30T00:00:00+00:00",
-      "collected_at": "2026-12-07T15:32:36.341157+00:00",
+      "collected_at": "2026-12-08T04:38:10.123942+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -1892,7 +1914,7 @@
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "published_at": null,
       "observed_at": "2026-11-30T00:00:00+00:00",
-      "collected_at": "2026-12-07T15:32:36.341157+00:00",
+      "collected_at": "2026-12-08T04:38:10.123942+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -1925,7 +1947,7 @@
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "published_at": null,
       "observed_at": "2026-11-27T00:00:00+00:00",
-      "collected_at": "2026-12-07T15:32:36.341157+00:00",
+      "collected_at": "2026-12-08T04:38:10.123942+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -1958,7 +1980,7 @@
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "published_at": null,
       "observed_at": "2026-11-27T00:00:00+00:00",
-      "collected_at": "2026-12-07T15:32:36.341157+00:00",
+      "collected_at": "2026-12-08T04:38:10.123942+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -1991,7 +2013,7 @@
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "published_at": null,
       "observed_at": "2026-11-27T00:00:00+00:00",
-      "collected_at": "2026-12-07T15:32:36.341157+00:00",
+      "collected_at": "2026-12-08T04:38:10.123942+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -2024,7 +2046,7 @@
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "published_at": null,
       "observed_at": "2026-11-25T00:00:00+00:00",
-      "collected_at": "2026-12-07T15:32:36.341157+00:00",
+      "collected_at": "2026-12-08T04:38:10.123942+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -2057,7 +2079,7 @@
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "published_at": null,
       "observed_at": "2026-11-25T00:00:00+00:00",
-      "collected_at": "2026-12-07T15:32:36.341157+00:00",
+      "collected_at": "2026-12-08T04:38:10.123942+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -2090,7 +2112,7 @@
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "published_at": null,
       "observed_at": "2026-11-25T00:00:00+00:00",
-      "collected_at": "2026-12-07T15:32:36.341157+00:00",
+      "collected_at": "2026-12-08T04:38:10.123942+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -2123,7 +2145,7 @@
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "published_at": null,
       "observed_at": "2026-11-25T00:00:00+00:00",
-      "collected_at": "2026-12-07T15:32:36.341157+00:00",
+      "collected_at": "2026-12-08T04:38:10.123942+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -2156,7 +2178,7 @@
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "published_at": null,
       "observed_at": "2026-11-25T00:00:00+00:00",
-      "collected_at": "2026-12-07T15:32:36.341157+00:00",
+      "collected_at": "2026-12-08T04:38:10.123942+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -2189,7 +2211,7 @@
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "published_at": null,
       "observed_at": "2026-11-25T00:00:00+00:00",
-      "collected_at": "2026-12-07T15:32:36.341157+00:00",
+      "collected_at": "2026-12-08T04:38:10.123942+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -2222,7 +2244,7 @@
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "published_at": null,
       "observed_at": "2026-11-25T00:00:00+00:00",
-      "collected_at": "2026-12-07T15:32:36.341157+00:00",
+      "collected_at": "2026-12-08T04:38:10.123942+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -2255,7 +2277,7 @@
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "published_at": null,
       "observed_at": "2026-11-25T00:00:00+00:00",
-      "collected_at": "2026-12-07T15:32:36.341157+00:00",
+      "collected_at": "2026-12-08T04:38:10.123942+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -2288,7 +2310,7 @@
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "published_at": null,
       "observed_at": "2026-11-25T00:00:00+00:00",
-      "collected_at": "2026-12-07T15:32:36.341157+00:00",
+      "collected_at": "2026-12-08T04:38:10.123942+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -2321,7 +2343,7 @@
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "published_at": null,
       "observed_at": "2026-11-25T00:00:00+00:00",
-      "collected_at": "2026-12-07T15:32:36.341157+00:00",
+      "collected_at": "2026-12-08T04:38:10.123942+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -2354,7 +2376,7 @@
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "published_at": null,
       "observed_at": "2026-11-24T00:00:00+00:00",
-      "collected_at": "2026-12-07T15:32:36.341157+00:00",
+      "collected_at": "2026-12-08T04:38:10.123942+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -2387,7 +2409,7 @@
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "published_at": null,
       "observed_at": "2026-11-24T00:00:00+00:00",
-      "collected_at": "2026-12-07T15:32:36.341157+00:00",
+      "collected_at": "2026-12-08T04:38:10.123942+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -2420,7 +2442,7 @@
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "published_at": null,
       "observed_at": "2026-11-24T00:00:00+00:00",
-      "collected_at": "2026-12-07T15:32:36.341157+00:00",
+      "collected_at": "2026-12-08T04:38:10.123942+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -2453,7 +2475,7 @@
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "published_at": null,
       "observed_at": "2026-11-23T00:00:00+00:00",
-      "collected_at": "2026-12-07T15:32:36.341157+00:00",
+      "collected_at": "2026-12-08T04:38:10.123942+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -2486,7 +2508,7 @@
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "published_at": null,
       "observed_at": "2026-11-23T00:00:00+00:00",
-      "collected_at": "2026-12-07T15:32:36.341157+00:00",
+      "collected_at": "2026-12-08T04:38:10.123942+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -2519,7 +2541,7 @@
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "published_at": null,
       "observed_at": "2026-11-20T00:00:00+00:00",
-      "collected_at": "2026-12-07T15:32:36.341157+00:00",
+      "collected_at": "2026-12-08T04:38:10.123942+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -2552,7 +2574,7 @@
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "published_at": null,
       "observed_at": "2026-11-20T00:00:00+00:00",
-      "collected_at": "2026-12-07T15:32:36.341157+00:00",
+      "collected_at": "2026-12-08T04:38:10.123942+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -2585,7 +2607,7 @@
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "published_at": null,
       "observed_at": "2026-11-20T00:00:00+00:00",
-      "collected_at": "2026-12-07T15:32:36.341157+00:00",
+      "collected_at": "2026-12-08T04:38:10.123942+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -2618,7 +2640,7 @@
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "published_at": null,
       "observed_at": "2026-11-20T00:00:00+00:00",
-      "collected_at": "2026-12-07T15:32:36.341157+00:00",
+      "collected_at": "2026-12-08T04:38:10.123942+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -2651,7 +2673,7 @@
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "published_at": null,
       "observed_at": "2026-11-18T00:00:00+00:00",
-      "collected_at": "2026-12-07T15:32:36.341157+00:00",
+      "collected_at": "2026-12-08T04:38:10.123942+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -2684,7 +2706,7 @@
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "published_at": null,
       "observed_at": "2026-11-18T00:00:00+00:00",
-      "collected_at": "2026-12-07T15:32:36.341157+00:00",
+      "collected_at": "2026-12-08T04:38:10.123942+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -2717,7 +2739,7 @@
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "published_at": null,
       "observed_at": "2026-11-18T00:00:00+00:00",
-      "collected_at": "2026-12-07T15:32:36.341157+00:00",
+      "collected_at": "2026-12-08T04:38:10.123942+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -2750,7 +2772,7 @@
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "published_at": null,
       "observed_at": "2026-11-18T00:00:00+00:00",
-      "collected_at": "2026-12-07T15:32:36.341157+00:00",
+      "collected_at": "2026-12-08T04:38:10.123942+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -2783,7 +2805,7 @@
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "published_at": null,
       "observed_at": "2026-11-17T00:00:00+00:00",
-      "collected_at": "2026-12-07T15:32:36.341157+00:00",
+      "collected_at": "2026-12-08T04:38:10.123942+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -2816,7 +2838,7 @@
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "published_at": null,
       "observed_at": "2026-11-13T00:00:00+00:00",
-      "collected_at": "2026-12-07T15:32:36.341157+00:00",
+      "collected_at": "2026-12-08T04:38:10.123942+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -2849,7 +2871,7 @@
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "published_at": null,
       "observed_at": "2026-11-13T00:00:00+00:00",
-      "collected_at": "2026-12-07T15:32:36.341157+00:00",
+      "collected_at": "2026-12-08T04:38:10.123942+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -2882,7 +2904,7 @@
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "published_at": null,
       "observed_at": "2026-11-10T00:00:00+00:00",
-      "collected_at": "2026-12-07T15:32:36.341157+00:00",
+      "collected_at": "2026-12-08T04:38:10.123942+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -2915,7 +2937,7 @@
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "published_at": null,
       "observed_at": "2026-11-10T00:00:00+00:00",
-      "collected_at": "2026-12-07T15:32:36.341157+00:00",
+      "collected_at": "2026-12-08T04:38:10.123942+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -2948,7 +2970,7 @@
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "published_at": null,
       "observed_at": "2026-11-10T00:00:00+00:00",
-      "collected_at": "2026-12-07T15:32:36.341157+00:00",
+      "collected_at": "2026-12-08T04:38:10.123942+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -2981,7 +3003,7 @@
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "published_at": null,
       "observed_at": "2026-11-10T00:00:00+00:00",
-      "collected_at": "2026-12-07T15:32:36.341157+00:00",
+      "collected_at": "2026-12-08T04:38:10.123942+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -3014,7 +3036,7 @@
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "published_at": null,
       "observed_at": "2026-11-10T00:00:00+00:00",
-      "collected_at": "2026-12-07T15:32:36.341157+00:00",
+      "collected_at": "2026-12-08T04:38:10.123942+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -3047,7 +3069,7 @@
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "published_at": null,
       "observed_at": "2026-11-10T00:00:00+00:00",
-      "collected_at": "2026-12-07T15:32:36.341157+00:00",
+      "collected_at": "2026-12-08T04:38:10.123942+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -3080,7 +3102,7 @@
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "published_at": null,
       "observed_at": "2026-11-09T00:00:00+00:00",
-      "collected_at": "2026-12-07T15:32:36.341157+00:00",
+      "collected_at": "2026-12-08T04:38:10.123942+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -3113,7 +3135,7 @@
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "published_at": null,
       "observed_at": "2026-11-09T00:00:00+00:00",
-      "collected_at": "2026-12-07T15:32:36.341157+00:00",
+      "collected_at": "2026-12-08T04:38:10.123942+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -3146,7 +3168,7 @@
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "published_at": null,
       "observed_at": "2026-11-09T00:00:00+00:00",
-      "collected_at": "2026-12-07T15:32:36.341157+00:00",
+      "collected_at": "2026-12-08T04:38:10.123942+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -3179,7 +3201,7 @@
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "published_at": null,
       "observed_at": "2026-11-09T00:00:00+00:00",
-      "collected_at": "2026-12-07T15:32:36.341157+00:00",
+      "collected_at": "2026-12-08T04:38:10.123942+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -3212,7 +3234,7 @@
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "published_at": null,
       "observed_at": "2026-11-06T00:00:00+00:00",
-      "collected_at": "2026-12-07T15:32:36.341157+00:00",
+      "collected_at": "2026-12-08T04:38:10.123942+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -3245,7 +3267,7 @@
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "published_at": null,
       "observed_at": "2026-11-04T00:00:00+00:00",
-      "collected_at": "2026-12-07T15:32:36.341157+00:00",
+      "collected_at": "2026-12-08T04:38:10.123942+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -3278,7 +3300,7 @@
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "published_at": null,
       "observed_at": "2026-11-03T00:00:00+00:00",
-      "collected_at": "2026-12-07T15:32:36.341157+00:00",
+      "collected_at": "2026-12-08T04:38:10.123942+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -3311,7 +3333,7 @@
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "published_at": null,
       "observed_at": "2026-10-30T00:00:00+00:00",
-      "collected_at": "2026-12-07T15:32:36.341157+00:00",
+      "collected_at": "2026-12-08T04:38:10.123942+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -3335,39 +3357,6 @@
       ]
     },
     {
-      "id": "risk:cbcccac63f06ff8a",
-      "schema_version": "1.0",
-      "risk_theme": "cyber",
-      "risk_domain": "cyber",
-      "hazard": "known_exploited_vulnerability",
-      "source": "CISA Known Exploited Vulnerabilities",
-      "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-      "published_at": null,
-      "observed_at": "2026-10-30T00:00:00+00:00",
-      "collected_at": "2026-12-07T15:32:36.341157+00:00",
-      "status": "active",
-      "severity": "unknown",
-      "geography": {
-        "scope": "international"
-      },
-      "confidence": "high",
-      "description": "CVE-2026-111357: Ivanti Connect Secure Missing Authentication for Critical Function Vulnerability",
-      "change_type": "new",
-      "raw_reference": null,
-      "tags": [],
-      "source_record_id": "CVE-2026-111357",
-      "source_native_status": null,
-      "priority_model_version": "1.0",
-      "priority_score": 2,
-      "priority_band": "monitor",
-      "priority_basis": [
-        "severity:unknown",
-        "freshness:old",
-        "confidence:high",
-        "scope:international"
-      ]
-    },
-    {
       "id": "risk:ec127dc0a17ba34e",
       "schema_version": "1.0",
       "risk_theme": "human_animal_and_plant_health",
@@ -3377,7 +3366,7 @@
       "source_url": "https://ukhsa-dashboard.data.gov.uk/syndromic-surveillance/respiratory-conditions",
       "published_at": null,
       "observed_at": "2026-11-29T00:00:00+00:00",
-      "collected_at": "2026-12-07T15:32:36.341157+00:00",
+      "collected_at": "2026-12-08T04:38:10.123942+00:00",
       "status": "monitoring",
       "severity": "unknown",
       "geography": {
@@ -3410,7 +3399,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-56-2026",
       "published_at": "2026-12-04T14:45:54.435Z",
       "observed_at": null,
-      "collected_at": "2026-12-07T15:32:36.341157+00:00",
+      "collected_at": "2026-12-08T04:38:10.123942+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -3443,7 +3432,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-54-2026-update-1",
       "published_at": "2026-12-03T17:32:59.657Z",
       "observed_at": null,
-      "collected_at": "2026-12-07T15:32:36.341157+00:00",
+      "collected_at": "2026-12-08T04:38:10.123942+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -3476,7 +3465,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-prin-56-2026",
       "published_at": "2026-12-01T19:47:58.631Z",
       "observed_at": null,
-      "collected_at": "2026-12-07T15:32:36.341157+00:00",
+      "collected_at": "2026-12-08T04:38:10.123942+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -3509,7 +3498,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-55-2026",
       "published_at": "2026-11-26T18:43:15.12Z",
       "observed_at": null,
-      "collected_at": "2026-12-07T15:32:36.341157+00:00",
+      "collected_at": "2026-12-08T04:38:10.123942+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -3542,7 +3531,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-prin-55-2026",
       "published_at": "2026-11-25T16:48:45.905Z",
       "observed_at": null,
-      "collected_at": "2026-12-07T15:32:36.341157+00:00",
+      "collected_at": "2026-12-08T04:38:10.123942+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -3575,7 +3564,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-54-2026",
       "published_at": "2026-11-25T12:08:12.251Z",
       "observed_at": null,
-      "collected_at": "2026-12-07T15:32:36.341157+00:00",
+      "collected_at": "2026-12-08T04:38:10.123942+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -3608,7 +3597,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-prin-54-2026",
       "published_at": "2026-11-21T17:53:41.153Z",
       "observed_at": null,
-      "collected_at": "2026-12-07T15:32:36.341157+00:00",
+      "collected_at": "2026-12-08T04:38:10.123942+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -3641,7 +3630,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-prin-53-2026",
       "published_at": "2026-11-18T18:16:36.249Z",
       "observed_at": null,
-      "collected_at": "2026-12-07T15:32:36.341157+00:00",
+      "collected_at": "2026-12-08T04:38:10.123942+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -3674,7 +3663,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-53-2026",
       "published_at": "2026-11-13T18:29:17.594Z",
       "observed_at": null,
-      "collected_at": "2026-12-07T15:32:36.341157+00:00",
+      "collected_at": "2026-12-08T04:38:10.123942+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -3707,7 +3696,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-52-2026",
       "published_at": "2026-11-10T20:44:14.168Z",
       "observed_at": null,
-      "collected_at": "2026-12-07T15:32:36.341157+00:00",
+      "collected_at": "2026-12-08T04:38:10.123942+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -3740,7 +3729,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-prin-52-2026",
       "published_at": "2026-11-10T12:26:09.762Z",
       "observed_at": null,
-      "collected_at": "2026-12-07T15:32:36.341157+00:00",
+      "collected_at": "2026-12-08T04:38:10.123942+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -3773,7 +3762,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-51-2026",
       "published_at": "2026-11-05T12:46:12.397Z",
       "observed_at": null,
-      "collected_at": "2026-12-07T15:32:36.341157+00:00",
+      "collected_at": "2026-12-08T04:38:10.123942+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -3806,7 +3795,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-50-2026-update-1",
       "published_at": "2026-11-01T17:25:55.185Z",
       "observed_at": null,
-      "collected_at": "2026-12-07T15:32:36.341157+00:00",
+      "collected_at": "2026-12-08T04:38:10.123942+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -3839,7 +3828,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-50-2026",
       "published_at": "2026-10-30T18:35:29.237Z",
       "observed_at": null,
-      "collected_at": "2026-12-07T15:32:36.341157+00:00",
+      "collected_at": "2026-12-08T04:38:10.123942+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -3872,7 +3861,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-49-2026",
       "published_at": "2026-10-24T13:04:38.17Z",
       "observed_at": null,
-      "collected_at": "2026-12-07T15:32:36.341157+00:00",
+      "collected_at": "2026-12-08T04:38:10.123942+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -3905,7 +3894,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-prin-51-2026",
       "published_at": "2026-10-23T17:50:45.95Z",
       "observed_at": null,
-      "collected_at": "2026-12-07T15:32:36.341157+00:00",
+      "collected_at": "2026-12-08T04:38:10.123942+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -3938,7 +3927,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-prin-50-2026",
       "published_at": "2026-10-21T14:45:34.157Z",
       "observed_at": null,
-      "collected_at": "2026-12-07T15:32:36.341157+00:00",
+      "collected_at": "2026-12-08T04:38:10.123942+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -3971,7 +3960,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-48-2026",
       "published_at": "2026-10-21T11:39:29.034Z",
       "observed_at": null,
-      "collected_at": "2026-12-07T15:32:36.341157+00:00",
+      "collected_at": "2026-12-08T04:38:10.123942+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -4004,7 +3993,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-47-2026",
       "published_at": "2026-10-18T12:15:39.76Z",
       "observed_at": null,
-      "collected_at": "2026-12-07T15:32:36.341157+00:00",
+      "collected_at": "2026-12-08T04:38:10.123942+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -4037,7 +4026,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-46-2026",
       "published_at": "2026-10-15T12:42:16.282Z",
       "observed_at": null,
-      "collected_at": "2026-12-07T15:32:36.341157+00:00",
+      "collected_at": "2026-12-08T04:38:10.123942+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -4070,7 +4059,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-45-2026-update-1",
       "published_at": "2026-10-14T18:48:17.157Z",
       "observed_at": null,
-      "collected_at": "2026-12-07T15:32:36.341157+00:00",
+      "collected_at": "2026-12-08T04:38:10.123942+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -4103,7 +4092,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-prin-49-2026",
       "published_at": "2026-10-13T18:21:06.975Z",
       "observed_at": null,
-      "collected_at": "2026-12-07T15:32:36.341157+00:00",
+      "collected_at": "2026-12-08T04:38:10.123942+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -4136,7 +4125,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-45-2026",
       "published_at": "2026-10-13T16:34:52.072Z",
       "observed_at": null,
-      "collected_at": "2026-12-07T15:32:36.341157+00:00",
+      "collected_at": "2026-12-08T04:38:10.123942+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -4169,7 +4158,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-fafa-03-2026",
       "published_at": "2026-10-11T09:42:12.916Z",
       "observed_at": null,
-      "collected_at": "2026-12-07T15:32:36.341157+00:00",
+      "collected_at": "2026-12-08T04:38:10.123942+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -4202,7 +4191,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-prin-48-2026",
       "published_at": "2026-10-08T20:51:06.928Z",
       "observed_at": null,
-      "collected_at": "2026-12-07T15:32:36.341157+00:00",
+      "collected_at": "2026-12-08T04:38:10.123942+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -4226,7 +4215,7 @@
       ]
     },
     {
-      "id": "risk:dd71604ecbd42037",
+      "id": "risk:ceb6a7fc1a42e2d0",
       "schema_version": "1.0",
       "risk_theme": "natural_and_environmental_hazards",
       "risk_domain": "other",
@@ -4234,19 +4223,19 @@
       "source": "USGS Earthquake Hazards Program",
       "source_url": "https://earthquake.usgs.gov/earthquakes/feed/",
       "published_at": null,
-      "observed_at": "2026-12-07T13:12:14.683000+00:00",
-      "collected_at": "2026-12-07T15:32:36.341157+00:00",
+      "observed_at": "2026-12-08T01:28:51.251000+00:00",
+      "collected_at": "2026-12-08T04:38:10.123942+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
         "scope": "international"
       },
       "confidence": "high",
-      "description": "M5 earthquake: 133 km ENE of Diego de Almagro, Chile.",
+      "description": "M5 earthquake: 180 km SE of Hihifo, Tonga.",
       "change_type": "new",
       "raw_reference": null,
       "tags": [],
-      "source_record_id": "us6000ug9m",
+      "source_record_id": "us6000ugx6",
       "source_native_status": null,
       "priority_model_version": "1.0",
       "priority_score": 30,
@@ -4259,7 +4248,7 @@
       ]
     },
     {
-      "id": "risk:1d87832b301dd6e7",
+      "id": "risk:5f5e66067e84162b",
       "schema_version": "1.0",
       "risk_theme": "natural_and_environmental_hazards",
       "risk_domain": "other",
@@ -4267,32 +4256,32 @@
       "source": "USGS Earthquake Hazards Program",
       "source_url": "https://earthquake.usgs.gov/earthquakes/feed/",
       "published_at": null,
-      "observed_at": "2026-12-07T01:08:45.021000+00:00",
-      "collected_at": "2026-12-07T15:32:36.341157+00:00",
+      "observed_at": "2026-12-08T01:03:45.602000+00:00",
+      "collected_at": "2026-12-08T04:38:10.123942+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
         "scope": "international"
       },
       "confidence": "high",
-      "description": "M5 earthquake: 6 km WNW of Santa Ana Huista, Guatemala.",
+      "description": "M5 earthquake: 18 km NNE of Labuan Lombok, Indonesia.",
       "change_type": "new",
       "raw_reference": null,
       "tags": [],
-      "source_record_id": "us6000ug75",
+      "source_record_id": "us6000ugww",
       "source_native_status": null,
       "priority_model_version": "1.0",
-      "priority_score": 27,
+      "priority_score": 30,
       "priority_band": "moderate",
       "priority_basis": [
         "severity:moderate",
-        "freshness:recent",
+        "freshness:current",
         "confidence:high",
         "scope:international"
       ]
     },
     {
-      "id": "risk:6e4ed621c9601dd2",
+      "id": "risk:dd71604ecbd42037",
       "schema_version": "1.0",
       "risk_theme": "natural_and_environmental_hazards",
       "risk_domain": "other",
@@ -4300,52 +4289,19 @@
       "source": "USGS Earthquake Hazards Program",
       "source_url": "https://earthquake.usgs.gov/earthquakes/feed/",
       "published_at": null,
-      "observed_at": "2026-12-06T18:31:24.661000+00:00",
-      "collected_at": "2026-12-07T15:32:36.341157+00:00",
+      "observed_at": "2026-12-07T13:12:14.683000+00:00",
+      "collected_at": "2026-12-08T04:38:10.123942+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
         "scope": "international"
       },
       "confidence": "high",
-      "description": "M5 earthquake: west of the Galapagos Islands.",
+      "description": "M5 earthquake: 133 km ENE of Diego de Almagro, Chile.",
       "change_type": "new",
       "raw_reference": null,
       "tags": [],
-      "source_record_id": "us6000ug4w",
-      "source_native_status": null,
-      "priority_model_version": "1.0",
-      "priority_score": 27,
-      "priority_band": "moderate",
-      "priority_basis": [
-        "severity:moderate",
-        "freshness:recent",
-        "confidence:high",
-        "scope:international"
-      ]
-    },
-    {
-      "id": "risk:45aa8ae4200fc87b",
-      "schema_version": "1.0",
-      "risk_theme": "natural_and_environmental_hazards",
-      "risk_domain": "other",
-      "hazard": "earthquake",
-      "source": "USGS Earthquake Hazards Program",
-      "source_url": "https://earthquake.usgs.gov/earthquakes/feed/",
-      "published_at": null,
-      "observed_at": "2026-12-06T17:33:57.347000+00:00",
-      "collected_at": "2026-12-07T15:32:36.341157+00:00",
-      "status": "active",
-      "severity": "moderate",
-      "geography": {
-        "scope": "international"
-      },
-      "confidence": "high",
-      "description": "M5.2 earthquake: 57 km NW of Baa, Indonesia.",
-      "change_type": "new",
-      "raw_reference": null,
-      "tags": [],
-      "source_record_id": "us6000ug4r",
+      "source_record_id": "us6000ug9m",
       "source_native_status": null,
       "priority_model_version": "1.0",
       "priority_score": 27,
@@ -4367,7 +4323,7 @@
       "source_url": "https://www.swpc.noaa.gov/",
       "published_at": null,
       "observed_at": null,
-      "collected_at": "2026-12-07T15:32:36.341157+00:00",
+      "collected_at": "2026-12-08T04:38:10.123942+00:00",
       "status": "monitoring",
       "severity": "unknown",
       "geography": {
@@ -4400,7 +4356,7 @@
       "source_url": "https://www.neso.energy/data-portal",
       "published_at": null,
       "observed_at": null,
-      "collected_at": "2026-12-07T15:32:36.341157+00:00",
+      "collected_at": "2026-12-08T04:38:10.123942+00:00",
       "status": "monitoring",
       "severity": "unknown",
       "geography": {
