@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T06:58:58.972079+00:00",
+  "updated_at": "2026-12-24T14:43:55.955797+00:00",
   "uk_weather": {
     "summary": "National forecast available",
     "source": "Met Office UK national forecast",
@@ -11,16 +11,24 @@
   },
   "england": {
     "warnings": 1,
-    "alerts": 3,
+    "alerts": 9,
     "severe": 0,
     "items": [
       {
         "level": "Alert",
-        "title": "Christchurch Harbour"
+        "title": "South Devon coast from Start Point to Dawlish Warren"
       },
       {
         "level": "Alert",
-        "title": "Chertsey Bourne"
+        "title": "Tidal Fal Estuary"
+      },
+      {
+        "level": "Alert",
+        "title": "Tidal Thames riverside from Putney Bridge to Teddington Weir"
+      },
+      {
+        "level": "Alert",
+        "title": "Hunstanton coast in Norfolk"
       },
       {
         "level": "Warning",
@@ -28,7 +36,23 @@
       },
       {
         "level": "Alert",
-        "title": "The Suffolk coast at Southwold"
+        "title": "Mersey Estuary at Warrington"
+      },
+      {
+        "level": "Alert",
+        "title": "Irish Sea from New Brighton to Hoylake"
+      },
+      {
+        "level": "Alert",
+        "title": "Irish Sea from Hilbre Island to Heswall"
+      },
+      {
+        "level": "Alert",
+        "title": "Mersey Estuary from Liverpool and Wirral to Widnes"
+      },
+      {
+        "level": "Alert",
+        "title": "Dee Estuary from Parkgate to Chester"
       }
     ]
   },
@@ -481,11 +505,33 @@
       "count": 7,
       "items": [
         {
+          "id": "us7000u8bi",
+          "magnitude": 5.2,
+          "place": "78 km WSW of Tuapejat, Indonesia",
+          "time": 1798122159831,
+          "updated": 1798123354040,
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8bi",
+          "longitude": 98.8987,
+          "latitude": -2.1893,
+          "depth_km": 10
+        },
+        {
+          "id": "us7000u8b6",
+          "magnitude": 5,
+          "place": "south of the Fiji Islands",
+          "time": 1798116457365,
+          "updated": 1798117645040,
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8b6",
+          "longitude": 179.2782,
+          "latitude": -25.8638,
+          "depth_km": 530.803
+        },
+        {
           "id": "us7000u89z",
           "magnitude": 5.4,
           "place": "Pacific-Antarctic Ridge",
           "time": 1798091715373,
-          "updated": 1798093181138,
+          "updated": 1798099248984,
           "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u89z",
           "longitude": -141.7883,
           "latitude": -56.6385,
@@ -534,52 +580,18 @@
           "longitude": -25.2217,
           "latitude": -57.7781,
           "depth_km": 35
-        },
-        {
-          "id": "us7000u837",
-          "magnitude": 5,
-          "place": "Southwest Indian Ridge",
-          "time": 1798036702906,
-          "updated": 1798037894040,
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u837",
-          "longitude": 58.4561,
-          "latitude": -31.2604,
-          "depth_km": 10
-        },
-        {
-          "id": "us7000u82u",
-          "magnitude": 5,
-          "place": "north of Svalbard",
-          "time": 1798031214991,
-          "updated": 1798032083040,
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u82u",
-          "longitude": 29.3635,
-          "latitude": 86.0119,
-          "depth_km": 10
         }
       ]
     },
     "noaa_space_weather": {
       "headers": [],
       "latest": {
-        "time_tag": "2026-12-24T03:00:00",
-        "Kp": 5.67,
-        "a_running": 67,
+        "time_tag": "2026-12-24T09:00:00",
+        "Kp": 4.0,
+        "a_running": 27,
         "station_count": 8
       },
       "recent": [
-        {
-          "time_tag": "2026-12-21T03:00:00",
-          "Kp": 2.33,
-          "a_running": 9,
-          "station_count": 7
-        },
-        {
-          "time_tag": "2026-12-21T06:00:00",
-          "Kp": 1.0,
-          "a_running": 4,
-          "station_count": 7
-        },
         {
           "time_tag": "2026-12-21T09:00:00",
           "Kp": 2.33,
@@ -711,6 +723,18 @@
           "Kp": 5.67,
           "a_running": 67,
           "station_count": 8
+        },
+        {
+          "time_tag": "2026-12-24T06:00:00",
+          "Kp": 4.67,
+          "a_running": 39,
+          "station_count": 8
+        },
+        {
+          "time_tag": "2026-12-24T09:00:00",
+          "Kp": 4.0,
+          "a_running": 27,
+          "station_count": 8
         }
       ]
     },
@@ -726,7 +750,7 @@
           "FORECAST_ACTUAL_INDICATOR": "F",
           "TSD": 0,
           "ENGLAND_WALES_DEMAND": 0,
-          "EMBEDDED_WIND_GENERATION": 2007,
+          "EMBEDDED_WIND_GENERATION": 2242,
           "EMBEDDED_WIND_CAPACITY": 5908,
           "EMBEDDED_SOLAR_GENERATION": 0,
           "EMBEDDED_SOLAR_CAPACITY": 25014,
@@ -752,7 +776,7 @@
           "FORECAST_ACTUAL_INDICATOR": "F",
           "TSD": 0,
           "ENGLAND_WALES_DEMAND": 0,
-          "EMBEDDED_WIND_GENERATION": 1974,
+          "EMBEDDED_WIND_GENERATION": 2180,
           "EMBEDDED_WIND_CAPACITY": 5908,
           "EMBEDDED_SOLAR_GENERATION": 0,
           "EMBEDDED_SOLAR_CAPACITY": 25014,
@@ -778,7 +802,7 @@
           "FORECAST_ACTUAL_INDICATOR": "F",
           "TSD": 0,
           "ENGLAND_WALES_DEMAND": 0,
-          "EMBEDDED_WIND_GENERATION": 1949,
+          "EMBEDDED_WIND_GENERATION": 2129,
           "EMBEDDED_WIND_CAPACITY": 5908,
           "EMBEDDED_SOLAR_GENERATION": 0,
           "EMBEDDED_SOLAR_CAPACITY": 25014,
@@ -804,7 +828,7 @@
           "FORECAST_ACTUAL_INDICATOR": "F",
           "TSD": 0,
           "ENGLAND_WALES_DEMAND": 0,
-          "EMBEDDED_WIND_GENERATION": 1932,
+          "EMBEDDED_WIND_GENERATION": 2089,
           "EMBEDDED_WIND_CAPACITY": 5908,
           "EMBEDDED_SOLAR_GENERATION": 0,
           "EMBEDDED_SOLAR_CAPACITY": 25014,
@@ -830,7 +854,7 @@
           "FORECAST_ACTUAL_INDICATOR": "F",
           "TSD": 0,
           "ENGLAND_WALES_DEMAND": 0,
-          "EMBEDDED_WIND_GENERATION": 1924,
+          "EMBEDDED_WIND_GENERATION": 2062,
           "EMBEDDED_WIND_CAPACITY": 5908,
           "EMBEDDED_SOLAR_GENERATION": 0,
           "EMBEDDED_SOLAR_CAPACITY": 25014,
@@ -856,7 +880,7 @@
           "FORECAST_ACTUAL_INDICATOR": "F",
           "TSD": 0,
           "ENGLAND_WALES_DEMAND": 0,
-          "EMBEDDED_WIND_GENERATION": 1923,
+          "EMBEDDED_WIND_GENERATION": 2046,
           "EMBEDDED_WIND_CAPACITY": 5908,
           "EMBEDDED_SOLAR_GENERATION": 0,
           "EMBEDDED_SOLAR_CAPACITY": 25014,
@@ -882,7 +906,7 @@
           "FORECAST_ACTUAL_INDICATOR": "F",
           "TSD": 0,
           "ENGLAND_WALES_DEMAND": 0,
-          "EMBEDDED_WIND_GENERATION": 1931,
+          "EMBEDDED_WIND_GENERATION": 2041,
           "EMBEDDED_WIND_CAPACITY": 5908,
           "EMBEDDED_SOLAR_GENERATION": 0,
           "EMBEDDED_SOLAR_CAPACITY": 25014,
@@ -908,7 +932,7 @@
           "FORECAST_ACTUAL_INDICATOR": "F",
           "TSD": 0,
           "ENGLAND_WALES_DEMAND": 0,
-          "EMBEDDED_WIND_GENERATION": 1946,
+          "EMBEDDED_WIND_GENERATION": 2049,
           "EMBEDDED_WIND_CAPACITY": 5908,
           "EMBEDDED_SOLAR_GENERATION": 0,
           "EMBEDDED_SOLAR_CAPACITY": 25014,
@@ -934,7 +958,7 @@
           "FORECAST_ACTUAL_INDICATOR": "F",
           "TSD": 0,
           "ENGLAND_WALES_DEMAND": 0,
-          "EMBEDDED_WIND_GENERATION": 1970,
+          "EMBEDDED_WIND_GENERATION": 2067,
           "EMBEDDED_WIND_CAPACITY": 5908,
           "EMBEDDED_SOLAR_GENERATION": 0,
           "EMBEDDED_SOLAR_CAPACITY": 25014,
@@ -960,7 +984,7 @@
           "FORECAST_ACTUAL_INDICATOR": "F",
           "TSD": 0,
           "ENGLAND_WALES_DEMAND": 0,
-          "EMBEDDED_WIND_GENERATION": 2002,
+          "EMBEDDED_WIND_GENERATION": 2098,
           "EMBEDDED_WIND_CAPACITY": 5908,
           "EMBEDDED_SOLAR_GENERATION": 0,
           "EMBEDDED_SOLAR_CAPACITY": 25014,
@@ -986,7 +1010,7 @@
           "FORECAST_ACTUAL_INDICATOR": "F",
           "TSD": 0,
           "ENGLAND_WALES_DEMAND": 0,
-          "EMBEDDED_WIND_GENERATION": 2043,
+          "EMBEDDED_WIND_GENERATION": 2141,
           "EMBEDDED_WIND_CAPACITY": 5908,
           "EMBEDDED_SOLAR_GENERATION": 0,
           "EMBEDDED_SOLAR_CAPACITY": 25014,
@@ -1012,7 +1036,7 @@
           "FORECAST_ACTUAL_INDICATOR": "F",
           "TSD": 0,
           "ENGLAND_WALES_DEMAND": 0,
-          "EMBEDDED_WIND_GENERATION": 2093,
+          "EMBEDDED_WIND_GENERATION": 2196,
           "EMBEDDED_WIND_CAPACITY": 5908,
           "EMBEDDED_SOLAR_GENERATION": 0,
           "EMBEDDED_SOLAR_CAPACITY": 25014,
@@ -1038,7 +1062,7 @@
           "FORECAST_ACTUAL_INDICATOR": "F",
           "TSD": 0,
           "ENGLAND_WALES_DEMAND": 0,
-          "EMBEDDED_WIND_GENERATION": 2098,
+          "EMBEDDED_WIND_GENERATION": 2197,
           "EMBEDDED_WIND_CAPACITY": 5908,
           "EMBEDDED_SOLAR_GENERATION": 0,
           "EMBEDDED_SOLAR_CAPACITY": 25014,
@@ -1064,7 +1088,7 @@
           "FORECAST_ACTUAL_INDICATOR": "F",
           "TSD": 0,
           "ENGLAND_WALES_DEMAND": 0,
-          "EMBEDDED_WIND_GENERATION": 2054,
+          "EMBEDDED_WIND_GENERATION": 2138,
           "EMBEDDED_WIND_CAPACITY": 5908,
           "EMBEDDED_SOLAR_GENERATION": 0,
           "EMBEDDED_SOLAR_CAPACITY": 25014,
@@ -1090,7 +1114,7 @@
           "FORECAST_ACTUAL_INDICATOR": "F",
           "TSD": 0,
           "ENGLAND_WALES_DEMAND": 0,
-          "EMBEDDED_WIND_GENERATION": 2014,
+          "EMBEDDED_WIND_GENERATION": 2087,
           "EMBEDDED_WIND_CAPACITY": 5908,
           "EMBEDDED_SOLAR_GENERATION": 0,
           "EMBEDDED_SOLAR_CAPACITY": 25014,
@@ -1116,9 +1140,9 @@
           "FORECAST_ACTUAL_INDICATOR": "F",
           "TSD": 0,
           "ENGLAND_WALES_DEMAND": 0,
-          "EMBEDDED_WIND_GENERATION": 1981,
+          "EMBEDDED_WIND_GENERATION": 2045,
           "EMBEDDED_WIND_CAPACITY": 5908,
-          "EMBEDDED_SOLAR_GENERATION": 355,
+          "EMBEDDED_SOLAR_GENERATION": 319,
           "EMBEDDED_SOLAR_CAPACITY": 25014,
           "NON_BM_STOR": 0,
           "PUMP_STORAGE_PUMPING": 0,
@@ -1142,9 +1166,9 @@
           "FORECAST_ACTUAL_INDICATOR": "F",
           "TSD": 0,
           "ENGLAND_WALES_DEMAND": 0,
-          "EMBEDDED_WIND_GENERATION": 1954,
+          "EMBEDDED_WIND_GENERATION": 2012,
           "EMBEDDED_WIND_CAPACITY": 5908,
-          "EMBEDDED_SOLAR_GENERATION": 1243,
+          "EMBEDDED_SOLAR_GENERATION": 1129,
           "EMBEDDED_SOLAR_CAPACITY": 25014,
           "NON_BM_STOR": 0,
           "PUMP_STORAGE_PUMPING": 0,
@@ -1168,9 +1192,9 @@
           "FORECAST_ACTUAL_INDICATOR": "F",
           "TSD": 0,
           "ENGLAND_WALES_DEMAND": 0,
-          "EMBEDDED_WIND_GENERATION": 1933,
+          "EMBEDDED_WIND_GENERATION": 1990,
           "EMBEDDED_WIND_CAPACITY": 5908,
-          "EMBEDDED_SOLAR_GENERATION": 1359,
+          "EMBEDDED_SOLAR_GENERATION": 1234,
           "EMBEDDED_SOLAR_CAPACITY": 25014,
           "NON_BM_STOR": 0,
           "PUMP_STORAGE_PUMPING": 0,
@@ -1194,9 +1218,9 @@
           "FORECAST_ACTUAL_INDICATOR": "F",
           "TSD": 0,
           "ENGLAND_WALES_DEMAND": 0,
-          "EMBEDDED_WIND_GENERATION": 1919,
+          "EMBEDDED_WIND_GENERATION": 1978,
           "EMBEDDED_WIND_CAPACITY": 5908,
-          "EMBEDDED_SOLAR_GENERATION": 1468,
+          "EMBEDDED_SOLAR_GENERATION": 1345,
           "EMBEDDED_SOLAR_CAPACITY": 25014,
           "NON_BM_STOR": 0,
           "PUMP_STORAGE_PUMPING": 0,
@@ -1220,9 +1244,9 @@
           "FORECAST_ACTUAL_INDICATOR": "F",
           "TSD": 0,
           "ENGLAND_WALES_DEMAND": 0,
-          "EMBEDDED_WIND_GENERATION": 1912,
+          "EMBEDDED_WIND_GENERATION": 1976,
           "EMBEDDED_WIND_CAPACITY": 5908,
-          "EMBEDDED_SOLAR_GENERATION": 1562,
+          "EMBEDDED_SOLAR_GENERATION": 1438,
           "EMBEDDED_SOLAR_CAPACITY": 25014,
           "NON_BM_STOR": 0,
           "PUMP_STORAGE_PUMPING": 0,
@@ -1247,7 +1271,7 @@
         "FORECAST_ACTUAL_INDICATOR": "F",
         "TSD": 0,
         "ENGLAND_WALES_DEMAND": 0,
-        "EMBEDDED_WIND_GENERATION": 2007,
+        "EMBEDDED_WIND_GENERATION": 2242,
         "EMBEDDED_WIND_CAPACITY": 5908,
         "EMBEDDED_SOLAR_GENERATION": 0,
         "EMBEDDED_SOLAR_CAPACITY": 25014,
@@ -1272,22 +1296,22 @@
     "Met Office": {
       "ok": true,
       "stale": false,
-      "last_success_at": "2026-12-24T06:58:58.972079+00:00"
+      "last_success_at": "2026-12-24T14:43:55.955797+00:00"
     },
     "Environment Agency": {
       "ok": true,
       "stale": false,
-      "last_success_at": "2026-12-24T06:58:58.972079+00:00"
+      "last_success_at": "2026-12-24T14:43:55.955797+00:00"
     },
     "Natural Resources Wales": {
       "ok": true,
       "stale": false,
-      "last_success_at": "2026-12-24T06:58:58.972079+00:00"
+      "last_success_at": "2026-12-24T14:43:55.955797+00:00"
     },
     "SEPA": {
       "ok": true,
       "stale": false,
-      "last_success_at": "2026-12-24T06:58:58.972079+00:00"
+      "last_success_at": "2026-12-24T14:43:55.955797+00:00"
     },
     "CISA KEV": {
       "ok": false,
@@ -1298,37 +1322,37 @@
     "NCSC": {
       "ok": true,
       "stale": false,
-      "last_success_at": "2026-12-24T06:58:58.972079+00:00"
+      "last_success_at": "2026-12-24T14:43:55.955797+00:00"
     },
     "UKHSA": {
       "ok": true,
       "stale": false,
-      "last_success_at": "2026-12-24T06:58:58.972079+00:00"
+      "last_success_at": "2026-12-24T14:43:55.955797+00:00"
     },
     "FSA Food Alerts": {
       "ok": true,
       "stale": false,
-      "last_success_at": "2026-12-24T06:58:58.972079+00:00"
+      "last_success_at": "2026-12-24T14:43:55.955797+00:00"
     },
     "USGS Earthquakes": {
       "ok": true,
       "stale": false,
-      "last_success_at": "2026-12-24T06:58:58.972079+00:00"
+      "last_success_at": "2026-12-24T14:43:55.955797+00:00"
     },
     "NOAA Space Weather": {
       "ok": true,
       "stale": false,
-      "last_success_at": "2026-12-24T06:58:58.972079+00:00"
+      "last_success_at": "2026-12-24T14:43:55.955797+00:00"
     },
     "NESO": {
       "ok": true,
       "stale": false,
-      "last_success_at": "2026-12-24T06:58:58.972079+00:00"
+      "last_success_at": "2026-12-24T14:43:55.955797+00:00"
     }
   },
   "risk_signals": [
     {
-      "id": "risk:43f48dbedcdabf31",
+      "id": "risk:c672451dbe67ce1c",
       "schema_version": "1.0",
       "risk_theme": "natural_and_environmental_hazards",
       "risk_domain": "flooding",
@@ -1337,18 +1361,18 @@
       "source_url": "https://check-for-flooding.service.gov.uk/",
       "published_at": null,
       "observed_at": null,
-      "collected_at": "2026-12-24T06:58:58.972079+00:00",
+      "collected_at": "2026-12-24T14:43:55.955797+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
         "scope": "England"
       },
       "confidence": "high",
-      "description": "Christchurch Harbour",
+      "description": "South Devon coast from Start Point to Dawlish Warren",
       "change_type": "new",
       "raw_reference": null,
       "tags": [],
-      "source_record_id": "ea:9dc30d133ad41fa9",
+      "source_record_id": "ea:7f9642df99ae9fd1",
       "source_native_status": "Alert",
       "priority_model_version": "1.0",
       "priority_score": 52,
@@ -1361,7 +1385,7 @@
       ]
     },
     {
-      "id": "risk:cb23296a571c1508",
+      "id": "risk:20a836ae09356e11",
       "schema_version": "1.0",
       "risk_theme": "natural_and_environmental_hazards",
       "risk_domain": "flooding",
@@ -1370,18 +1394,84 @@
       "source_url": "https://check-for-flooding.service.gov.uk/",
       "published_at": null,
       "observed_at": null,
-      "collected_at": "2026-12-24T06:58:58.972079+00:00",
+      "collected_at": "2026-12-24T14:43:55.955797+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
         "scope": "England"
       },
       "confidence": "high",
-      "description": "Chertsey Bourne",
+      "description": "Tidal Fal Estuary",
       "change_type": "new",
       "raw_reference": null,
       "tags": [],
-      "source_record_id": "ea:b6fde2549f5ad46c",
+      "source_record_id": "ea:0e68e1a6c72c0b6b",
+      "source_native_status": "Alert",
+      "priority_model_version": "1.0",
+      "priority_score": 52,
+      "priority_band": "high",
+      "priority_basis": [
+        "severity:moderate",
+        "freshness:current",
+        "confidence:high",
+        "scope:England"
+      ]
+    },
+    {
+      "id": "risk:079f912017b2629f",
+      "schema_version": "1.0",
+      "risk_theme": "natural_and_environmental_hazards",
+      "risk_domain": "flooding",
+      "hazard": "flooding",
+      "source": "Environment Agency",
+      "source_url": "https://check-for-flooding.service.gov.uk/",
+      "published_at": null,
+      "observed_at": null,
+      "collected_at": "2026-12-24T14:43:55.955797+00:00",
+      "status": "active",
+      "severity": "moderate",
+      "geography": {
+        "scope": "England"
+      },
+      "confidence": "high",
+      "description": "Tidal Thames riverside from Putney Bridge to Teddington Weir",
+      "change_type": "new",
+      "raw_reference": null,
+      "tags": [],
+      "source_record_id": "ea:0623731849df61ba",
+      "source_native_status": "Alert",
+      "priority_model_version": "1.0",
+      "priority_score": 52,
+      "priority_band": "high",
+      "priority_basis": [
+        "severity:moderate",
+        "freshness:current",
+        "confidence:high",
+        "scope:England"
+      ]
+    },
+    {
+      "id": "risk:846305b790f964b5",
+      "schema_version": "1.0",
+      "risk_theme": "natural_and_environmental_hazards",
+      "risk_domain": "flooding",
+      "hazard": "flooding",
+      "source": "Environment Agency",
+      "source_url": "https://check-for-flooding.service.gov.uk/",
+      "published_at": null,
+      "observed_at": null,
+      "collected_at": "2026-12-24T14:43:55.955797+00:00",
+      "status": "active",
+      "severity": "moderate",
+      "geography": {
+        "scope": "England"
+      },
+      "confidence": "high",
+      "description": "Hunstanton coast in Norfolk",
+      "change_type": "new",
+      "raw_reference": null,
+      "tags": [],
+      "source_record_id": "ea:4c757f405d8e6300",
       "source_native_status": "Alert",
       "priority_model_version": "1.0",
       "priority_score": 52,
@@ -1403,7 +1493,7 @@
       "source_url": "https://check-for-flooding.service.gov.uk/",
       "published_at": null,
       "observed_at": null,
-      "collected_at": "2026-12-24T06:58:58.972079+00:00",
+      "collected_at": "2026-12-24T14:43:55.955797+00:00",
       "status": "active",
       "severity": "high",
       "geography": {
@@ -1427,7 +1517,7 @@
       ]
     },
     {
-      "id": "risk:dd6617f175aa8f94",
+      "id": "risk:89ad584e1fb8c3ef",
       "schema_version": "1.0",
       "risk_theme": "natural_and_environmental_hazards",
       "risk_domain": "flooding",
@@ -1436,18 +1526,150 @@
       "source_url": "https://check-for-flooding.service.gov.uk/",
       "published_at": null,
       "observed_at": null,
-      "collected_at": "2026-12-24T06:58:58.972079+00:00",
+      "collected_at": "2026-12-24T14:43:55.955797+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
         "scope": "England"
       },
       "confidence": "high",
-      "description": "The Suffolk coast at Southwold",
+      "description": "Mersey Estuary at Warrington",
       "change_type": "new",
       "raw_reference": null,
       "tags": [],
-      "source_record_id": "ea:ddb3eeee96d1ef8d",
+      "source_record_id": "ea:e6ae68f474d8da33",
+      "source_native_status": "Alert",
+      "priority_model_version": "1.0",
+      "priority_score": 52,
+      "priority_band": "high",
+      "priority_basis": [
+        "severity:moderate",
+        "freshness:current",
+        "confidence:high",
+        "scope:England"
+      ]
+    },
+    {
+      "id": "risk:26b1867922d0a881",
+      "schema_version": "1.0",
+      "risk_theme": "natural_and_environmental_hazards",
+      "risk_domain": "flooding",
+      "hazard": "flooding",
+      "source": "Environment Agency",
+      "source_url": "https://check-for-flooding.service.gov.uk/",
+      "published_at": null,
+      "observed_at": null,
+      "collected_at": "2026-12-24T14:43:55.955797+00:00",
+      "status": "active",
+      "severity": "moderate",
+      "geography": {
+        "scope": "England"
+      },
+      "confidence": "high",
+      "description": "Irish Sea from New Brighton to Hoylake",
+      "change_type": "new",
+      "raw_reference": null,
+      "tags": [],
+      "source_record_id": "ea:9863dfba2d80c13b",
+      "source_native_status": "Alert",
+      "priority_model_version": "1.0",
+      "priority_score": 52,
+      "priority_band": "high",
+      "priority_basis": [
+        "severity:moderate",
+        "freshness:current",
+        "confidence:high",
+        "scope:England"
+      ]
+    },
+    {
+      "id": "risk:ece178382ffbbc05",
+      "schema_version": "1.0",
+      "risk_theme": "natural_and_environmental_hazards",
+      "risk_domain": "flooding",
+      "hazard": "flooding",
+      "source": "Environment Agency",
+      "source_url": "https://check-for-flooding.service.gov.uk/",
+      "published_at": null,
+      "observed_at": null,
+      "collected_at": "2026-12-24T14:43:55.955797+00:00",
+      "status": "active",
+      "severity": "moderate",
+      "geography": {
+        "scope": "England"
+      },
+      "confidence": "high",
+      "description": "Irish Sea from Hilbre Island to Heswall",
+      "change_type": "new",
+      "raw_reference": null,
+      "tags": [],
+      "source_record_id": "ea:fe515dea2d86f903",
+      "source_native_status": "Alert",
+      "priority_model_version": "1.0",
+      "priority_score": 52,
+      "priority_band": "high",
+      "priority_basis": [
+        "severity:moderate",
+        "freshness:current",
+        "confidence:high",
+        "scope:England"
+      ]
+    },
+    {
+      "id": "risk:73330964572844bd",
+      "schema_version": "1.0",
+      "risk_theme": "natural_and_environmental_hazards",
+      "risk_domain": "flooding",
+      "hazard": "flooding",
+      "source": "Environment Agency",
+      "source_url": "https://check-for-flooding.service.gov.uk/",
+      "published_at": null,
+      "observed_at": null,
+      "collected_at": "2026-12-24T14:43:55.955797+00:00",
+      "status": "active",
+      "severity": "moderate",
+      "geography": {
+        "scope": "England"
+      },
+      "confidence": "high",
+      "description": "Mersey Estuary from Liverpool and Wirral to Widnes",
+      "change_type": "new",
+      "raw_reference": null,
+      "tags": [],
+      "source_record_id": "ea:a3b28e3d2a632f6f",
+      "source_native_status": "Alert",
+      "priority_model_version": "1.0",
+      "priority_score": 52,
+      "priority_band": "high",
+      "priority_basis": [
+        "severity:moderate",
+        "freshness:current",
+        "confidence:high",
+        "scope:England"
+      ]
+    },
+    {
+      "id": "risk:bc41d03544269e20",
+      "schema_version": "1.0",
+      "risk_theme": "natural_and_environmental_hazards",
+      "risk_domain": "flooding",
+      "hazard": "flooding",
+      "source": "Environment Agency",
+      "source_url": "https://check-for-flooding.service.gov.uk/",
+      "published_at": null,
+      "observed_at": null,
+      "collected_at": "2026-12-24T14:43:55.955797+00:00",
+      "status": "active",
+      "severity": "moderate",
+      "geography": {
+        "scope": "England"
+      },
+      "confidence": "high",
+      "description": "Dee Estuary from Parkgate to Chester",
+      "change_type": "new",
+      "raw_reference": null,
+      "tags": [],
+      "source_record_id": "ea:89522b7cde6c8b15",
       "source_native_status": "Alert",
       "priority_model_version": "1.0",
       "priority_score": 52,
@@ -1469,7 +1691,7 @@
       "source_url": "https://ukhsa-dashboard.data.gov.uk/syndromic-surveillance/respiratory-conditions",
       "published_at": null,
       "observed_at": "2026-12-13T00:00:00+00:00",
-      "collected_at": "2026-12-24T06:58:58.972079+00:00",
+      "collected_at": "2026-12-24T14:43:55.955797+00:00",
       "status": "monitoring",
       "severity": "unknown",
       "geography": {
@@ -1502,7 +1724,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-fafa-04-2026",
       "published_at": "2026-12-23T09:12:48.934Z",
       "observed_at": null,
-      "collected_at": "2026-12-24T06:58:58.972079+00:00",
+      "collected_at": "2026-12-24T14:43:55.955797+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -1516,8 +1738,8 @@
       "source_record_id": "FSA-FAFA-04-2026",
       "source_native_status": null,
       "priority_model_version": "1.0",
-      "priority_score": 20,
-      "priority_band": "moderate",
+      "priority_score": 16,
+      "priority_band": "monitor",
       "priority_basis": [
         "severity:unknown",
         "freshness:recent",
@@ -1535,7 +1757,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-63-2026",
       "published_at": "2026-12-22T19:23:13.394Z",
       "observed_at": null,
-      "collected_at": "2026-12-24T06:58:58.972079+00:00",
+      "collected_at": "2026-12-24T14:43:55.955797+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -1568,7 +1790,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-56-2026-update-1",
       "published_at": "2026-12-18T18:55:05.13Z",
       "observed_at": null,
-      "collected_at": "2026-12-24T06:58:58.972079+00:00",
+      "collected_at": "2026-12-24T14:43:55.955797+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -1601,7 +1823,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-62-2026",
       "published_at": "2026-12-17T19:26:36.667Z",
       "observed_at": null,
-      "collected_at": "2026-12-24T06:58:58.972079+00:00",
+      "collected_at": "2026-12-24T14:43:55.955797+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -1634,7 +1856,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-61-2026",
       "published_at": "2026-12-17T17:59:29.163Z",
       "observed_at": null,
-      "collected_at": "2026-12-24T06:58:58.972079+00:00",
+      "collected_at": "2026-12-24T14:43:55.955797+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -1667,7 +1889,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-60-2026",
       "published_at": "2026-12-16T19:35:01.738Z",
       "observed_at": null,
-      "collected_at": "2026-12-24T06:58:58.972079+00:00",
+      "collected_at": "2026-12-24T14:43:55.955797+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -1700,7 +1922,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-prin-57-2026",
       "published_at": "2026-12-14T19:39:28.952Z",
       "observed_at": null,
-      "collected_at": "2026-12-24T06:58:58.972079+00:00",
+      "collected_at": "2026-12-24T14:43:55.955797+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -1733,7 +1955,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-59-2026",
       "published_at": "2026-12-09T20:43:45.809Z",
       "observed_at": null,
-      "collected_at": "2026-12-24T06:58:58.972079+00:00",
+      "collected_at": "2026-12-24T14:43:55.955797+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -1766,7 +1988,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-58-2026",
       "published_at": "2026-12-09T18:16:21.66Z",
       "observed_at": null,
-      "collected_at": "2026-12-24T06:58:58.972079+00:00",
+      "collected_at": "2026-12-24T14:43:55.955797+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -1799,7 +2021,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-54-2026-update-2",
       "published_at": "2026-12-09T17:28:35.972Z",
       "observed_at": null,
-      "collected_at": "2026-12-24T06:58:58.972079+00:00",
+      "collected_at": "2026-12-24T14:43:55.955797+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -1832,7 +2054,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-57-2026",
       "published_at": "2026-12-08T17:33:33.251Z",
       "observed_at": null,
-      "collected_at": "2026-12-24T06:58:58.972079+00:00",
+      "collected_at": "2026-12-24T14:43:55.955797+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -1865,7 +2087,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-56-2026",
       "published_at": "2026-12-04T14:45:54.435Z",
       "observed_at": null,
-      "collected_at": "2026-12-24T06:58:58.972079+00:00",
+      "collected_at": "2026-12-24T14:43:55.955797+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -1898,7 +2120,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-54-2026-update-1",
       "published_at": "2026-12-03T17:32:59.657Z",
       "observed_at": null,
-      "collected_at": "2026-12-24T06:58:58.972079+00:00",
+      "collected_at": "2026-12-24T14:43:55.955797+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -1931,7 +2153,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-prin-56-2026",
       "published_at": "2026-12-01T19:47:58.631Z",
       "observed_at": null,
-      "collected_at": "2026-12-24T06:58:58.972079+00:00",
+      "collected_at": "2026-12-24T14:43:55.955797+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -1964,7 +2186,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-55-2026",
       "published_at": "2026-11-26T18:43:15.12Z",
       "observed_at": null,
-      "collected_at": "2026-12-24T06:58:58.972079+00:00",
+      "collected_at": "2026-12-24T14:43:55.955797+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -1997,7 +2219,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-prin-55-2026",
       "published_at": "2026-11-25T16:48:45.905Z",
       "observed_at": null,
-      "collected_at": "2026-12-24T06:58:58.972079+00:00",
+      "collected_at": "2026-12-24T14:43:55.955797+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -2030,7 +2252,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-54-2026",
       "published_at": "2026-11-25T12:08:12.251Z",
       "observed_at": null,
-      "collected_at": "2026-12-24T06:58:58.972079+00:00",
+      "collected_at": "2026-12-24T14:43:55.955797+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -2063,7 +2285,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-prin-54-2026",
       "published_at": "2026-11-21T17:53:41.153Z",
       "observed_at": null,
-      "collected_at": "2026-12-24T06:58:58.972079+00:00",
+      "collected_at": "2026-12-24T14:43:55.955797+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -2096,7 +2318,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-prin-53-2026",
       "published_at": "2026-11-18T18:16:36.249Z",
       "observed_at": null,
-      "collected_at": "2026-12-24T06:58:58.972079+00:00",
+      "collected_at": "2026-12-24T14:43:55.955797+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -2129,7 +2351,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-53-2026",
       "published_at": "2026-11-13T18:29:17.594Z",
       "observed_at": null,
-      "collected_at": "2026-12-24T06:58:58.972079+00:00",
+      "collected_at": "2026-12-24T14:43:55.955797+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -2162,7 +2384,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-52-2026",
       "published_at": "2026-11-10T20:44:14.168Z",
       "observed_at": null,
-      "collected_at": "2026-12-24T06:58:58.972079+00:00",
+      "collected_at": "2026-12-24T14:43:55.955797+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -2195,7 +2417,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-prin-52-2026",
       "published_at": "2026-11-10T12:26:09.762Z",
       "observed_at": null,
-      "collected_at": "2026-12-24T06:58:58.972079+00:00",
+      "collected_at": "2026-12-24T14:43:55.955797+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -2228,7 +2450,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-51-2026",
       "published_at": "2026-11-05T12:46:12.397Z",
       "observed_at": null,
-      "collected_at": "2026-12-24T06:58:58.972079+00:00",
+      "collected_at": "2026-12-24T14:43:55.955797+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -2261,7 +2483,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-50-2026-update-1",
       "published_at": "2026-11-01T17:25:55.185Z",
       "observed_at": null,
-      "collected_at": "2026-12-24T06:58:58.972079+00:00",
+      "collected_at": "2026-12-24T14:43:55.955797+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -2294,7 +2516,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-50-2026",
       "published_at": "2026-10-30T18:35:29.237Z",
       "observed_at": null,
-      "collected_at": "2026-12-24T06:58:58.972079+00:00",
+      "collected_at": "2026-12-24T14:43:55.955797+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -2318,6 +2540,72 @@
       ]
     },
     {
+      "id": "risk:180a6635a883316a",
+      "schema_version": "1.0",
+      "risk_theme": "natural_and_environmental_hazards",
+      "risk_domain": "other",
+      "hazard": "earthquake",
+      "source": "USGS Earthquake Hazards Program",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/feed/",
+      "published_at": null,
+      "observed_at": "2026-12-24T14:22:39.831000+00:00",
+      "collected_at": "2026-12-24T14:43:55.955797+00:00",
+      "status": "active",
+      "severity": "moderate",
+      "geography": {
+        "scope": "international"
+      },
+      "confidence": "high",
+      "description": "M5.2 earthquake: 78 km WSW of Tuapejat, Indonesia.",
+      "change_type": "new",
+      "raw_reference": null,
+      "tags": [],
+      "source_record_id": "us7000u8bi",
+      "source_native_status": null,
+      "priority_model_version": "1.0",
+      "priority_score": 30,
+      "priority_band": "moderate",
+      "priority_basis": [
+        "severity:moderate",
+        "freshness:current",
+        "confidence:high",
+        "scope:international"
+      ]
+    },
+    {
+      "id": "risk:588581943234b663",
+      "schema_version": "1.0",
+      "risk_theme": "natural_and_environmental_hazards",
+      "risk_domain": "other",
+      "hazard": "earthquake",
+      "source": "USGS Earthquake Hazards Program",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/feed/",
+      "published_at": null,
+      "observed_at": "2026-12-24T12:47:37.365000+00:00",
+      "collected_at": "2026-12-24T14:43:55.955797+00:00",
+      "status": "active",
+      "severity": "moderate",
+      "geography": {
+        "scope": "international"
+      },
+      "confidence": "high",
+      "description": "M5 earthquake: south of the Fiji Islands.",
+      "change_type": "new",
+      "raw_reference": null,
+      "tags": [],
+      "source_record_id": "us7000u8b6",
+      "source_native_status": null,
+      "priority_model_version": "1.0",
+      "priority_score": 30,
+      "priority_band": "moderate",
+      "priority_basis": [
+        "severity:moderate",
+        "freshness:current",
+        "confidence:high",
+        "scope:international"
+      ]
+    },
+    {
       "id": "risk:effce662e3907675",
       "schema_version": "1.0",
       "risk_theme": "natural_and_environmental_hazards",
@@ -2327,7 +2615,7 @@
       "source_url": "https://earthquake.usgs.gov/earthquakes/feed/",
       "published_at": null,
       "observed_at": "2026-12-24T05:55:15.373000+00:00",
-      "collected_at": "2026-12-24T06:58:58.972079+00:00",
+      "collected_at": "2026-12-24T14:43:55.955797+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
@@ -2341,11 +2629,11 @@
       "source_record_id": "us7000u89z",
       "source_native_status": null,
       "priority_model_version": "1.0",
-      "priority_score": 30,
+      "priority_score": 27,
       "priority_band": "moderate",
       "priority_basis": [
         "severity:moderate",
-        "freshness:current",
+        "freshness:recent",
         "confidence:high",
         "scope:international"
       ]
@@ -2360,7 +2648,7 @@
       "source_url": "https://earthquake.usgs.gov/earthquakes/feed/",
       "published_at": null,
       "observed_at": "2026-12-24T04:06:29.632000+00:00",
-      "collected_at": "2026-12-24T06:58:58.972079+00:00",
+      "collected_at": "2026-12-24T14:43:55.955797+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
@@ -2374,11 +2662,11 @@
       "source_record_id": "us7000u89g",
       "source_native_status": null,
       "priority_model_version": "1.0",
-      "priority_score": 30,
+      "priority_score": 27,
       "priority_band": "moderate",
       "priority_basis": [
         "severity:moderate",
-        "freshness:current",
+        "freshness:recent",
         "confidence:high",
         "scope:international"
       ]
@@ -2393,7 +2681,7 @@
       "source_url": "https://earthquake.usgs.gov/earthquakes/feed/",
       "published_at": null,
       "observed_at": "2026-12-23T22:20:50.416000+00:00",
-      "collected_at": "2026-12-24T06:58:58.972079+00:00",
+      "collected_at": "2026-12-24T14:43:55.955797+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
@@ -2426,7 +2714,7 @@
       "source_url": "https://earthquake.usgs.gov/earthquakes/feed/",
       "published_at": null,
       "observed_at": "2026-12-23T20:12:15.246000+00:00",
-      "collected_at": "2026-12-24T06:58:58.972079+00:00",
+      "collected_at": "2026-12-24T14:43:55.955797+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
@@ -2459,7 +2747,7 @@
       "source_url": "https://earthquake.usgs.gov/earthquakes/feed/",
       "published_at": null,
       "observed_at": "2026-12-23T16:21:55.041000+00:00",
-      "collected_at": "2026-12-24T06:58:58.972079+00:00",
+      "collected_at": "2026-12-24T14:43:55.955797+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
@@ -2483,72 +2771,6 @@
       ]
     },
     {
-      "id": "risk:ba5157169a032614",
-      "schema_version": "1.0",
-      "risk_theme": "natural_and_environmental_hazards",
-      "risk_domain": "other",
-      "hazard": "earthquake",
-      "source": "USGS Earthquake Hazards Program",
-      "source_url": "https://earthquake.usgs.gov/earthquakes/feed/",
-      "published_at": null,
-      "observed_at": "2026-12-23T14:38:22.906000+00:00",
-      "collected_at": "2026-12-24T06:58:58.972079+00:00",
-      "status": "active",
-      "severity": "moderate",
-      "geography": {
-        "scope": "international"
-      },
-      "confidence": "high",
-      "description": "M5 earthquake: Southwest Indian Ridge.",
-      "change_type": "new",
-      "raw_reference": null,
-      "tags": [],
-      "source_record_id": "us7000u837",
-      "source_native_status": null,
-      "priority_model_version": "1.0",
-      "priority_score": 27,
-      "priority_band": "moderate",
-      "priority_basis": [
-        "severity:moderate",
-        "freshness:recent",
-        "confidence:high",
-        "scope:international"
-      ]
-    },
-    {
-      "id": "risk:1cbcd3bb911a5ef8",
-      "schema_version": "1.0",
-      "risk_theme": "natural_and_environmental_hazards",
-      "risk_domain": "other",
-      "hazard": "earthquake",
-      "source": "USGS Earthquake Hazards Program",
-      "source_url": "https://earthquake.usgs.gov/earthquakes/feed/",
-      "published_at": null,
-      "observed_at": "2026-12-23T13:06:54.991000+00:00",
-      "collected_at": "2026-12-24T06:58:58.972079+00:00",
-      "status": "active",
-      "severity": "moderate",
-      "geography": {
-        "scope": "international"
-      },
-      "confidence": "high",
-      "description": "M5 earthquake: north of Svalbard.",
-      "change_type": "new",
-      "raw_reference": null,
-      "tags": [],
-      "source_record_id": "us7000u82u",
-      "source_native_status": null,
-      "priority_model_version": "1.0",
-      "priority_score": 27,
-      "priority_band": "moderate",
-      "priority_basis": [
-        "severity:moderate",
-        "freshness:recent",
-        "confidence:high",
-        "scope:international"
-      ]
-    },
-    {
       "id": "risk:3375ecdafb10e4da",
       "schema_version": "1.0",
       "risk_theme": "natural_and_environmental_hazards",
@@ -2558,7 +2780,7 @@
       "source_url": "https://www.swpc.noaa.gov/",
       "published_at": null,
       "observed_at": null,
-      "collected_at": "2026-12-24T06:58:58.972079+00:00",
+      "collected_at": "2026-12-24T14:43:55.955797+00:00",
       "status": "monitoring",
       "severity": "unknown",
       "geography": {
@@ -2591,7 +2813,7 @@
       "source_url": "https://www.neso.energy/data-portal",
       "published_at": null,
       "observed_at": null,
-      "collected_at": "2026-12-24T06:58:58.972079+00:00",
+      "collected_at": "2026-12-24T14:43:55.955797+00:00",
       "status": "monitoring",
       "severity": "unknown",
       "geography": {
