@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T09:46:41.778443+00:00",
+  "updated_at": "2026-12-28T20:34:32.232589+00:00",
   "uk_weather": {
     "summary": "National forecast available",
     "source": "Met Office UK national forecast",
@@ -11,7 +11,7 @@
   },
   "england": {
     "warnings": 1,
-    "alerts": 17,
+    "alerts": 7,
     "severe": 0,
     "items": [
       {
@@ -20,15 +20,7 @@
       },
       {
         "level": "Alert",
-        "title": "Tidal Thames riverside from Putney Bridge to Teddington Weir"
-      },
-      {
-        "level": "Alert",
         "title": "Hunstanton coast in Norfolk"
-      },
-      {
-        "level": "Alert",
-        "title": "Tidal Thames riverside from the Thames Barrier to Putney Bridge"
       },
       {
         "level": "Alert",
@@ -40,18 +32,6 @@
       },
       {
         "level": "Alert",
-        "title": "The tidal Deben estuary"
-      },
-      {
-        "level": "Alert",
-        "title": "The Suffolk and Essex coast from Felixstowe to Clacton including Orwell and Stour estuaries"
-      },
-      {
-        "level": "Alert",
-        "title": "The Essex coast from Clacton to and including, St Peters Flat and the Colne and Blackwater estuaries"
-      },
-      {
-        "level": "Alert",
         "title": "The tidal Rivers Bure, Ant and Thurne"
       },
       {
@@ -60,31 +40,11 @@
       },
       {
         "level": "Alert",
-        "title": "Isle of Sheppey and coast from Kemsley to Seasalter"
-      },
-      {
-        "level": "Alert",
-        "title": "Coast from Dartford to Allhallows"
-      },
-      {
-        "level": "Alert",
-        "title": "Tidal Medway, Medway estuary and Isle of Grain"
-      },
-      {
-        "level": "Alert",
-        "title": "Coast from Whitstable to Margate"
-      },
-      {
-        "level": "Alert",
-        "title": "The Essex coast at Coalhouse Fort"
-      },
-      {
-        "level": "Alert",
         "title": "Rivers Brathay, Rothay and Winster"
       },
       {
         "level": "Alert",
-        "title": "The Essex coast from St Peters Flat to and including Shoeburyness and the Crouch and Roach estuaries"
+        "title": "The Suffolk coast at Southwold"
       }
     ]
   },
@@ -534,8 +494,52 @@
       ]
     },
     "usgs_earthquakes": {
-      "count": 7,
+      "count": 10,
       "items": [
+        {
+          "id": "us7000u928",
+          "magnitude": 5.3,
+          "place": "86 km SSW of Acajutla, El Salvador",
+          "time": 1798487294766,
+          "updated": 1798488680040,
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u928",
+          "longitude": -90.1782,
+          "latitude": 12.8949,
+          "depth_km": 26.168
+        },
+        {
+          "id": "us7000u91t",
+          "magnitude": 5.1,
+          "place": "61 km WSW of Ternate, Indonesia",
+          "time": 1798483533494,
+          "updated": 1798486244729,
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u91t",
+          "longitude": 126.9013,
+          "latitude": 0.5208,
+          "depth_km": 64.499
+        },
+        {
+          "id": "us7000u8zz",
+          "magnitude": 5,
+          "place": "29 km W of Fry, Greece",
+          "time": 1798457192865,
+          "updated": 1798458228040,
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8zz",
+          "longitude": 26.6019,
+          "latitude": 35.4687,
+          "depth_km": 10
+        },
+        {
+          "id": "us7000u8zv",
+          "magnitude": 5,
+          "place": "37 km WNW of Fry, Greece",
+          "time": 1798453634919,
+          "updated": 1798458097473,
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8zv",
+          "longitude": 26.5551,
+          "latitude": 35.572,
+          "depth_km": 10
+        },
         {
           "id": "us7000u8z1",
           "magnitude": 5.6,
@@ -571,10 +575,10 @@
         },
         {
           "id": "us7000u8wl",
-          "magnitude": 5.8,
+          "magnitude": 5.7,
           "place": "234 km WSW of Kavieng, Papua New Guinea",
           "time": 1798407813640,
-          "updated": 1798415309990,
+          "updated": 1798469001293,
           "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8wl",
           "longitude": 148.8987,
           "latitude": -3.5039,
@@ -585,7 +589,7 @@
           "magnitude": 5.1,
           "place": "133 km SW of Merizo Village, Guam",
           "time": 1798407607858,
-          "updated": 1798429810522,
+          "updated": 1798473011256,
           "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8wk",
           "longitude": 143.6892,
           "latitude": 12.5296,
@@ -594,23 +598,12 @@
         {
           "id": "us7000u8wj",
           "magnitude": 5.8,
-          "place": "211 km SE of Lorengau, Papua New Guinea",
-          "time": 1798406959544,
-          "updated": 1798414593739,
+          "place": "216 km SE of Lorengau, Papua New Guinea",
+          "time": 1798406959461,
+          "updated": 1798469728582,
           "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8wj",
-          "longitude": 148.6842,
-          "latitude": -3.3174,
-          "depth_km": 10
-        },
-        {
-          "id": "us7000u8tj",
-          "magnitude": 5,
-          "place": "Reykjanes Ridge",
-          "time": 1798372042498,
-          "updated": 1798373246040,
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8tj",
-          "longitude": -32.7721,
-          "latitude": 57.7208,
+          "longitude": 148.7332,
+          "latitude": -3.3242,
           "depth_km": 10
         }
       ]
@@ -618,30 +611,12 @@
     "noaa_space_weather": {
       "headers": [],
       "latest": {
-        "time_tag": "2026-12-28T06:00:00",
-        "Kp": 0.67,
-        "a_running": 3,
+        "time_tag": "2026-12-28T15:00:00",
+        "Kp": 2.67,
+        "a_running": 12,
         "station_count": 8
       },
       "recent": [
-        {
-          "time_tag": "2026-12-25T09:00:00",
-          "Kp": 2.33,
-          "a_running": 9,
-          "station_count": 8
-        },
-        {
-          "time_tag": "2026-12-25T12:00:00",
-          "Kp": 3.0,
-          "a_running": 15,
-          "station_count": 8
-        },
-        {
-          "time_tag": "2026-12-25T15:00:00",
-          "Kp": 2.67,
-          "a_running": 12,
-          "station_count": 8
-        },
         {
           "time_tag": "2026-12-25T18:00:00",
           "Kp": 2.33,
@@ -766,6 +741,24 @@
           "time_tag": "2026-12-28T06:00:00",
           "Kp": 0.67,
           "a_running": 3,
+          "station_count": 8
+        },
+        {
+          "time_tag": "2026-12-28T09:00:00",
+          "Kp": 1.33,
+          "a_running": 5,
+          "station_count": 8
+        },
+        {
+          "time_tag": "2026-12-28T12:00:00",
+          "Kp": 2.0,
+          "a_running": 7,
+          "station_count": 8
+        },
+        {
+          "time_tag": "2026-12-28T15:00:00",
+          "Kp": 2.67,
+          "a_running": 12,
           "station_count": 8
         }
       ]
@@ -1328,22 +1321,22 @@
     "Met Office": {
       "ok": true,
       "stale": false,
-      "last_success_at": "2026-12-28T09:46:41.778443+00:00"
+      "last_success_at": "2026-12-28T20:34:32.232589+00:00"
     },
     "Environment Agency": {
       "ok": true,
       "stale": false,
-      "last_success_at": "2026-12-28T09:46:41.778443+00:00"
+      "last_success_at": "2026-12-28T20:34:32.232589+00:00"
     },
     "Natural Resources Wales": {
       "ok": true,
       "stale": false,
-      "last_success_at": "2026-12-28T09:46:41.778443+00:00"
+      "last_success_at": "2026-12-28T20:34:32.232589+00:00"
     },
     "SEPA": {
       "ok": true,
       "stale": false,
-      "last_success_at": "2026-12-28T09:46:41.778443+00:00"
+      "last_success_at": "2026-12-28T20:34:32.232589+00:00"
     },
     "CISA KEV": {
       "ok": false,
@@ -1354,32 +1347,32 @@
     "NCSC": {
       "ok": true,
       "stale": false,
-      "last_success_at": "2026-12-28T09:46:41.778443+00:00"
+      "last_success_at": "2026-12-28T20:34:32.232589+00:00"
     },
     "UKHSA": {
       "ok": true,
       "stale": false,
-      "last_success_at": "2026-12-28T09:46:41.778443+00:00"
+      "last_success_at": "2026-12-28T20:34:32.232589+00:00"
     },
     "FSA Food Alerts": {
       "ok": true,
       "stale": false,
-      "last_success_at": "2026-12-28T09:46:41.778443+00:00"
+      "last_success_at": "2026-12-28T20:34:32.232589+00:00"
     },
     "USGS Earthquakes": {
       "ok": true,
       "stale": false,
-      "last_success_at": "2026-12-28T09:46:41.778443+00:00"
+      "last_success_at": "2026-12-28T20:34:32.232589+00:00"
     },
     "NOAA Space Weather": {
       "ok": true,
       "stale": false,
-      "last_success_at": "2026-12-28T09:46:41.778443+00:00"
+      "last_success_at": "2026-12-28T20:34:32.232589+00:00"
     },
     "NESO": {
       "ok": true,
       "stale": false,
-      "last_success_at": "2026-12-28T09:46:41.778443+00:00"
+      "last_success_at": "2026-12-28T20:34:32.232589+00:00"
     }
   },
   "risk_signals": [
@@ -1393,7 +1386,7 @@
       "source_url": "https://check-for-flooding.service.gov.uk/",
       "published_at": null,
       "observed_at": null,
-      "collected_at": "2026-12-28T09:46:41.778443+00:00",
+      "collected_at": "2026-12-28T20:34:32.232589+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
@@ -1417,39 +1410,6 @@
       ]
     },
     {
-      "id": "risk:079f912017b2629f",
-      "schema_version": "1.0",
-      "risk_theme": "natural_and_environmental_hazards",
-      "risk_domain": "flooding",
-      "hazard": "flooding",
-      "source": "Environment Agency",
-      "source_url": "https://check-for-flooding.service.gov.uk/",
-      "published_at": null,
-      "observed_at": null,
-      "collected_at": "2026-12-28T09:46:41.778443+00:00",
-      "status": "active",
-      "severity": "moderate",
-      "geography": {
-        "scope": "England"
-      },
-      "confidence": "high",
-      "description": "Tidal Thames riverside from Putney Bridge to Teddington Weir",
-      "change_type": "new",
-      "raw_reference": null,
-      "tags": [],
-      "source_record_id": "ea:0623731849df61ba",
-      "source_native_status": "Alert",
-      "priority_model_version": "1.0",
-      "priority_score": 52,
-      "priority_band": "high",
-      "priority_basis": [
-        "severity:moderate",
-        "freshness:current",
-        "confidence:high",
-        "scope:England"
-      ]
-    },
-    {
       "id": "risk:846305b790f964b5",
       "schema_version": "1.0",
       "risk_theme": "natural_and_environmental_hazards",
@@ -1459,7 +1419,7 @@
       "source_url": "https://check-for-flooding.service.gov.uk/",
       "published_at": null,
       "observed_at": null,
-      "collected_at": "2026-12-28T09:46:41.778443+00:00",
+      "collected_at": "2026-12-28T20:34:32.232589+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
@@ -1483,39 +1443,6 @@
       ]
     },
     {
-      "id": "risk:bdfde332b1241148",
-      "schema_version": "1.0",
-      "risk_theme": "natural_and_environmental_hazards",
-      "risk_domain": "flooding",
-      "hazard": "flooding",
-      "source": "Environment Agency",
-      "source_url": "https://check-for-flooding.service.gov.uk/",
-      "published_at": null,
-      "observed_at": null,
-      "collected_at": "2026-12-28T09:46:41.778443+00:00",
-      "status": "active",
-      "severity": "moderate",
-      "geography": {
-        "scope": "England"
-      },
-      "confidence": "high",
-      "description": "Tidal Thames riverside from the Thames Barrier to Putney Bridge",
-      "change_type": "new",
-      "raw_reference": null,
-      "tags": [],
-      "source_record_id": "ea:3b551f120db407e7",
-      "source_native_status": "Alert",
-      "priority_model_version": "1.0",
-      "priority_score": 52,
-      "priority_band": "high",
-      "priority_basis": [
-        "severity:moderate",
-        "freshness:current",
-        "confidence:high",
-        "scope:England"
-      ]
-    },
-    {
       "id": "risk:c0acc4e0a0919f98",
       "schema_version": "1.0",
       "risk_theme": "natural_and_environmental_hazards",
@@ -1525,7 +1452,7 @@
       "source_url": "https://check-for-flooding.service.gov.uk/",
       "published_at": null,
       "observed_at": null,
-      "collected_at": "2026-12-28T09:46:41.778443+00:00",
+      "collected_at": "2026-12-28T20:34:32.232589+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
@@ -1558,7 +1485,7 @@
       "source_url": "https://check-for-flooding.service.gov.uk/",
       "published_at": null,
       "observed_at": null,
-      "collected_at": "2026-12-28T09:46:41.778443+00:00",
+      "collected_at": "2026-12-28T20:34:32.232589+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
@@ -1582,105 +1509,6 @@
       ]
     },
     {
-      "id": "risk:fe55440c710492c5",
-      "schema_version": "1.0",
-      "risk_theme": "natural_and_environmental_hazards",
-      "risk_domain": "flooding",
-      "hazard": "flooding",
-      "source": "Environment Agency",
-      "source_url": "https://check-for-flooding.service.gov.uk/",
-      "published_at": null,
-      "observed_at": null,
-      "collected_at": "2026-12-28T09:46:41.778443+00:00",
-      "status": "active",
-      "severity": "moderate",
-      "geography": {
-        "scope": "England"
-      },
-      "confidence": "high",
-      "description": "The tidal Deben estuary",
-      "change_type": "new",
-      "raw_reference": null,
-      "tags": [],
-      "source_record_id": "ea:291bc81738787e2c",
-      "source_native_status": "Alert",
-      "priority_model_version": "1.0",
-      "priority_score": 52,
-      "priority_band": "high",
-      "priority_basis": [
-        "severity:moderate",
-        "freshness:current",
-        "confidence:high",
-        "scope:England"
-      ]
-    },
-    {
-      "id": "risk:9528f3613b0f8181",
-      "schema_version": "1.0",
-      "risk_theme": "natural_and_environmental_hazards",
-      "risk_domain": "flooding",
-      "hazard": "flooding",
-      "source": "Environment Agency",
-      "source_url": "https://check-for-flooding.service.gov.uk/",
-      "published_at": null,
-      "observed_at": null,
-      "collected_at": "2026-12-28T09:46:41.778443+00:00",
-      "status": "active",
-      "severity": "moderate",
-      "geography": {
-        "scope": "England"
-      },
-      "confidence": "high",
-      "description": "The Suffolk and Essex coast from Felixstowe to Clacton including Orwell and Stour estuaries",
-      "change_type": "new",
-      "raw_reference": null,
-      "tags": [],
-      "source_record_id": "ea:d6abec384bec2f40",
-      "source_native_status": "Alert",
-      "priority_model_version": "1.0",
-      "priority_score": 52,
-      "priority_band": "high",
-      "priority_basis": [
-        "severity:moderate",
-        "freshness:current",
-        "confidence:high",
-        "scope:England"
-      ]
-    },
-    {
-      "id": "risk:f2f82a4e110ab3df",
-      "schema_version": "1.0",
-      "risk_theme": "natural_and_environmental_hazards",
-      "risk_domain": "flooding",
-      "hazard": "flooding",
-      "source": "Environment Agency",
-      "source_url": "https://check-for-flooding.service.gov.uk/",
-      "published_at": null,
-      "observed_at": null,
-      "collected_at": "2026-12-28T09:46:41.778443+00:00",
-      "status": "active",
-      "severity": "moderate",
-      "geography": {
-        "scope": "England"
-      },
-      "confidence": "high",
-      "description": "The Essex coast from Clacton to and including, St Peters Flat and the Colne and Blackwater estuaries",
-      "change_type": "new",
-      "raw_reference": null,
-      "tags": [],
-      "source_record_id": "ea:27f2400be8fd64e3",
-      "source_native_status": "Alert",
-      "priority_model_version": "1.0",
-      "priority_score": 52,
-      "priority_band": "high",
-      "priority_basis": [
-        "severity:moderate",
-        "freshness:current",
-        "confidence:high",
-        "scope:England"
-      ]
-    },
-    {
       "id": "risk:9681e2750bd3571f",
       "schema_version": "1.0",
       "risk_theme": "natural_and_environmental_hazards",
@@ -1690,7 +1518,7 @@
       "source_url": "https://check-for-flooding.service.gov.uk/",
       "published_at": null,
       "observed_at": null,
-      "collected_at": "2026-12-28T09:46:41.778443+00:00",
+      "collected_at": "2026-12-28T20:34:32.232589+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
@@ -1723,7 +1551,7 @@
       "source_url": "https://check-for-flooding.service.gov.uk/",
       "published_at": null,
       "observed_at": null,
-      "collected_at": "2026-12-28T09:46:41.778443+00:00",
+      "collected_at": "2026-12-28T20:34:32.232589+00:00",
       "status": "active",
       "severity": "high",
       "geography": {
@@ -1747,171 +1575,6 @@
       ]
     },
     {
-      "id": "risk:b228ed71cecacd1e",
-      "schema_version": "1.0",
-      "risk_theme": "natural_and_environmental_hazards",
-      "risk_domain": "flooding",
-      "hazard": "flooding",
-      "source": "Environment Agency",
-      "source_url": "https://check-for-flooding.service.gov.uk/",
-      "published_at": null,
-      "observed_at": null,
-      "collected_at": "2026-12-28T09:46:41.778443+00:00",
-      "status": "active",
-      "severity": "moderate",
-      "geography": {
-        "scope": "England"
-      },
-      "confidence": "high",
-      "description": "Isle of Sheppey and coast from Kemsley to Seasalter",
-      "change_type": "new",
-      "raw_reference": null,
-      "tags": [],
-      "source_record_id": "ea:1d14d6eebe09b912",
-      "source_native_status": "Alert",
-      "priority_model_version": "1.0",
-      "priority_score": 52,
-      "priority_band": "high",
-      "priority_basis": [
-        "severity:moderate",
-        "freshness:current",
-        "confidence:high",
-        "scope:England"
-      ]
-    },
-    {
-      "id": "risk:125e5d62c0abaeb0",
-      "schema_version": "1.0",
-      "risk_theme": "natural_and_environmental_hazards",
-      "risk_domain": "flooding",
-      "hazard": "flooding",
-      "source": "Environment Agency",
-      "source_url": "https://check-for-flooding.service.gov.uk/",
-      "published_at": null,
-      "observed_at": null,
-      "collected_at": "2026-12-28T09:46:41.778443+00:00",
-      "status": "active",
-      "severity": "moderate",
-      "geography": {
-        "scope": "England"
-      },
-      "confidence": "high",
-      "description": "Coast from Dartford to Allhallows",
-      "change_type": "new",
-      "raw_reference": null,
-      "tags": [],
-      "source_record_id": "ea:bd9075713136a480",
-      "source_native_status": "Alert",
-      "priority_model_version": "1.0",
-      "priority_score": 52,
-      "priority_band": "high",
-      "priority_basis": [
-        "severity:moderate",
-        "freshness:current",
-        "confidence:high",
-        "scope:England"
-      ]
-    },
-    {
-      "id": "risk:6858521498cbfa3b",
-      "schema_version": "1.0",
-      "risk_theme": "natural_and_environmental_hazards",
-      "risk_domain": "flooding",
-      "hazard": "flooding",
-      "source": "Environment Agency",
-      "source_url": "https://check-for-flooding.service.gov.uk/",
-      "published_at": null,
-      "observed_at": null,
-      "collected_at": "2026-12-28T09:46:41.778443+00:00",
-      "status": "active",
-      "severity": "moderate",
-      "geography": {
-        "scope": "England"
-      },
-      "confidence": "high",
-      "description": "Tidal Medway, Medway estuary and Isle of Grain",
-      "change_type": "new",
-      "raw_reference": null,
-      "tags": [],
-      "source_record_id": "ea:17edb534bf629cc1",
-      "source_native_status": "Alert",
-      "priority_model_version": "1.0",
-      "priority_score": 52,
-      "priority_band": "high",
-      "priority_basis": [
-        "severity:moderate",
-        "freshness:current",
-        "confidence:high",
-        "scope:England"
-      ]
-    },
-    {
-      "id": "risk:ce5a4ca96e34543b",
-      "schema_version": "1.0",
-      "risk_theme": "natural_and_environmental_hazards",
-      "risk_domain": "flooding",
-      "hazard": "flooding",
-      "source": "Environment Agency",
-      "source_url": "https://check-for-flooding.service.gov.uk/",
-      "published_at": null,
-      "observed_at": null,
-      "collected_at": "2026-12-28T09:46:41.778443+00:00",
-      "status": "active",
-      "severity": "moderate",
-      "geography": {
-        "scope": "England"
-      },
-      "confidence": "high",
-      "description": "Coast from Whitstable to Margate",
-      "change_type": "new",
-      "raw_reference": null,
-      "tags": [],
-      "source_record_id": "ea:fc1d69e36aa64064",
-      "source_native_status": "Alert",
-      "priority_model_version": "1.0",
-      "priority_score": 52,
-      "priority_band": "high",
-      "priority_basis": [
-        "severity:moderate",
-        "freshness:current",
-        "confidence:high",
-        "scope:England"
-      ]
-    },
-    {
-      "id": "risk:3bcf0159028653bd",
-      "schema_version": "1.0",
-      "risk_theme": "natural_and_environmental_hazards",
-      "risk_domain": "flooding",
-      "hazard": "flooding",
-      "source": "Environment Agency",
-      "source_url": "https://check-for-flooding.service.gov.uk/",
-      "published_at": null,
-      "observed_at": null,
-      "collected_at": "2026-12-28T09:46:41.778443+00:00",
-      "status": "active",
-      "severity": "moderate",
-      "geography": {
-        "scope": "England"
-      },
-      "confidence": "high",
-      "description": "The Essex coast at Coalhouse Fort",
-      "change_type": "new",
-      "raw_reference": null,
-      "tags": [],
-      "source_record_id": "ea:b52d5ad28f46258f",
-      "source_native_status": "Alert",
-      "priority_model_version": "1.0",
-      "priority_score": 52,
-      "priority_band": "high",
-      "priority_basis": [
-        "severity:moderate",
-        "freshness:current",
-        "confidence:high",
-        "scope:England"
-      ]
-    },
-    {
       "id": "risk:93d06fed97410a3e",
       "schema_version": "1.0",
       "risk_theme": "natural_and_environmental_hazards",
@@ -1921,7 +1584,7 @@
       "source_url": "https://check-for-flooding.service.gov.uk/",
       "published_at": null,
       "observed_at": null,
-      "collected_at": "2026-12-28T09:46:41.778443+00:00",
+      "collected_at": "2026-12-28T20:34:32.232589+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
@@ -1945,7 +1608,7 @@
       ]
     },
     {
-      "id": "risk:69be11069817448b",
+      "id": "risk:dd6617f175aa8f94",
       "schema_version": "1.0",
       "risk_theme": "natural_and_environmental_hazards",
       "risk_domain": "flooding",
@@ -1954,18 +1617,18 @@
       "source_url": "https://check-for-flooding.service.gov.uk/",
       "published_at": null,
       "observed_at": null,
-      "collected_at": "2026-12-28T09:46:41.778443+00:00",
+      "collected_at": "2026-12-28T20:34:32.232589+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
         "scope": "England"
       },
       "confidence": "high",
-      "description": "The Essex coast from St Peters Flat to and including Shoeburyness and the Crouch and Roach estuaries",
+      "description": "The Suffolk coast at Southwold",
       "change_type": "new",
       "raw_reference": null,
       "tags": [],
-      "source_record_id": "ea:b41498e0de8f2932",
+      "source_record_id": "ea:ddb3eeee96d1ef8d",
       "source_native_status": "Alert",
       "priority_model_version": "1.0",
       "priority_score": 52,
@@ -1987,7 +1650,7 @@
       "source_url": "https://ukhsa-dashboard.data.gov.uk/syndromic-surveillance/respiratory-conditions",
       "published_at": null,
       "observed_at": "2026-12-20T00:00:00+00:00",
-      "collected_at": "2026-12-28T09:46:41.778443+00:00",
+      "collected_at": "2026-12-28T20:34:32.232589+00:00",
       "status": "monitoring",
       "severity": "unknown",
       "geography": {
@@ -2020,7 +1683,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-fafa-04-2026",
       "published_at": "2026-12-23T09:12:48.934Z",
       "observed_at": null,
-      "collected_at": "2026-12-28T09:46:41.778443+00:00",
+      "collected_at": "2026-12-28T20:34:32.232589+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -2053,7 +1716,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-63-2026",
       "published_at": "2026-12-22T19:23:13.394Z",
       "observed_at": null,
-      "collected_at": "2026-12-28T09:46:41.778443+00:00",
+      "collected_at": "2026-12-28T20:34:32.232589+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -2086,7 +1749,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-56-2026-update-1",
       "published_at": "2026-12-18T18:55:05.13Z",
       "observed_at": null,
-      "collected_at": "2026-12-28T09:46:41.778443+00:00",
+      "collected_at": "2026-12-28T20:34:32.232589+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -2119,7 +1782,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-62-2026",
       "published_at": "2026-12-17T19:26:36.667Z",
       "observed_at": null,
-      "collected_at": "2026-12-28T09:46:41.778443+00:00",
+      "collected_at": "2026-12-28T20:34:32.232589+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -2152,7 +1815,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-61-2026",
       "published_at": "2026-12-17T17:59:29.163Z",
       "observed_at": null,
-      "collected_at": "2026-12-28T09:46:41.778443+00:00",
+      "collected_at": "2026-12-28T20:34:32.232589+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -2185,7 +1848,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-60-2026",
       "published_at": "2026-12-16T19:35:01.738Z",
       "observed_at": null,
-      "collected_at": "2026-12-28T09:46:41.778443+00:00",
+      "collected_at": "2026-12-28T20:34:32.232589+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -2218,7 +1881,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-prin-57-2026",
       "published_at": "2026-12-14T19:39:28.952Z",
       "observed_at": null,
-      "collected_at": "2026-12-28T09:46:41.778443+00:00",
+      "collected_at": "2026-12-28T20:34:32.232589+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -2251,7 +1914,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-59-2026",
       "published_at": "2026-12-09T20:43:45.809Z",
       "observed_at": null,
-      "collected_at": "2026-12-28T09:46:41.778443+00:00",
+      "collected_at": "2026-12-28T20:34:32.232589+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -2284,7 +1947,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-58-2026",
       "published_at": "2026-12-09T18:16:21.66Z",
       "observed_at": null,
-      "collected_at": "2026-12-28T09:46:41.778443+00:00",
+      "collected_at": "2026-12-28T20:34:32.232589+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -2317,7 +1980,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-54-2026-update-2",
       "published_at": "2026-12-09T17:28:35.972Z",
       "observed_at": null,
-      "collected_at": "2026-12-28T09:46:41.778443+00:00",
+      "collected_at": "2026-12-28T20:34:32.232589+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -2350,7 +2013,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-57-2026",
       "published_at": "2026-12-08T17:33:33.251Z",
       "observed_at": null,
-      "collected_at": "2026-12-28T09:46:41.778443+00:00",
+      "collected_at": "2026-12-28T20:34:32.232589+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -2383,7 +2046,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-56-2026",
       "published_at": "2026-12-04T14:45:54.435Z",
       "observed_at": null,
-      "collected_at": "2026-12-28T09:46:41.778443+00:00",
+      "collected_at": "2026-12-28T20:34:32.232589+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -2416,7 +2079,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-54-2026-update-1",
       "published_at": "2026-12-03T17:32:59.657Z",
       "observed_at": null,
-      "collected_at": "2026-12-28T09:46:41.778443+00:00",
+      "collected_at": "2026-12-28T20:34:32.232589+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -2449,7 +2112,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-prin-56-2026",
       "published_at": "2026-12-01T19:47:58.631Z",
       "observed_at": null,
-      "collected_at": "2026-12-28T09:46:41.778443+00:00",
+      "collected_at": "2026-12-28T20:34:32.232589+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -2482,7 +2145,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-55-2026",
       "published_at": "2026-11-26T18:43:15.12Z",
       "observed_at": null,
-      "collected_at": "2026-12-28T09:46:41.778443+00:00",
+      "collected_at": "2026-12-28T20:34:32.232589+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -2515,7 +2178,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-prin-55-2026",
       "published_at": "2026-11-25T16:48:45.905Z",
       "observed_at": null,
-      "collected_at": "2026-12-28T09:46:41.778443+00:00",
+      "collected_at": "2026-12-28T20:34:32.232589+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -2548,7 +2211,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-54-2026",
       "published_at": "2026-11-25T12:08:12.251Z",
       "observed_at": null,
-      "collected_at": "2026-12-28T09:46:41.778443+00:00",
+      "collected_at": "2026-12-28T20:34:32.232589+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -2581,7 +2244,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-prin-54-2026",
       "published_at": "2026-11-21T17:53:41.153Z",
       "observed_at": null,
-      "collected_at": "2026-12-28T09:46:41.778443+00:00",
+      "collected_at": "2026-12-28T20:34:32.232589+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -2614,7 +2277,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-prin-53-2026",
       "published_at": "2026-11-18T18:16:36.249Z",
       "observed_at": null,
-      "collected_at": "2026-12-28T09:46:41.778443+00:00",
+      "collected_at": "2026-12-28T20:34:32.232589+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -2647,7 +2310,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-53-2026",
       "published_at": "2026-11-13T18:29:17.594Z",
       "observed_at": null,
-      "collected_at": "2026-12-28T09:46:41.778443+00:00",
+      "collected_at": "2026-12-28T20:34:32.232589+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -2680,7 +2343,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-52-2026",
       "published_at": "2026-11-10T20:44:14.168Z",
       "observed_at": null,
-      "collected_at": "2026-12-28T09:46:41.778443+00:00",
+      "collected_at": "2026-12-28T20:34:32.232589+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -2713,7 +2376,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-prin-52-2026",
       "published_at": "2026-11-10T12:26:09.762Z",
       "observed_at": null,
-      "collected_at": "2026-12-28T09:46:41.778443+00:00",
+      "collected_at": "2026-12-28T20:34:32.232589+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -2746,7 +2409,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-51-2026",
       "published_at": "2026-11-05T12:46:12.397Z",
       "observed_at": null,
-      "collected_at": "2026-12-28T09:46:41.778443+00:00",
+      "collected_at": "2026-12-28T20:34:32.232589+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -2779,7 +2442,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-50-2026-update-1",
       "published_at": "2026-11-01T17:25:55.185Z",
       "observed_at": null,
-      "collected_at": "2026-12-28T09:46:41.778443+00:00",
+      "collected_at": "2026-12-28T20:34:32.232589+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -2812,7 +2475,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-50-2026",
       "published_at": "2026-10-30T18:35:29.237Z",
       "observed_at": null,
-      "collected_at": "2026-12-28T09:46:41.778443+00:00",
+      "collected_at": "2026-12-28T20:34:32.232589+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -2836,6 +2499,138 @@
       ]
     },
     {
+      "id": "risk:d7e3d476f17c73b9",
+      "schema_version": "1.0",
+      "risk_theme": "natural_and_environmental_hazards",
+      "risk_domain": "other",
+      "hazard": "earthquake",
+      "source": "USGS Earthquake Hazards Program",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/feed/",
+      "published_at": null,
+      "observed_at": "2026-12-28T19:48:14.766000+00:00",
+      "collected_at": "2026-12-28T20:34:32.232589+00:00",
+      "status": "active",
+      "severity": "moderate",
+      "geography": {
+        "scope": "international"
+      },
+      "confidence": "high",
+      "description": "M5.3 earthquake: 86 km SSW of Acajutla, El Salvador.",
+      "change_type": "new",
+      "raw_reference": null,
+      "tags": [],
+      "source_record_id": "us7000u928",
+      "source_native_status": null,
+      "priority_model_version": "1.0",
+      "priority_score": 30,
+      "priority_band": "moderate",
+      "priority_basis": [
+        "severity:moderate",
+        "freshness:current",
+        "confidence:high",
+        "scope:international"
+      ]
+    },
+    {
+      "id": "risk:4737ab57e81f32da",
+      "schema_version": "1.0",
+      "risk_theme": "natural_and_environmental_hazards",
+      "risk_domain": "other",
+      "hazard": "earthquake",
+      "source": "USGS Earthquake Hazards Program",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/feed/",
+      "published_at": null,
+      "observed_at": "2026-12-28T18:45:33.494000+00:00",
+      "collected_at": "2026-12-28T20:34:32.232589+00:00",
+      "status": "active",
+      "severity": "moderate",
+      "geography": {
+        "scope": "international"
+      },
+      "confidence": "high",
+      "description": "M5.1 earthquake: 61 km WSW of Ternate, Indonesia.",
+      "change_type": "new",
+      "raw_reference": null,
+      "tags": [],
+      "source_record_id": "us7000u91t",
+      "source_native_status": null,
+      "priority_model_version": "1.0",
+      "priority_score": 30,
+      "priority_band": "moderate",
+      "priority_basis": [
+        "severity:moderate",
+        "freshness:current",
+        "confidence:high",
+        "scope:international"
+      ]
+    },
+    {
+      "id": "risk:7d5b2d8dbedc67a7",
+      "schema_version": "1.0",
+      "risk_theme": "natural_and_environmental_hazards",
+      "risk_domain": "other",
+      "hazard": "earthquake",
+      "source": "USGS Earthquake Hazards Program",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/feed/",
+      "published_at": null,
+      "observed_at": "2026-12-28T11:26:32.865000+00:00",
+      "collected_at": "2026-12-28T20:34:32.232589+00:00",
+      "status": "active",
+      "severity": "moderate",
+      "geography": {
+        "scope": "international"
+      },
+      "confidence": "high",
+      "description": "M5 earthquake: 29 km W of Fry, Greece.",
+      "change_type": "new",
+      "raw_reference": null,
+      "tags": [],
+      "source_record_id": "us7000u8zz",
+      "source_native_status": null,
+      "priority_model_version": "1.0",
+      "priority_score": 27,
+      "priority_band": "moderate",
+      "priority_basis": [
+        "severity:moderate",
+        "freshness:recent",
+        "confidence:high",
+        "scope:international"
+      ]
+    },
+    {
+      "id": "risk:acca03cb716e0a12",
+      "schema_version": "1.0",
+      "risk_theme": "natural_and_environmental_hazards",
+      "risk_domain": "other",
+      "hazard": "earthquake",
+      "source": "USGS Earthquake Hazards Program",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/feed/",
+      "published_at": null,
+      "observed_at": "2026-12-28T10:27:14.919000+00:00",
+      "collected_at": "2026-12-28T20:34:32.232589+00:00",
+      "status": "active",
+      "severity": "moderate",
+      "geography": {
+        "scope": "international"
+      },
+      "confidence": "high",
+      "description": "M5 earthquake: 37 km WNW of Fry, Greece.",
+      "change_type": "new",
+      "raw_reference": null,
+      "tags": [],
+      "source_record_id": "us7000u8zv",
+      "source_native_status": null,
+      "priority_model_version": "1.0",
+      "priority_score": 27,
+      "priority_band": "moderate",
+      "priority_basis": [
+        "severity:moderate",
+        "freshness:recent",
+        "confidence:high",
+        "scope:international"
+      ]
+    },
+    {
       "id": "risk:d3cb256189450682",
       "schema_version": "1.0",
       "risk_theme": "natural_and_environmental_hazards",
@@ -2845,7 +2640,7 @@
       "source_url": "https://earthquake.usgs.gov/earthquakes/feed/",
       "published_at": null,
       "observed_at": "2026-12-28T07:08:44.591000+00:00",
-      "collected_at": "2026-12-28T09:46:41.778443+00:00",
+      "collected_at": "2026-12-28T20:34:32.232589+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
@@ -2859,11 +2654,11 @@
       "source_record_id": "us7000u8z1",
       "source_native_status": null,
       "priority_model_version": "1.0",
-      "priority_score": 30,
+      "priority_score": 27,
       "priority_band": "moderate",
       "priority_basis": [
         "severity:moderate",
-        "freshness:current",
+        "freshness:recent",
         "confidence:high",
         "scope:international"
       ]
@@ -2878,7 +2673,7 @@
       "source_url": "https://earthquake.usgs.gov/earthquakes/feed/",
       "published_at": null,
       "observed_at": "2026-12-27T22:11:38.834000+00:00",
-      "collected_at": "2026-12-28T09:46:41.778443+00:00",
+      "collected_at": "2026-12-28T20:34:32.232589+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
@@ -2911,7 +2706,7 @@
       "source_url": "https://earthquake.usgs.gov/earthquakes/feed/",
       "published_at": null,
       "observed_at": "2026-12-27T22:04:06.382000+00:00",
-      "collected_at": "2026-12-28T09:46:41.778443+00:00",
+      "collected_at": "2026-12-28T20:34:32.232589+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
@@ -2944,14 +2739,14 @@
       "source_url": "https://earthquake.usgs.gov/earthquakes/feed/",
       "published_at": null,
       "observed_at": "2026-12-27T21:43:33.640000+00:00",
-      "collected_at": "2026-12-28T09:46:41.778443+00:00",
+      "collected_at": "2026-12-28T20:34:32.232589+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
         "scope": "international"
       },
       "confidence": "high",
-      "description": "M5.8 earthquake: 234 km WSW of Kavieng, Papua New Guinea.",
+      "description": "M5.7 earthquake: 234 km WSW of Kavieng, Papua New Guinea.",
       "change_type": "new",
       "raw_reference": null,
       "tags": [],
@@ -2977,7 +2772,7 @@
       "source_url": "https://earthquake.usgs.gov/earthquakes/feed/",
       "published_at": null,
       "observed_at": "2026-12-27T21:40:07.858000+00:00",
-      "collected_at": "2026-12-28T09:46:41.778443+00:00",
+      "collected_at": "2026-12-28T20:34:32.232589+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
@@ -3009,52 +2804,19 @@
       "source": "USGS Earthquake Hazards Program",
       "source_url": "https://earthquake.usgs.gov/earthquakes/feed/",
       "published_at": null,
-      "observed_at": "2026-12-27T21:29:19.544000+00:00",
-      "collected_at": "2026-12-28T09:46:41.778443+00:00",
+      "observed_at": "2026-12-27T21:29:19.461000+00:00",
+      "collected_at": "2026-12-28T20:34:32.232589+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
         "scope": "international"
       },
       "confidence": "high",
-      "description": "M5.8 earthquake: 211 km SE of Lorengau, Papua New Guinea.",
+      "description": "M5.8 earthquake: 216 km SE of Lorengau, Papua New Guinea.",
       "change_type": "new",
       "raw_reference": null,
       "tags": [],
       "source_record_id": "us7000u8wj",
-      "source_native_status": null,
-      "priority_model_version": "1.0",
-      "priority_score": 27,
-      "priority_band": "moderate",
-      "priority_basis": [
-        "severity:moderate",
-        "freshness:recent",
-        "confidence:high",
-        "scope:international"
-      ]
-    },
-    {
-      "id": "risk:3f15579e4935971f",
-      "schema_version": "1.0",
-      "risk_theme": "natural_and_environmental_hazards",
-      "risk_domain": "other",
-      "hazard": "earthquake",
-      "source": "USGS Earthquake Hazards Program",
-      "source_url": "https://earthquake.usgs.gov/earthquakes/feed/",
-      "published_at": null,
-      "observed_at": "2026-12-27T11:47:22.498000+00:00",
-      "collected_at": "2026-12-28T09:46:41.778443+00:00",
-      "status": "active",
-      "severity": "moderate",
-      "geography": {
-        "scope": "international"
-      },
-      "confidence": "high",
-      "description": "M5 earthquake: Reykjanes Ridge.",
-      "change_type": "new",
-      "raw_reference": null,
-      "tags": [],
-      "source_record_id": "us7000u8tj",
       "source_native_status": null,
       "priority_model_version": "1.0",
       "priority_score": 27,
@@ -3076,7 +2838,7 @@
       "source_url": "https://www.swpc.noaa.gov/",
       "published_at": null,
       "observed_at": null,
-      "collected_at": "2026-12-28T09:46:41.778443+00:00",
+      "collected_at": "2026-12-28T20:34:32.232589+00:00",
       "status": "monitoring",
       "severity": "unknown",
       "geography": {
@@ -3109,7 +2871,7 @@
       "source_url": "https://www.neso.energy/data-portal",
       "published_at": null,
       "observed_at": null,
-      "collected_at": "2026-12-28T09:46:41.778443+00:00",
+      "collected_at": "2026-12-28T20:34:32.232589+00:00",
       "status": "monitoring",
       "severity": "unknown",
       "geography": {
