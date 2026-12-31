@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-31T08:27:31.181702+00:00",
+  "updated_at": "2026-12-31T16:39:20.404503+00:00",
   "uk_weather": {
-    "summary": "Sunny spells inbetween blustery showers, these most frequent in the north and west where hill snow, hail and thunder are possible. Feeling cold with brisk northwesterly winds, more so along northern and western coasts, with gales in places.",
+    "summary": "National forecast available",
     "source": "Met Office UK national forecast",
     "url": "https://weather.metoffice.gov.uk/forecast/uk"
   },
   "met_office": {
-    "count": 17,
+    "count": 20,
     "items": [
       {
         "level": "Yellow",
@@ -24,7 +24,7 @@
       },
       {
         "level": "Yellow",
-        "title": "Yellow warning of snow, ice affecting Dumfries, Galloway, Lothian & Borders",
+        "title": "Yellow warning of ice affecting Dumfries, Galloway, Lothian & Borders",
         "regions": [
           "Scotland"
         ]
@@ -45,42 +45,49 @@
       },
       {
         "level": "Yellow",
-        "title": "Yellow warning of snow, ice affecting East Midlands",
+        "title": "Yellow warning of ice affecting East Midlands",
         "regions": [
           "England"
         ]
       },
       {
         "level": "Yellow",
-        "title": "Yellow warning of snow, ice affecting Grampian",
+        "title": "Yellow warning of ice affecting Grampian",
         "regions": [
           "Scotland"
         ]
       },
       {
         "level": "Yellow",
-        "title": "Yellow warning of snow, ice affecting Highlands & Eilean Siar",
+        "title": "Yellow warning of ice affecting Highlands & Eilean Siar",
         "regions": [
           "Scotland"
         ]
       },
       {
         "level": "Yellow",
-        "title": "Yellow warning of snow, ice affecting North East England",
+        "title": "Yellow warning of ice affecting North East England",
         "regions": [
           "England"
         ]
       },
       {
         "level": "Yellow",
-        "title": "Yellow warning of snow, ice affecting North West England",
+        "title": "Yellow warning of ice affecting Northern Ireland",
+        "regions": [
+          "Northern Ireland"
+        ]
+      },
+      {
+        "level": "Yellow",
+        "title": "Yellow warning of ice affecting North West England",
         "regions": [
           "England"
         ]
       },
       {
         "level": "Yellow",
-        "title": "Yellow warning of snow, ice affecting Orkney & Shetland",
+        "title": "Yellow warning of ice affecting Orkney & Shetland",
         "regions": [
           "Scotland"
         ]
@@ -94,7 +101,7 @@
       },
       {
         "level": "Yellow",
-        "title": "Yellow warning of snow, ice affecting Central, Tayside & Fife",
+        "title": "Yellow warning of ice affecting Central, Tayside & Fife",
         "regions": [
           "Scotland"
         ]
@@ -108,6 +115,13 @@
       },
       {
         "level": "Yellow",
+        "title": "Yellow warning of ice affecting Wales",
+        "regions": [
+          "Wales"
+        ]
+      },
+      {
+        "level": "Yellow",
         "title": "Yellow warning of snow affecting West Midlands",
         "regions": [
           "England"
@@ -115,14 +129,21 @@
       },
       {
         "level": "Yellow",
-        "title": "Yellow warning of snow, ice affecting Yorkshire & Humber",
+        "title": "Yellow warning of ice affecting West Midlands",
         "regions": [
           "England"
         ]
       },
       {
         "level": "Yellow",
-        "title": "Yellow warning of snow, ice affecting Strathclyde",
+        "title": "Yellow warning of ice affecting Yorkshire & Humber",
+        "regions": [
+          "England"
+        ]
+      },
+      {
+        "level": "Yellow",
+        "title": "Yellow warning of ice affecting Strathclyde",
         "regions": [
           "Scotland"
         ]
@@ -131,9 +152,17 @@
   },
   "england": {
     "warnings": 0,
-    "alerts": 2,
+    "alerts": 4,
     "severe": 0,
     "items": [
+      {
+        "level": "Alert",
+        "title": "River Axe area"
+      },
+      {
+        "level": "Alert",
+        "title": "River Teign area"
+      },
       {
         "level": "Alert",
         "title": "Upper River Derwent, Stonethwaite Beck and Derwent Water"
@@ -151,7 +180,7 @@
     "items": []
   },
   "scotland": {
-    "warnings": 1,
+    "warnings": 0,
     "alerts": 0,
     "severe": 0,
     "items": []
@@ -271,14 +300,14 @@
       "geography": "England",
       "count": 1,
       "latest": {
-        "date": "2026-12-20",
-        "metric_value": 15301.0,
+        "date": "2026-12-28",
+        "metric_value": 18361.0,
         "metric": "acute-respiratory-infection_syndromic_NHS111triagedcalls_countsByDay"
       },
       "items": [
         {
-          "date": "2026-12-20",
-          "metric_value": 15301.0,
+          "date": "2026-12-28",
+          "metric_value": 18361.0,
           "metric": "acute-respiratory-infection_syndromic_NHS111triagedcalls_countsByDay"
         }
       ],
@@ -593,11 +622,22 @@
       "count": 4,
       "items": [
         {
+          "id": "us7000u9kz",
+          "magnitude": 5.1,
+          "place": "248 km ESE of Biak, Indonesia",
+          "time": 1798717024620,
+          "updated": 1798718220040,
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9kz",
+          "longitude": 138.0829,
+          "latitude": -2.1748,
+          "depth_km": 25.572
+        },
+        {
           "id": "us7000u9hv",
           "magnitude": 6,
           "place": "144 km S of Boyolangu, Indonesia",
           "time": 1798683420127,
-          "updated": 1798704723308,
+          "updated": 1798724352970,
           "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9hv",
           "longitude": 111.8264,
           "latitude": -9.4194,
@@ -624,47 +664,18 @@
           "longitude": 88.2862,
           "latitude": -12.6749,
           "depth_km": 10
-        },
-        {
-          "id": "us7000u9d2",
-          "magnitude": 6,
-          "place": "50 km WNW of San Antonio de los Cobres, Argentina",
-          "time": 1798636121538,
-          "updated": 1798702012067,
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9d2",
-          "longitude": -66.7402,
-          "latitude": -23.9806,
-          "depth_km": 186.875
         }
       ]
     },
     "noaa_space_weather": {
       "headers": [],
       "latest": {
-        "time_tag": "2026-12-31T03:00:00",
-        "Kp": 3.33,
-        "a_running": 18,
+        "time_tag": "2026-12-31T12:00:00",
+        "Kp": 2.67,
+        "a_running": 12,
         "station_count": 8
       },
       "recent": [
-        {
-          "time_tag": "2026-12-28T06:00:00",
-          "Kp": 0.67,
-          "a_running": 3,
-          "station_count": 8
-        },
-        {
-          "time_tag": "2026-12-28T09:00:00",
-          "Kp": 1.33,
-          "a_running": 5,
-          "station_count": 8
-        },
-        {
-          "time_tag": "2026-12-28T12:00:00",
-          "Kp": 2.0,
-          "a_running": 7,
-          "station_count": 8
-        },
         {
           "time_tag": "2026-12-28T15:00:00",
           "Kp": 2.67,
@@ -789,6 +800,24 @@
           "time_tag": "2026-12-31T03:00:00",
           "Kp": 3.33,
           "a_running": 18,
+          "station_count": 8
+        },
+        {
+          "time_tag": "2026-12-31T06:00:00",
+          "Kp": 2.33,
+          "a_running": 9,
+          "station_count": 8
+        },
+        {
+          "time_tag": "2026-12-31T09:00:00",
+          "Kp": 3.67,
+          "a_running": 22,
+          "station_count": 8
+        },
+        {
+          "time_tag": "2026-12-31T12:00:00",
+          "Kp": 2.67,
+          "a_running": 12,
           "station_count": 8
         }
       ]
@@ -1351,22 +1380,22 @@
     "Met Office": {
       "ok": true,
       "stale": false,
-      "last_success_at": "2026-12-31T08:27:31.181702+00:00"
+      "last_success_at": "2026-12-31T16:39:20.404503+00:00"
     },
     "Environment Agency": {
       "ok": true,
       "stale": false,
-      "last_success_at": "2026-12-31T08:27:31.181702+00:00"
+      "last_success_at": "2026-12-31T16:39:20.404503+00:00"
     },
     "Natural Resources Wales": {
       "ok": true,
       "stale": false,
-      "last_success_at": "2026-12-31T08:27:31.181702+00:00"
+      "last_success_at": "2026-12-31T16:39:20.404503+00:00"
     },
     "SEPA": {
       "ok": true,
       "stale": false,
-      "last_success_at": "2026-12-31T08:27:31.181702+00:00"
+      "last_success_at": "2026-12-31T16:39:20.404503+00:00"
     },
     "CISA KEV": {
       "ok": false,
@@ -1377,32 +1406,32 @@
     "NCSC": {
       "ok": true,
       "stale": false,
-      "last_success_at": "2026-12-31T08:27:31.181702+00:00"
+      "last_success_at": "2026-12-31T16:39:20.404503+00:00"
     },
     "UKHSA": {
       "ok": true,
       "stale": false,
-      "last_success_at": "2026-12-31T08:27:31.181702+00:00"
+      "last_success_at": "2026-12-31T16:39:20.404503+00:00"
     },
     "FSA Food Alerts": {
       "ok": true,
       "stale": false,
-      "last_success_at": "2026-12-31T08:27:31.181702+00:00"
+      "last_success_at": "2026-12-31T16:39:20.404503+00:00"
     },
     "USGS Earthquakes": {
       "ok": true,
       "stale": false,
-      "last_success_at": "2026-12-31T08:27:31.181702+00:00"
+      "last_success_at": "2026-12-31T16:39:20.404503+00:00"
     },
     "NOAA Space Weather": {
       "ok": true,
       "stale": false,
-      "last_success_at": "2026-12-31T08:27:31.181702+00:00"
+      "last_success_at": "2026-12-31T16:39:20.404503+00:00"
     },
     "NESO": {
       "ok": true,
       "stale": false,
-      "last_success_at": "2026-12-31T08:27:31.181702+00:00"
+      "last_success_at": "2026-12-31T16:39:20.404503+00:00"
     }
   },
   "risk_signals": [
@@ -1416,7 +1445,7 @@
       "source_url": "https://weather.metoffice.gov.uk/warnings-and-advice/uk-warnings",
       "published_at": null,
       "observed_at": null,
-      "collected_at": "2026-12-31T08:27:31.181702+00:00",
+      "collected_at": "2026-12-31T16:39:20.404503+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
@@ -1449,7 +1478,7 @@
       "source_url": "https://weather.metoffice.gov.uk/warnings-and-advice/uk-warnings",
       "published_at": null,
       "observed_at": null,
-      "collected_at": "2026-12-31T08:27:31.181702+00:00",
+      "collected_at": "2026-12-31T16:39:20.404503+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
@@ -1473,7 +1502,7 @@
       ]
     },
     {
-      "id": "risk:5b2974483de3eb84",
+      "id": "risk:39b7fc570f212253",
       "schema_version": "1.0",
       "risk_theme": "natural_and_environmental_hazards",
       "risk_domain": "climate_and_weather",
@@ -1482,18 +1511,18 @@
       "source_url": "https://weather.metoffice.gov.uk/warnings-and-advice/uk-warnings",
       "published_at": null,
       "observed_at": null,
-      "collected_at": "2026-12-31T08:27:31.181702+00:00",
+      "collected_at": "2026-12-31T16:39:20.404503+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
         "scope": "Scotland"
       },
       "confidence": "high",
-      "description": "Yellow warning of snow, ice affecting Dumfries, Galloway, Lothian & Borders",
+      "description": "Yellow warning of ice affecting Dumfries, Galloway, Lothian & Borders",
       "change_type": "new",
       "raw_reference": null,
       "tags": [],
-      "source_record_id": "met:c11d02e8ac51d6e7",
+      "source_record_id": "met:d87bd6728771fbe3",
       "source_native_status": null,
       "priority_model_version": "1.0",
       "priority_score": 52,
@@ -1515,7 +1544,7 @@
       "source_url": "https://weather.metoffice.gov.uk/warnings-and-advice/uk-warnings",
       "published_at": null,
       "observed_at": null,
-      "collected_at": "2026-12-31T08:27:31.181702+00:00",
+      "collected_at": "2026-12-31T16:39:20.404503+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
@@ -1548,7 +1577,7 @@
       "source_url": "https://weather.metoffice.gov.uk/warnings-and-advice/uk-warnings",
       "published_at": null,
       "observed_at": null,
-      "collected_at": "2026-12-31T08:27:31.181702+00:00",
+      "collected_at": "2026-12-31T16:39:20.404503+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
@@ -1572,7 +1601,7 @@
       ]
     },
     {
-      "id": "risk:67980f11d0707cd2",
+      "id": "risk:e0ffd69f325322cc",
       "schema_version": "1.0",
       "risk_theme": "natural_and_environmental_hazards",
       "risk_domain": "climate_and_weather",
@@ -1581,18 +1610,18 @@
       "source_url": "https://weather.metoffice.gov.uk/warnings-and-advice/uk-warnings",
       "published_at": null,
       "observed_at": null,
-      "collected_at": "2026-12-31T08:27:31.181702+00:00",
+      "collected_at": "2026-12-31T16:39:20.404503+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
         "scope": "England"
       },
       "confidence": "high",
-      "description": "Yellow warning of snow, ice affecting East Midlands",
+      "description": "Yellow warning of ice affecting East Midlands",
       "change_type": "new",
       "raw_reference": null,
       "tags": [],
-      "source_record_id": "met:9bd48144417848c1",
+      "source_record_id": "met:f3b9cdab79439e00",
       "source_native_status": null,
       "priority_model_version": "1.0",
       "priority_score": 52,
@@ -1605,7 +1634,7 @@
       ]
     },
     {
-      "id": "risk:0170fadf19a43871",
+      "id": "risk:49b0671924a5e8ac",
       "schema_version": "1.0",
       "risk_theme": "natural_and_environmental_hazards",
       "risk_domain": "climate_and_weather",
@@ -1614,18 +1643,18 @@
       "source_url": "https://weather.metoffice.gov.uk/warnings-and-advice/uk-warnings",
       "published_at": null,
       "observed_at": null,
-      "collected_at": "2026-12-31T08:27:31.181702+00:00",
+      "collected_at": "2026-12-31T16:39:20.404503+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
         "scope": "Scotland"
       },
       "confidence": "high",
-      "description": "Yellow warning of snow, ice affecting Grampian",
+      "description": "Yellow warning of ice affecting Grampian",
       "change_type": "new",
       "raw_reference": null,
       "tags": [],
-      "source_record_id": "met:625b47002baa4e78",
+      "source_record_id": "met:73395868474ab454",
       "source_native_status": null,
       "priority_model_version": "1.0",
       "priority_score": 52,
@@ -1638,7 +1667,7 @@
       ]
     },
     {
-      "id": "risk:bc2925c1da82322a",
+      "id": "risk:1533754ecd9e6247",
       "schema_version": "1.0",
       "risk_theme": "natural_and_environmental_hazards",
       "risk_domain": "climate_and_weather",
@@ -1647,18 +1676,18 @@
       "source_url": "https://weather.metoffice.gov.uk/warnings-and-advice/uk-warnings",
       "published_at": null,
       "observed_at": null,
-      "collected_at": "2026-12-31T08:27:31.181702+00:00",
+      "collected_at": "2026-12-31T16:39:20.404503+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
         "scope": "Scotland"
       },
       "confidence": "high",
-      "description": "Yellow warning of snow, ice affecting Highlands & Eilean Siar",
+      "description": "Yellow warning of ice affecting Highlands & Eilean Siar",
       "change_type": "new",
       "raw_reference": null,
       "tags": [],
-      "source_record_id": "met:890322d2d61deedf",
+      "source_record_id": "met:be4dfa5d2ac83682",
       "source_native_status": null,
       "priority_model_version": "1.0",
       "priority_score": 52,
@@ -1671,7 +1700,7 @@
       ]
     },
     {
-      "id": "risk:d49b335f087a54ad",
+      "id": "risk:beeafd866271acc7",
       "schema_version": "1.0",
       "risk_theme": "natural_and_environmental_hazards",
       "risk_domain": "climate_and_weather",
@@ -1680,18 +1709,18 @@
       "source_url": "https://weather.metoffice.gov.uk/warnings-and-advice/uk-warnings",
       "published_at": null,
       "observed_at": null,
-      "collected_at": "2026-12-31T08:27:31.181702+00:00",
+      "collected_at": "2026-12-31T16:39:20.404503+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
         "scope": "England"
       },
       "confidence": "high",
-      "description": "Yellow warning of snow, ice affecting North East England",
+      "description": "Yellow warning of ice affecting North East England",
       "change_type": "new",
       "raw_reference": null,
       "tags": [],
-      "source_record_id": "met:900ba1d59207e87c",
+      "source_record_id": "met:a0e93534578e8549",
       "source_native_status": null,
       "priority_model_version": "1.0",
       "priority_score": 52,
@@ -1704,7 +1733,7 @@
       ]
     },
     {
-      "id": "risk:0c8429dedccef725",
+      "id": "risk:a31ae6a1eae77f7d",
       "schema_version": "1.0",
       "risk_theme": "natural_and_environmental_hazards",
       "risk_domain": "climate_and_weather",
@@ -1713,18 +1742,51 @@
       "source_url": "https://weather.metoffice.gov.uk/warnings-and-advice/uk-warnings",
       "published_at": null,
       "observed_at": null,
-      "collected_at": "2026-12-31T08:27:31.181702+00:00",
+      "collected_at": "2026-12-31T16:39:20.404503+00:00",
+      "status": "active",
+      "severity": "moderate",
+      "geography": {
+        "scope": "Northern Ireland"
+      },
+      "confidence": "high",
+      "description": "Yellow warning of ice affecting Northern Ireland",
+      "change_type": "new",
+      "raw_reference": null,
+      "tags": [],
+      "source_record_id": "met:22caf0e0d2c81f47",
+      "source_native_status": null,
+      "priority_model_version": "1.0",
+      "priority_score": 52,
+      "priority_band": "high",
+      "priority_basis": [
+        "severity:moderate",
+        "freshness:current",
+        "confidence:high",
+        "scope:Northern Ireland"
+      ]
+    },
+    {
+      "id": "risk:1fdb02ee89da9a67",
+      "schema_version": "1.0",
+      "risk_theme": "natural_and_environmental_hazards",
+      "risk_domain": "climate_and_weather",
+      "hazard": "severe weather",
+      "source": "Met Office",
+      "source_url": "https://weather.metoffice.gov.uk/warnings-and-advice/uk-warnings",
+      "published_at": null,
+      "observed_at": null,
+      "collected_at": "2026-12-31T16:39:20.404503+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
         "scope": "England"
       },
       "confidence": "high",
-      "description": "Yellow warning of snow, ice affecting North West England",
+      "description": "Yellow warning of ice affecting North West England",
       "change_type": "new",
       "raw_reference": null,
       "tags": [],
-      "source_record_id": "met:7e79c8e23540e81e",
+      "source_record_id": "met:729b4435e61e246f",
       "source_native_status": null,
       "priority_model_version": "1.0",
       "priority_score": 52,
@@ -1737,7 +1799,7 @@
       ]
     },
     {
-      "id": "risk:84c7107ee81d6a29",
+      "id": "risk:04ea0f56e8cd162b",
       "schema_version": "1.0",
       "risk_theme": "natural_and_environmental_hazards",
       "risk_domain": "climate_and_weather",
@@ -1746,18 +1808,18 @@
       "source_url": "https://weather.metoffice.gov.uk/warnings-and-advice/uk-warnings",
       "published_at": null,
       "observed_at": null,
-      "collected_at": "2026-12-31T08:27:31.181702+00:00",
+      "collected_at": "2026-12-31T16:39:20.404503+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
         "scope": "Scotland"
       },
       "confidence": "high",
-      "description": "Yellow warning of snow, ice affecting Orkney & Shetland",
+      "description": "Yellow warning of ice affecting Orkney & Shetland",
       "change_type": "new",
       "raw_reference": null,
       "tags": [],
-      "source_record_id": "met:c7f75bf3bfa5cd42",
+      "source_record_id": "met:10e3cf38ad0c66e3",
       "source_native_status": null,
       "priority_model_version": "1.0",
       "priority_score": 52,
@@ -1779,7 +1841,7 @@
       "source_url": "https://weather.metoffice.gov.uk/warnings-and-advice/uk-warnings",
       "published_at": null,
       "observed_at": null,
-      "collected_at": "2026-12-31T08:27:31.181702+00:00",
+      "collected_at": "2026-12-31T16:39:20.404503+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
@@ -1803,7 +1865,7 @@
       ]
     },
     {
-      "id": "risk:0d0251c9ce199e21",
+      "id": "risk:0bb3b0c91683409d",
       "schema_version": "1.0",
       "risk_theme": "natural_and_environmental_hazards",
       "risk_domain": "climate_and_weather",
@@ -1812,18 +1874,18 @@
       "source_url": "https://weather.metoffice.gov.uk/warnings-and-advice/uk-warnings",
       "published_at": null,
       "observed_at": null,
-      "collected_at": "2026-12-31T08:27:31.181702+00:00",
+      "collected_at": "2026-12-31T16:39:20.404503+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
         "scope": "Scotland"
       },
       "confidence": "high",
-      "description": "Yellow warning of snow, ice affecting Central, Tayside & Fife",
+      "description": "Yellow warning of ice affecting Central, Tayside & Fife",
       "change_type": "new",
       "raw_reference": null,
       "tags": [],
-      "source_record_id": "met:1fbd8c3bd63b9db2",
+      "source_record_id": "met:773d3d9d09fd816b",
       "source_native_status": null,
       "priority_model_version": "1.0",
       "priority_score": 52,
@@ -1845,7 +1907,7 @@
       "source_url": "https://weather.metoffice.gov.uk/warnings-and-advice/uk-warnings",
       "published_at": null,
       "observed_at": null,
-      "collected_at": "2026-12-31T08:27:31.181702+00:00",
+      "collected_at": "2026-12-31T16:39:20.404503+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
@@ -1869,6 +1931,39 @@
       ]
     },
     {
+      "id": "risk:3c11f2f928f51dbd",
+      "schema_version": "1.0",
+      "risk_theme": "natural_and_environmental_hazards",
+      "risk_domain": "climate_and_weather",
+      "hazard": "severe weather",
+      "source": "Met Office",
+      "source_url": "https://weather.metoffice.gov.uk/warnings-and-advice/uk-warnings",
+      "published_at": null,
+      "observed_at": null,
+      "collected_at": "2026-12-31T16:39:20.404503+00:00",
+      "status": "active",
+      "severity": "moderate",
+      "geography": {
+        "scope": "Wales"
+      },
+      "confidence": "high",
+      "description": "Yellow warning of ice affecting Wales",
+      "change_type": "new",
+      "raw_reference": null,
+      "tags": [],
+      "source_record_id": "met:0f4dfa34ec3c78f5",
+      "source_native_status": null,
+      "priority_model_version": "1.0",
+      "priority_score": 52,
+      "priority_band": "high",
+      "priority_basis": [
+        "severity:moderate",
+        "freshness:current",
+        "confidence:high",
+        "scope:Wales"
+      ]
+    },
+    {
       "id": "risk:6e5d301ba11d0d62",
       "schema_version": "1.0",
       "risk_theme": "natural_and_environmental_hazards",
@@ -1878,7 +1973,7 @@
       "source_url": "https://weather.metoffice.gov.uk/warnings-and-advice/uk-warnings",
       "published_at": null,
       "observed_at": null,
-      "collected_at": "2026-12-31T08:27:31.181702+00:00",
+      "collected_at": "2026-12-31T16:39:20.404503+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
@@ -1902,7 +1997,7 @@
       ]
     },
     {
-      "id": "risk:5862ebef58dbfbb3",
+      "id": "risk:a186fb1ee8e835da",
       "schema_version": "1.0",
       "risk_theme": "natural_and_environmental_hazards",
       "risk_domain": "climate_and_weather",
@@ -1911,18 +2006,18 @@
       "source_url": "https://weather.metoffice.gov.uk/warnings-and-advice/uk-warnings",
       "published_at": null,
       "observed_at": null,
-      "collected_at": "2026-12-31T08:27:31.181702+00:00",
+      "collected_at": "2026-12-31T16:39:20.404503+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
         "scope": "England"
       },
       "confidence": "high",
-      "description": "Yellow warning of snow, ice affecting Yorkshire & Humber",
+      "description": "Yellow warning of ice affecting West Midlands",
       "change_type": "new",
       "raw_reference": null,
       "tags": [],
-      "source_record_id": "met:8377a0e7012cedb5",
+      "source_record_id": "met:cb8f66b0013365bb",
       "source_native_status": null,
       "priority_model_version": "1.0",
       "priority_score": 52,
@@ -1935,7 +2030,7 @@
       ]
     },
     {
-      "id": "risk:3473703101540381",
+      "id": "risk:56d2c5573762e638",
       "schema_version": "1.0",
       "risk_theme": "natural_and_environmental_hazards",
       "risk_domain": "climate_and_weather",
@@ -1944,18 +2039,51 @@
       "source_url": "https://weather.metoffice.gov.uk/warnings-and-advice/uk-warnings",
       "published_at": null,
       "observed_at": null,
-      "collected_at": "2026-12-31T08:27:31.181702+00:00",
+      "collected_at": "2026-12-31T16:39:20.404503+00:00",
+      "status": "active",
+      "severity": "moderate",
+      "geography": {
+        "scope": "England"
+      },
+      "confidence": "high",
+      "description": "Yellow warning of ice affecting Yorkshire & Humber",
+      "change_type": "new",
+      "raw_reference": null,
+      "tags": [],
+      "source_record_id": "met:2cf343b6170f16e8",
+      "source_native_status": null,
+      "priority_model_version": "1.0",
+      "priority_score": 52,
+      "priority_band": "high",
+      "priority_basis": [
+        "severity:moderate",
+        "freshness:current",
+        "confidence:high",
+        "scope:England"
+      ]
+    },
+    {
+      "id": "risk:e18d73da2813465c",
+      "schema_version": "1.0",
+      "risk_theme": "natural_and_environmental_hazards",
+      "risk_domain": "climate_and_weather",
+      "hazard": "severe weather",
+      "source": "Met Office",
+      "source_url": "https://weather.metoffice.gov.uk/warnings-and-advice/uk-warnings",
+      "published_at": null,
+      "observed_at": null,
+      "collected_at": "2026-12-31T16:39:20.404503+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
         "scope": "Scotland"
       },
       "confidence": "high",
-      "description": "Yellow warning of snow, ice affecting Strathclyde",
+      "description": "Yellow warning of ice affecting Strathclyde",
       "change_type": "new",
       "raw_reference": null,
       "tags": [],
-      "source_record_id": "met:3560c123faf69c28",
+      "source_record_id": "met:45a53af413ae90e2",
       "source_native_status": null,
       "priority_model_version": "1.0",
       "priority_score": 52,
@@ -1968,6 +2096,72 @@
       ]
     },
     {
+      "id": "risk:48a9917b6e1ab5ef",
+      "schema_version": "1.0",
+      "risk_theme": "natural_and_environmental_hazards",
+      "risk_domain": "flooding",
+      "hazard": "flooding",
+      "source": "Environment Agency",
+      "source_url": "https://check-for-flooding.service.gov.uk/",
+      "published_at": null,
+      "observed_at": null,
+      "collected_at": "2026-12-31T16:39:20.404503+00:00",
+      "status": "active",
+      "severity": "moderate",
+      "geography": {
+        "scope": "England"
+      },
+      "confidence": "high",
+      "description": "River Axe area",
+      "change_type": "new",
+      "raw_reference": null,
+      "tags": [],
+      "source_record_id": "ea:86c3eb798286bc3a",
+      "source_native_status": "Alert",
+      "priority_model_version": "1.0",
+      "priority_score": 52,
+      "priority_band": "high",
+      "priority_basis": [
+        "severity:moderate",
+        "freshness:current",
+        "confidence:high",
+        "scope:England"
+      ]
+    },
+    {
+      "id": "risk:8bae4418dffbc98f",
+      "schema_version": "1.0",
+      "risk_theme": "natural_and_environmental_hazards",
+      "risk_domain": "flooding",
+      "hazard": "flooding",
+      "source": "Environment Agency",
+      "source_url": "https://check-for-flooding.service.gov.uk/",
+      "published_at": null,
+      "observed_at": null,
+      "collected_at": "2026-12-31T16:39:20.404503+00:00",
+      "status": "active",
+      "severity": "moderate",
+      "geography": {
+        "scope": "England"
+      },
+      "confidence": "high",
+      "description": "River Teign area",
+      "change_type": "new",
+      "raw_reference": null,
+      "tags": [],
+      "source_record_id": "ea:c90a0022212b8891",
+      "source_native_status": "Alert",
+      "priority_model_version": "1.0",
+      "priority_score": 52,
+      "priority_band": "high",
+      "priority_basis": [
+        "severity:moderate",
+        "freshness:current",
+        "confidence:high",
+        "scope:England"
+      ]
+    },
+    {
       "id": "risk:8806b18bde839454",
       "schema_version": "1.0",
       "risk_theme": "natural_and_environmental_hazards",
@@ -1977,7 +2171,7 @@
       "source_url": "https://check-for-flooding.service.gov.uk/",
       "published_at": null,
       "observed_at": null,
-      "collected_at": "2026-12-31T08:27:31.181702+00:00",
+      "collected_at": "2026-12-31T16:39:20.404503+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
@@ -2010,7 +2204,7 @@
       "source_url": "https://check-for-flooding.service.gov.uk/",
       "published_at": null,
       "observed_at": null,
-      "collected_at": "2026-12-31T08:27:31.181702+00:00",
+      "collected_at": "2026-12-31T16:39:20.404503+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
@@ -2034,40 +2228,7 @@
       ]
     },
     {
-      "id": "risk:4a31503b97c2ccc6",
-      "schema_version": "1.0",
-      "risk_theme": "natural_and_environmental_hazards",
-      "risk_domain": "flooding",
-      "hazard": "flooding",
-      "source": "SEPA",
-      "source_url": "https://beta.sepa.scot/flooding",
-      "published_at": null,
-      "observed_at": null,
-      "collected_at": "2026-12-31T08:27:31.181702+00:00",
-      "status": "active",
-      "severity": "high",
-      "geography": {
-        "scope": "Scotland"
-      },
-      "confidence": "high",
-      "description": "SEPA reports 1 current flood warning/alert item(s).",
-      "change_type": "new",
-      "raw_reference": null,
-      "tags": [],
-      "source_record_id": "scotland-summary",
-      "source_native_status": null,
-      "priority_model_version": "1.0",
-      "priority_score": 78,
-      "priority_band": "immediate",
-      "priority_basis": [
-        "severity:high",
-        "freshness:current",
-        "confidence:high",
-        "scope:Scotland"
-      ]
-    },
-    {
-      "id": "risk:fbd6c419319671bc",
+      "id": "risk:78c84c9b28fe8f3f",
       "schema_version": "1.0",
       "risk_theme": "human_animal_and_plant_health",
       "risk_domain": "health",
@@ -2075,22 +2236,22 @@
       "source": "UK Health Security Agency",
       "source_url": "https://ukhsa-dashboard.data.gov.uk/syndromic-surveillance/respiratory-conditions",
       "published_at": null,
-      "observed_at": "2026-12-20T00:00:00+00:00",
-      "collected_at": "2026-12-31T08:27:31.181702+00:00",
+      "observed_at": "2026-12-28T00:00:00+00:00",
+      "collected_at": "2026-12-31T16:39:20.404503+00:00",
       "status": "monitoring",
       "severity": "unknown",
       "geography": {
         "scope": "England"
       },
       "confidence": "high",
-      "description": "UKHSA NHS 111 acute respiratory infection surveillance: latest daily triaged-call count 15301.0 for 2026-12-20.",
+      "description": "UKHSA NHS 111 acute respiratory infection surveillance: latest daily triaged-call count 18361.0 for 2026-12-28.",
       "change_type": "new",
       "raw_reference": null,
       "tags": [],
-      "source_record_id": "ukhsa:nhs111-respiratory:2026-12-20",
+      "source_record_id": "ukhsa:nhs111-respiratory:2026-12-28",
       "source_native_status": null,
       "priority_model_version": "1.0",
-      "priority_score": 7,
+      "priority_score": 10,
       "priority_band": "monitor",
       "priority_basis": [
         "severity:unknown",
@@ -2109,7 +2270,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-64-2026",
       "published_at": "2026-12-30T18:54:04.904Z",
       "observed_at": null,
-      "collected_at": "2026-12-31T08:27:31.181702+00:00",
+      "collected_at": "2026-12-31T16:39:20.404503+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -2142,7 +2303,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-fafa-04-2026",
       "published_at": "2026-12-23T09:12:48.934Z",
       "observed_at": null,
-      "collected_at": "2026-12-31T08:27:31.181702+00:00",
+      "collected_at": "2026-12-31T16:39:20.404503+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -2175,7 +2336,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-63-2026",
       "published_at": "2026-12-22T19:23:13.394Z",
       "observed_at": null,
-      "collected_at": "2026-12-31T08:27:31.181702+00:00",
+      "collected_at": "2026-12-31T16:39:20.404503+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -2208,7 +2369,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-56-2026-update-1",
       "published_at": "2026-12-18T18:55:05.13Z",
       "observed_at": null,
-      "collected_at": "2026-12-31T08:27:31.181702+00:00",
+      "collected_at": "2026-12-31T16:39:20.404503+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -2241,7 +2402,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-62-2026",
       "published_at": "2026-12-17T19:26:36.667Z",
       "observed_at": null,
-      "collected_at": "2026-12-31T08:27:31.181702+00:00",
+      "collected_at": "2026-12-31T16:39:20.404503+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -2274,7 +2435,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-61-2026",
       "published_at": "2026-12-17T17:59:29.163Z",
       "observed_at": null,
-      "collected_at": "2026-12-31T08:27:31.181702+00:00",
+      "collected_at": "2026-12-31T16:39:20.404503+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -2307,7 +2468,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-60-2026",
       "published_at": "2026-12-16T19:35:01.738Z",
       "observed_at": null,
-      "collected_at": "2026-12-31T08:27:31.181702+00:00",
+      "collected_at": "2026-12-31T16:39:20.404503+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -2340,7 +2501,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-prin-57-2026",
       "published_at": "2026-12-14T19:39:28.952Z",
       "observed_at": null,
-      "collected_at": "2026-12-31T08:27:31.181702+00:00",
+      "collected_at": "2026-12-31T16:39:20.404503+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -2373,7 +2534,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-59-2026",
       "published_at": "2026-12-09T20:43:45.809Z",
       "observed_at": null,
-      "collected_at": "2026-12-31T08:27:31.181702+00:00",
+      "collected_at": "2026-12-31T16:39:20.404503+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -2406,7 +2567,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-58-2026",
       "published_at": "2026-12-09T18:16:21.66Z",
       "observed_at": null,
-      "collected_at": "2026-12-31T08:27:31.181702+00:00",
+      "collected_at": "2026-12-31T16:39:20.404503+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -2439,7 +2600,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-54-2026-update-2",
       "published_at": "2026-12-09T17:28:35.972Z",
       "observed_at": null,
-      "collected_at": "2026-12-31T08:27:31.181702+00:00",
+      "collected_at": "2026-12-31T16:39:20.404503+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -2472,7 +2633,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-57-2026",
       "published_at": "2026-12-08T17:33:33.251Z",
       "observed_at": null,
-      "collected_at": "2026-12-31T08:27:31.181702+00:00",
+      "collected_at": "2026-12-31T16:39:20.404503+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -2505,7 +2666,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-56-2026",
       "published_at": "2026-12-04T14:45:54.435Z",
       "observed_at": null,
-      "collected_at": "2026-12-31T08:27:31.181702+00:00",
+      "collected_at": "2026-12-31T16:39:20.404503+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -2538,7 +2699,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-54-2026-update-1",
       "published_at": "2026-12-03T17:32:59.657Z",
       "observed_at": null,
-      "collected_at": "2026-12-31T08:27:31.181702+00:00",
+      "collected_at": "2026-12-31T16:39:20.404503+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -2571,7 +2732,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-prin-56-2026",
       "published_at": "2026-12-01T19:47:58.631Z",
       "observed_at": null,
-      "collected_at": "2026-12-31T08:27:31.181702+00:00",
+      "collected_at": "2026-12-31T16:39:20.404503+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -2604,7 +2765,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-55-2026",
       "published_at": "2026-11-26T18:43:15.12Z",
       "observed_at": null,
-      "collected_at": "2026-12-31T08:27:31.181702+00:00",
+      "collected_at": "2026-12-31T16:39:20.404503+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -2637,7 +2798,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-prin-55-2026",
       "published_at": "2026-11-25T16:48:45.905Z",
       "observed_at": null,
-      "collected_at": "2026-12-31T08:27:31.181702+00:00",
+      "collected_at": "2026-12-31T16:39:20.404503+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -2670,7 +2831,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-54-2026",
       "published_at": "2026-11-25T12:08:12.251Z",
       "observed_at": null,
-      "collected_at": "2026-12-31T08:27:31.181702+00:00",
+      "collected_at": "2026-12-31T16:39:20.404503+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -2703,7 +2864,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-prin-54-2026",
       "published_at": "2026-11-21T17:53:41.153Z",
       "observed_at": null,
-      "collected_at": "2026-12-31T08:27:31.181702+00:00",
+      "collected_at": "2026-12-31T16:39:20.404503+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -2736,7 +2897,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-prin-53-2026",
       "published_at": "2026-11-18T18:16:36.249Z",
       "observed_at": null,
-      "collected_at": "2026-12-31T08:27:31.181702+00:00",
+      "collected_at": "2026-12-31T16:39:20.404503+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -2769,7 +2930,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-53-2026",
       "published_at": "2026-11-13T18:29:17.594Z",
       "observed_at": null,
-      "collected_at": "2026-12-31T08:27:31.181702+00:00",
+      "collected_at": "2026-12-31T16:39:20.404503+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -2802,7 +2963,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-52-2026",
       "published_at": "2026-11-10T20:44:14.168Z",
       "observed_at": null,
-      "collected_at": "2026-12-31T08:27:31.181702+00:00",
+      "collected_at": "2026-12-31T16:39:20.404503+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -2835,7 +2996,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-prin-52-2026",
       "published_at": "2026-11-10T12:26:09.762Z",
       "observed_at": null,
-      "collected_at": "2026-12-31T08:27:31.181702+00:00",
+      "collected_at": "2026-12-31T16:39:20.404503+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -2868,7 +3029,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-51-2026",
       "published_at": "2026-11-05T12:46:12.397Z",
       "observed_at": null,
-      "collected_at": "2026-12-31T08:27:31.181702+00:00",
+      "collected_at": "2026-12-31T16:39:20.404503+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -2901,7 +3062,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-50-2026-update-1",
       "published_at": "2026-11-01T17:25:55.185Z",
       "observed_at": null,
-      "collected_at": "2026-12-31T08:27:31.181702+00:00",
+      "collected_at": "2026-12-31T16:39:20.404503+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -2925,6 +3086,39 @@
       ]
     },
     {
+      "id": "risk:01c56273306abd53",
+      "schema_version": "1.0",
+      "risk_theme": "natural_and_environmental_hazards",
+      "risk_domain": "other",
+      "hazard": "earthquake",
+      "source": "USGS Earthquake Hazards Program",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/feed/",
+      "published_at": null,
+      "observed_at": "2026-12-31T11:37:04.620000+00:00",
+      "collected_at": "2026-12-31T16:39:20.404503+00:00",
+      "status": "active",
+      "severity": "moderate",
+      "geography": {
+        "scope": "international"
+      },
+      "confidence": "high",
+      "description": "M5.1 earthquake: 248 km ESE of Biak, Indonesia.",
+      "change_type": "new",
+      "raw_reference": null,
+      "tags": [],
+      "source_record_id": "us7000u9kz",
+      "source_native_status": null,
+      "priority_model_version": "1.0",
+      "priority_score": 30,
+      "priority_band": "moderate",
+      "priority_basis": [
+        "severity:moderate",
+        "freshness:current",
+        "confidence:high",
+        "scope:international"
+      ]
+    },
+    {
       "id": "risk:22126fba5f648e91",
       "schema_version": "1.0",
       "risk_theme": "natural_and_environmental_hazards",
@@ -2934,7 +3128,7 @@
       "source_url": "https://earthquake.usgs.gov/earthquakes/feed/",
       "published_at": null,
       "observed_at": "2026-12-31T02:17:00.127000+00:00",
-      "collected_at": "2026-12-31T08:27:31.181702+00:00",
+      "collected_at": "2026-12-31T16:39:20.404503+00:00",
       "status": "active",
       "severity": "high",
       "geography": {
@@ -2967,7 +3161,7 @@
       "source_url": "https://earthquake.usgs.gov/earthquakes/feed/",
       "published_at": null,
       "observed_at": "2026-12-30T20:25:18.091000+00:00",
-      "collected_at": "2026-12-31T08:27:31.181702+00:00",
+      "collected_at": "2026-12-31T16:39:20.404503+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
@@ -3000,7 +3194,7 @@
       "source_url": "https://earthquake.usgs.gov/earthquakes/feed/",
       "published_at": null,
       "observed_at": "2026-12-30T19:56:50.098000+00:00",
-      "collected_at": "2026-12-31T08:27:31.181702+00:00",
+      "collected_at": "2026-12-31T16:39:20.404503+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
@@ -3024,39 +3218,6 @@
       ]
     },
     {
-      "id": "risk:29cd3f6cccd7c3a1",
-      "schema_version": "1.0",
-      "risk_theme": "natural_and_environmental_hazards",
-      "risk_domain": "other",
-      "hazard": "earthquake",
-      "source": "USGS Earthquake Hazards Program",
-      "source_url": "https://earthquake.usgs.gov/earthquakes/feed/",
-      "published_at": null,
-      "observed_at": "2026-12-30T13:08:41.538000+00:00",
-      "collected_at": "2026-12-31T08:27:31.181702+00:00",
-      "status": "active",
-      "severity": "high",
-      "geography": {
-        "scope": "international"
-      },
-      "confidence": "high",
-      "description": "M6 earthquake: 50 km WNW of San Antonio de los Cobres, Argentina.",
-      "change_type": "new",
-      "raw_reference": null,
-      "tags": [],
-      "source_record_id": "us7000u9d2",
-      "source_native_status": null,
-      "priority_model_version": "1.0",
-      "priority_score": 41,
-      "priority_band": "moderate",
-      "priority_basis": [
-        "severity:high",
-        "freshness:recent",
-        "confidence:high",
-        "scope:international"
-      ]
-    },
-    {
       "id": "risk:3375ecdafb10e4da",
       "schema_version": "1.0",
       "risk_theme": "natural_and_environmental_hazards",
@@ -3066,7 +3227,7 @@
       "source_url": "https://www.swpc.noaa.gov/",
       "published_at": null,
       "observed_at": null,
-      "collected_at": "2026-12-31T08:27:31.181702+00:00",
+      "collected_at": "2026-12-31T16:39:20.404503+00:00",
       "status": "monitoring",
       "severity": "unknown",
       "geography": {
@@ -3099,7 +3260,7 @@
       "source_url": "https://www.neso.energy/data-portal",
       "published_at": null,
       "observed_at": null,
-      "collected_at": "2026-12-31T08:27:31.181702+00:00",
+      "collected_at": "2026-12-31T16:39:20.404503+00:00",
       "status": "monitoring",
       "severity": "unknown",
       "geography": {
