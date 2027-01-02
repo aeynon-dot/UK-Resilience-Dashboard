@@ -1,12 +1,12 @@
 {
-  "updated_at": "2027-01-02T06:15:02.950094+00:00",
+  "updated_at": "2027-01-02T13:50:29.087820+00:00",
   "uk_weather": {
     "summary": "A cold, frosty start followed by sunny spells and scattered showers, most frequent in the north and west, turning wintry over higher ground. Elsewhere, longer dry and bright spells. Rather windy in places, making it feel particularly cold throughout.",
     "source": "Met Office UK national forecast",
     "url": "https://weather.metoffice.gov.uk/forecast/uk"
   },
   "met_office": {
-    "count": 15,
+    "count": 20,
     "items": [
       {
         "level": "Yellow",
@@ -17,7 +17,21 @@
       },
       {
         "level": "Yellow",
+        "title": "Yellow warning of snow, ice affecting Dumfries, Galloway, Lothian & Borders",
+        "regions": [
+          "Scotland"
+        ]
+      },
+      {
+        "level": "Yellow",
         "title": "Yellow warning of ice affecting East of England",
+        "regions": [
+          "England"
+        ]
+      },
+      {
+        "level": "Yellow",
+        "title": "Yellow warning of snow, ice affecting East Midlands",
         "regions": [
           "England"
         ]
@@ -31,21 +45,21 @@
       },
       {
         "level": "Yellow",
-        "title": "Yellow warning of ice affecting Grampian",
+        "title": "Yellow warning of snow, ice affecting Grampian",
         "regions": [
           "Scotland"
         ]
       },
       {
         "level": "Yellow",
-        "title": "Yellow warning of ice affecting Highlands & Eilean Siar",
+        "title": "Yellow warning of snow, ice affecting Highlands & Eilean Siar",
         "regions": [
           "Scotland"
         ]
       },
       {
         "level": "Yellow",
-        "title": "Yellow warning of ice affecting North East England",
+        "title": "Yellow warning of snow, ice affecting North East England",
         "regions": [
           "England"
         ]
@@ -59,6 +73,13 @@
       },
       {
         "level": "Yellow",
+        "title": "Yellow warning of snow, ice affecting North West England",
+        "regions": [
+          "England"
+        ]
+      },
+      {
+        "level": "Yellow",
         "title": "Yellow warning of ice affecting North West England",
         "regions": [
           "England"
@@ -66,7 +87,7 @@
       },
       {
         "level": "Yellow",
-        "title": "Yellow warning of ice affecting Orkney & Shetland",
+        "title": "Yellow warning of snow, ice affecting Orkney & Shetland",
         "regions": [
           "Scotland"
         ]
@@ -80,7 +101,7 @@
       },
       {
         "level": "Yellow",
-        "title": "Yellow warning of ice affecting Central, Tayside & Fife",
+        "title": "Yellow warning of snow, ice affecting Central, Tayside & Fife",
         "regions": [
           "Scotland"
         ]
@@ -94,7 +115,21 @@
       },
       {
         "level": "Yellow",
+        "title": "Yellow warning of snow, ice affecting West Midlands",
+        "regions": [
+          "England"
+        ]
+      },
+      {
+        "level": "Yellow",
         "title": "Yellow warning of ice affecting West Midlands",
+        "regions": [
+          "England"
+        ]
+      },
+      {
+        "level": "Yellow",
+        "title": "Yellow warning of snow, ice affecting Yorkshire & Humber",
         "regions": [
           "England"
         ]
@@ -108,7 +143,7 @@
       },
       {
         "level": "Yellow",
-        "title": "Yellow warning of ice affecting Strathclyde",
+        "title": "Yellow warning of snow, ice affecting Strathclyde",
         "regions": [
           "Scotland"
         ]
@@ -117,7 +152,7 @@
   },
   "england": {
     "warnings": 0,
-    "alerts": 21,
+    "alerts": 10,
     "severe": 0,
     "items": [
       {
@@ -127,30 +162,6 @@
       {
         "level": "Alert",
         "title": "River Mole and its tributaries from Kinnersley Manor to South Hersham"
-      },
-      {
-        "level": "Alert",
-        "title": "Climping Seafront"
-      },
-      {
-        "level": "Alert",
-        "title": "Combe Haven"
-      },
-      {
-        "level": "Alert",
-        "title": "Redhill Brook at Redhill and Salfords Stream at Salfords"
-      },
-      {
-        "level": "Alert",
-        "title": "Upper River Mole, Ifield Brook, Gatwick Stream and Burstow Stream"
-      },
-      {
-        "level": "Alert",
-        "title": "Western Rother"
-      },
-      {
-        "level": "Alert",
-        "title": "Upper River Tamar"
       },
       {
         "level": "Alert",
@@ -170,15 +181,11 @@
       },
       {
         "level": "Alert",
-        "title": "Cuckmere River"
-      },
-      {
-        "level": "Alert",
         "title": "Mid Bristol Avon area"
       },
       {
         "level": "Alert",
-        "title": "River Adur East Branch"
+        "title": "River Beult from Pluckley and Bethersden to Stilebridge"
       },
       {
         "level": "Alert",
@@ -186,23 +193,7 @@
       },
       {
         "level": "Alert",
-        "title": "Langney Haven"
-      },
-      {
-        "level": "Alert",
-        "title": "River Uck"
-      },
-      {
-        "level": "Alert",
-        "title": "River Cole, Dorcan Brook and South Marston Brook"
-      },
-      {
-        "level": "Alert",
         "title": "The tidal Rivers Bure, Ant and Thurne"
-      },
-      {
-        "level": "Alert",
-        "title": "River Darent from Westerham to Dartford"
       }
     ]
   },
@@ -652,7 +643,7 @@
       ]
     },
     "usgs_earthquakes": {
-      "count": 5,
+      "count": 3,
       "items": [
         {
           "id": "us7000u9uc",
@@ -686,52 +677,18 @@
           "longitude": -173.8909,
           "latitude": -20.7776,
           "depth_km": 10
-        },
-        {
-          "id": "us7000u9qi",
-          "magnitude": 5,
-          "place": "southeast of the Loyalty Islands",
-          "time": 1798786455215,
-          "updated": 1798787447040,
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9qi",
-          "longitude": 172.7618,
-          "latitude": -22.9587,
-          "depth_km": 10
-        },
-        {
-          "id": "us7000u9qg",
-          "magnitude": 5.1,
-          "place": "Macquarie Island region",
-          "time": 1798785889406,
-          "updated": 1798786836040,
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9qg",
-          "longitude": 157.412,
-          "latitude": -57.3748,
-          "depth_km": 10
         }
       ]
     },
     "noaa_space_weather": {
       "headers": [],
       "latest": {
-        "time_tag": "2027-01-02T03:00:00",
-        "Kp": 2.0,
-        "a_running": 7,
+        "time_tag": "2027-01-02T09:00:00",
+        "Kp": 1.67,
+        "a_running": 6,
         "station_count": 6
       },
       "recent": [
-        {
-          "time_tag": "2026-12-30T06:00:00",
-          "Kp": 3.33,
-          "a_running": 18,
-          "station_count": 8
-        },
-        {
-          "time_tag": "2026-12-30T09:00:00",
-          "Kp": 4.0,
-          "a_running": 27,
-          "station_count": 8
-        },
         {
           "time_tag": "2026-12-30T12:00:00",
           "Kp": 3.0,
@@ -863,22 +820,34 @@
           "Kp": 2.0,
           "a_running": 7,
           "station_count": 6
+        },
+        {
+          "time_tag": "2027-01-02T06:00:00",
+          "Kp": 2.0,
+          "a_running": 7,
+          "station_count": 6
+        },
+        {
+          "time_tag": "2027-01-02T09:00:00",
+          "Kp": 1.67,
+          "a_running": 6,
+          "station_count": 6
         }
       ]
     },
     "neso": {
       "resource_id": "177f6fa4-ae49-4182-81ea-0c6b35f26ca6",
-      "total": 1920,
+      "total": 1968,
       "records": [
         {
-          "_id": 1920,
-          "SETTLEMENT_DATE": "2027-01-09",
+          "_id": 1968,
+          "SETTLEMENT_DATE": "2027-01-10",
           "SETTLEMENT_PERIOD": 48,
           "ND": 0,
           "FORECAST_ACTUAL_INDICATOR": "F",
           "TSD": 0,
           "ENGLAND_WALES_DEMAND": 0,
-          "EMBEDDED_WIND_GENERATION": 2206,
+          "EMBEDDED_WIND_GENERATION": 2179,
           "EMBEDDED_WIND_CAPACITY": 5908,
           "EMBEDDED_SOLAR_GENERATION": 0,
           "EMBEDDED_SOLAR_CAPACITY": 25014,
@@ -897,14 +866,14 @@
           "GREENLINK_FLOW": 0
         },
         {
-          "_id": 1919,
-          "SETTLEMENT_DATE": "2027-01-09",
+          "_id": 1967,
+          "SETTLEMENT_DATE": "2027-01-10",
           "SETTLEMENT_PERIOD": 47,
           "ND": 0,
           "FORECAST_ACTUAL_INDICATOR": "F",
           "TSD": 0,
           "ENGLAND_WALES_DEMAND": 0,
-          "EMBEDDED_WIND_GENERATION": 2171,
+          "EMBEDDED_WIND_GENERATION": 2154,
           "EMBEDDED_WIND_CAPACITY": 5908,
           "EMBEDDED_SOLAR_GENERATION": 0,
           "EMBEDDED_SOLAR_CAPACITY": 25014,
@@ -923,14 +892,14 @@
           "GREENLINK_FLOW": 0
         },
         {
-          "_id": 1918,
-          "SETTLEMENT_DATE": "2027-01-09",
+          "_id": 1966,
+          "SETTLEMENT_DATE": "2027-01-10",
           "SETTLEMENT_PERIOD": 46,
           "ND": 0,
           "FORECAST_ACTUAL_INDICATOR": "F",
           "TSD": 0,
           "ENGLAND_WALES_DEMAND": 0,
-          "EMBEDDED_WIND_GENERATION": 2141,
+          "EMBEDDED_WIND_GENERATION": 2134,
           "EMBEDDED_WIND_CAPACITY": 5908,
           "EMBEDDED_SOLAR_GENERATION": 0,
           "EMBEDDED_SOLAR_CAPACITY": 25014,
@@ -949,14 +918,14 @@
           "GREENLINK_FLOW": 0
         },
         {
-          "_id": 1917,
-          "SETTLEMENT_DATE": "2027-01-09",
+          "_id": 1965,
+          "SETTLEMENT_DATE": "2027-01-10",
           "SETTLEMENT_PERIOD": 45,
           "ND": 0,
           "FORECAST_ACTUAL_INDICATOR": "F",
           "TSD": 0,
           "ENGLAND_WALES_DEMAND": 0,
-          "EMBEDDED_WIND_GENERATION": 2116,
+          "EMBEDDED_WIND_GENERATION": 2119,
           "EMBEDDED_WIND_CAPACITY": 5908,
           "EMBEDDED_SOLAR_GENERATION": 0,
           "EMBEDDED_SOLAR_CAPACITY": 25014,
@@ -975,243 +944,9 @@
           "GREENLINK_FLOW": 0
         },
         {
-          "_id": 1916,
-          "SETTLEMENT_DATE": "2027-01-09",
+          "_id": 1964,
+          "SETTLEMENT_DATE": "2027-01-10",
           "SETTLEMENT_PERIOD": 44,
-          "ND": 0,
-          "FORECAST_ACTUAL_INDICATOR": "F",
-          "TSD": 0,
-          "ENGLAND_WALES_DEMAND": 0,
-          "EMBEDDED_WIND_GENERATION": 2098,
-          "EMBEDDED_WIND_CAPACITY": 5908,
-          "EMBEDDED_SOLAR_GENERATION": 0,
-          "EMBEDDED_SOLAR_CAPACITY": 25014,
-          "NON_BM_STOR": 0,
-          "PUMP_STORAGE_PUMPING": 0,
-          "SCOTTISH_TRANSFER": 0,
-          "IFA_FLOW": 0,
-          "IFA2_FLOW": 0,
-          "BRITNED_FLOW": 0,
-          "MOYLE_FLOW": 0,
-          "EAST_WEST_FLOW": 0,
-          "NEMO_FLOW": 0,
-          "NSL_FLOW": 0,
-          "ELECLINK_FLOW": 0,
-          "VIKING_FLOW": 0,
-          "GREENLINK_FLOW": 0
-        },
-        {
-          "_id": 1915,
-          "SETTLEMENT_DATE": "2027-01-09",
-          "SETTLEMENT_PERIOD": 43,
-          "ND": 0,
-          "FORECAST_ACTUAL_INDICATOR": "F",
-          "TSD": 0,
-          "ENGLAND_WALES_DEMAND": 0,
-          "EMBEDDED_WIND_GENERATION": 2086,
-          "EMBEDDED_WIND_CAPACITY": 5908,
-          "EMBEDDED_SOLAR_GENERATION": 0,
-          "EMBEDDED_SOLAR_CAPACITY": 25014,
-          "NON_BM_STOR": 0,
-          "PUMP_STORAGE_PUMPING": 0,
-          "SCOTTISH_TRANSFER": 0,
-          "IFA_FLOW": 0,
-          "IFA2_FLOW": 0,
-          "BRITNED_FLOW": 0,
-          "MOYLE_FLOW": 0,
-          "EAST_WEST_FLOW": 0,
-          "NEMO_FLOW": 0,
-          "NSL_FLOW": 0,
-          "ELECLINK_FLOW": 0,
-          "VIKING_FLOW": 0,
-          "GREENLINK_FLOW": 0
-        },
-        {
-          "_id": 1914,
-          "SETTLEMENT_DATE": "2027-01-09",
-          "SETTLEMENT_PERIOD": 42,
-          "ND": 0,
-          "FORECAST_ACTUAL_INDICATOR": "F",
-          "TSD": 0,
-          "ENGLAND_WALES_DEMAND": 0,
-          "EMBEDDED_WIND_GENERATION": 2080,
-          "EMBEDDED_WIND_CAPACITY": 5908,
-          "EMBEDDED_SOLAR_GENERATION": 0,
-          "EMBEDDED_SOLAR_CAPACITY": 25014,
-          "NON_BM_STOR": 0,
-          "PUMP_STORAGE_PUMPING": 0,
-          "SCOTTISH_TRANSFER": 0,
-          "IFA_FLOW": 0,
-          "IFA2_FLOW": 0,
-          "BRITNED_FLOW": 0,
-          "MOYLE_FLOW": 0,
-          "EAST_WEST_FLOW": 0,
-          "NEMO_FLOW": 0,
-          "NSL_FLOW": 0,
-          "ELECLINK_FLOW": 0,
-          "VIKING_FLOW": 0,
-          "GREENLINK_FLOW": 0
-        },
-        {
-          "_id": 1913,
-          "SETTLEMENT_DATE": "2027-01-09",
-          "SETTLEMENT_PERIOD": 41,
-          "ND": 0,
-          "FORECAST_ACTUAL_INDICATOR": "F",
-          "TSD": 0,
-          "ENGLAND_WALES_DEMAND": 0,
-          "EMBEDDED_WIND_GENERATION": 2081,
-          "EMBEDDED_WIND_CAPACITY": 5908,
-          "EMBEDDED_SOLAR_GENERATION": 0,
-          "EMBEDDED_SOLAR_CAPACITY": 25014,
-          "NON_BM_STOR": 0,
-          "PUMP_STORAGE_PUMPING": 0,
-          "SCOTTISH_TRANSFER": 0,
-          "IFA_FLOW": 0,
-          "IFA2_FLOW": 0,
-          "BRITNED_FLOW": 0,
-          "MOYLE_FLOW": 0,
-          "EAST_WEST_FLOW": 0,
-          "NEMO_FLOW": 0,
-          "NSL_FLOW": 0,
-          "ELECLINK_FLOW": 0,
-          "VIKING_FLOW": 0,
-          "GREENLINK_FLOW": 0
-        },
-        {
-          "_id": 1912,
-          "SETTLEMENT_DATE": "2027-01-09",
-          "SETTLEMENT_PERIOD": 40,
-          "ND": 0,
-          "FORECAST_ACTUAL_INDICATOR": "F",
-          "TSD": 0,
-          "ENGLAND_WALES_DEMAND": 0,
-          "EMBEDDED_WIND_GENERATION": 2088,
-          "EMBEDDED_WIND_CAPACITY": 5908,
-          "EMBEDDED_SOLAR_GENERATION": 0,
-          "EMBEDDED_SOLAR_CAPACITY": 25014,
-          "NON_BM_STOR": 0,
-          "PUMP_STORAGE_PUMPING": 0,
-          "SCOTTISH_TRANSFER": 0,
-          "IFA_FLOW": 0,
-          "IFA2_FLOW": 0,
-          "BRITNED_FLOW": 0,
-          "MOYLE_FLOW": 0,
-          "EAST_WEST_FLOW": 0,
-          "NEMO_FLOW": 0,
-          "NSL_FLOW": 0,
-          "ELECLINK_FLOW": 0,
-          "VIKING_FLOW": 0,
-          "GREENLINK_FLOW": 0
-        },
-        {
-          "_id": 1911,
-          "SETTLEMENT_DATE": "2027-01-09",
-          "SETTLEMENT_PERIOD": 39,
-          "ND": 0,
-          "FORECAST_ACTUAL_INDICATOR": "F",
-          "TSD": 0,
-          "ENGLAND_WALES_DEMAND": 0,
-          "EMBEDDED_WIND_GENERATION": 2101,
-          "EMBEDDED_WIND_CAPACITY": 5908,
-          "EMBEDDED_SOLAR_GENERATION": 0,
-          "EMBEDDED_SOLAR_CAPACITY": 25014,
-          "NON_BM_STOR": 0,
-          "PUMP_STORAGE_PUMPING": 0,
-          "SCOTTISH_TRANSFER": 0,
-          "IFA_FLOW": 0,
-          "IFA2_FLOW": 0,
-          "BRITNED_FLOW": 0,
-          "MOYLE_FLOW": 0,
-          "EAST_WEST_FLOW": 0,
-          "NEMO_FLOW": 0,
-          "NSL_FLOW": 0,
-          "ELECLINK_FLOW": 0,
-          "VIKING_FLOW": 0,
-          "GREENLINK_FLOW": 0
-        },
-        {
-          "_id": 1910,
-          "SETTLEMENT_DATE": "2027-01-09",
-          "SETTLEMENT_PERIOD": 38,
-          "ND": 0,
-          "FORECAST_ACTUAL_INDICATOR": "F",
-          "TSD": 0,
-          "ENGLAND_WALES_DEMAND": 0,
-          "EMBEDDED_WIND_GENERATION": 2121,
-          "EMBEDDED_WIND_CAPACITY": 5908,
-          "EMBEDDED_SOLAR_GENERATION": 0,
-          "EMBEDDED_SOLAR_CAPACITY": 25014,
-          "NON_BM_STOR": 0,
-          "PUMP_STORAGE_PUMPING": 0,
-          "SCOTTISH_TRANSFER": 0,
-          "IFA_FLOW": 0,
-          "IFA2_FLOW": 0,
-          "BRITNED_FLOW": 0,
-          "MOYLE_FLOW": 0,
-          "EAST_WEST_FLOW": 0,
-          "NEMO_FLOW": 0,
-          "NSL_FLOW": 0,
-          "ELECLINK_FLOW": 0,
-          "VIKING_FLOW": 0,
-          "GREENLINK_FLOW": 0
-        },
-        {
-          "_id": 1909,
-          "SETTLEMENT_DATE": "2027-01-09",
-          "SETTLEMENT_PERIOD": 37,
-          "ND": 0,
-          "FORECAST_ACTUAL_INDICATOR": "F",
-          "TSD": 0,
-          "ENGLAND_WALES_DEMAND": 0,
-          "EMBEDDED_WIND_GENERATION": 2146,
-          "EMBEDDED_WIND_CAPACITY": 5908,
-          "EMBEDDED_SOLAR_GENERATION": 0,
-          "EMBEDDED_SOLAR_CAPACITY": 25014,
-          "NON_BM_STOR": 0,
-          "PUMP_STORAGE_PUMPING": 0,
-          "SCOTTISH_TRANSFER": 0,
-          "IFA_FLOW": 0,
-          "IFA2_FLOW": 0,
-          "BRITNED_FLOW": 0,
-          "MOYLE_FLOW": 0,
-          "EAST_WEST_FLOW": 0,
-          "NEMO_FLOW": 0,
-          "NSL_FLOW": 0,
-          "ELECLINK_FLOW": 0,
-          "VIKING_FLOW": 0,
-          "GREENLINK_FLOW": 0
-        },
-        {
-          "_id": 1908,
-          "SETTLEMENT_DATE": "2027-01-09",
-          "SETTLEMENT_PERIOD": 36,
-          "ND": 0,
-          "FORECAST_ACTUAL_INDICATOR": "F",
-          "TSD": 0,
-          "ENGLAND_WALES_DEMAND": 0,
-          "EMBEDDED_WIND_GENERATION": 2143,
-          "EMBEDDED_WIND_CAPACITY": 5908,
-          "EMBEDDED_SOLAR_GENERATION": 0,
-          "EMBEDDED_SOLAR_CAPACITY": 25014,
-          "NON_BM_STOR": 0,
-          "PUMP_STORAGE_PUMPING": 0,
-          "SCOTTISH_TRANSFER": 0,
-          "IFA_FLOW": 0,
-          "IFA2_FLOW": 0,
-          "BRITNED_FLOW": 0,
-          "MOYLE_FLOW": 0,
-          "EAST_WEST_FLOW": 0,
-          "NEMO_FLOW": 0,
-          "NSL_FLOW": 0,
-          "ELECLINK_FLOW": 0,
-          "VIKING_FLOW": 0,
-          "GREENLINK_FLOW": 0
-        },
-        {
-          "_id": 1907,
-          "SETTLEMENT_DATE": "2027-01-09",
-          "SETTLEMENT_PERIOD": 35,
           "ND": 0,
           "FORECAST_ACTUAL_INDICATOR": "F",
           "TSD": 0,
@@ -1235,16 +970,250 @@
           "GREENLINK_FLOW": 0
         },
         {
-          "_id": 1906,
-          "SETTLEMENT_DATE": "2027-01-09",
+          "_id": 1963,
+          "SETTLEMENT_DATE": "2027-01-10",
+          "SETTLEMENT_PERIOD": 43,
+          "ND": 0,
+          "FORECAST_ACTUAL_INDICATOR": "F",
+          "TSD": 0,
+          "ENGLAND_WALES_DEMAND": 0,
+          "EMBEDDED_WIND_GENERATION": 2108,
+          "EMBEDDED_WIND_CAPACITY": 5908,
+          "EMBEDDED_SOLAR_GENERATION": 0,
+          "EMBEDDED_SOLAR_CAPACITY": 25014,
+          "NON_BM_STOR": 0,
+          "PUMP_STORAGE_PUMPING": 0,
+          "SCOTTISH_TRANSFER": 0,
+          "IFA_FLOW": 0,
+          "IFA2_FLOW": 0,
+          "BRITNED_FLOW": 0,
+          "MOYLE_FLOW": 0,
+          "EAST_WEST_FLOW": 0,
+          "NEMO_FLOW": 0,
+          "NSL_FLOW": 0,
+          "ELECLINK_FLOW": 0,
+          "VIKING_FLOW": 0,
+          "GREENLINK_FLOW": 0
+        },
+        {
+          "_id": 1962,
+          "SETTLEMENT_DATE": "2027-01-10",
+          "SETTLEMENT_PERIOD": 42,
+          "ND": 0,
+          "FORECAST_ACTUAL_INDICATOR": "F",
+          "TSD": 0,
+          "ENGLAND_WALES_DEMAND": 0,
+          "EMBEDDED_WIND_GENERATION": 2111,
+          "EMBEDDED_WIND_CAPACITY": 5908,
+          "EMBEDDED_SOLAR_GENERATION": 0,
+          "EMBEDDED_SOLAR_CAPACITY": 25014,
+          "NON_BM_STOR": 0,
+          "PUMP_STORAGE_PUMPING": 0,
+          "SCOTTISH_TRANSFER": 0,
+          "IFA_FLOW": 0,
+          "IFA2_FLOW": 0,
+          "BRITNED_FLOW": 0,
+          "MOYLE_FLOW": 0,
+          "EAST_WEST_FLOW": 0,
+          "NEMO_FLOW": 0,
+          "NSL_FLOW": 0,
+          "ELECLINK_FLOW": 0,
+          "VIKING_FLOW": 0,
+          "GREENLINK_FLOW": 0
+        },
+        {
+          "_id": 1961,
+          "SETTLEMENT_DATE": "2027-01-10",
+          "SETTLEMENT_PERIOD": 41,
+          "ND": 0,
+          "FORECAST_ACTUAL_INDICATOR": "F",
+          "TSD": 0,
+          "ENGLAND_WALES_DEMAND": 0,
+          "EMBEDDED_WIND_GENERATION": 2121,
+          "EMBEDDED_WIND_CAPACITY": 5908,
+          "EMBEDDED_SOLAR_GENERATION": 0,
+          "EMBEDDED_SOLAR_CAPACITY": 25014,
+          "NON_BM_STOR": 0,
+          "PUMP_STORAGE_PUMPING": 0,
+          "SCOTTISH_TRANSFER": 0,
+          "IFA_FLOW": 0,
+          "IFA2_FLOW": 0,
+          "BRITNED_FLOW": 0,
+          "MOYLE_FLOW": 0,
+          "EAST_WEST_FLOW": 0,
+          "NEMO_FLOW": 0,
+          "NSL_FLOW": 0,
+          "ELECLINK_FLOW": 0,
+          "VIKING_FLOW": 0,
+          "GREENLINK_FLOW": 0
+        },
+        {
+          "_id": 1960,
+          "SETTLEMENT_DATE": "2027-01-10",
+          "SETTLEMENT_PERIOD": 40,
+          "ND": 0,
+          "FORECAST_ACTUAL_INDICATOR": "F",
+          "TSD": 0,
+          "ENGLAND_WALES_DEMAND": 0,
+          "EMBEDDED_WIND_GENERATION": 2136,
+          "EMBEDDED_WIND_CAPACITY": 5908,
+          "EMBEDDED_SOLAR_GENERATION": 0,
+          "EMBEDDED_SOLAR_CAPACITY": 25014,
+          "NON_BM_STOR": 0,
+          "PUMP_STORAGE_PUMPING": 0,
+          "SCOTTISH_TRANSFER": 0,
+          "IFA_FLOW": 0,
+          "IFA2_FLOW": 0,
+          "BRITNED_FLOW": 0,
+          "MOYLE_FLOW": 0,
+          "EAST_WEST_FLOW": 0,
+          "NEMO_FLOW": 0,
+          "NSL_FLOW": 0,
+          "ELECLINK_FLOW": 0,
+          "VIKING_FLOW": 0,
+          "GREENLINK_FLOW": 0
+        },
+        {
+          "_id": 1959,
+          "SETTLEMENT_DATE": "2027-01-10",
+          "SETTLEMENT_PERIOD": 39,
+          "ND": 0,
+          "FORECAST_ACTUAL_INDICATOR": "F",
+          "TSD": 0,
+          "ENGLAND_WALES_DEMAND": 0,
+          "EMBEDDED_WIND_GENERATION": 2157,
+          "EMBEDDED_WIND_CAPACITY": 5908,
+          "EMBEDDED_SOLAR_GENERATION": 0,
+          "EMBEDDED_SOLAR_CAPACITY": 25014,
+          "NON_BM_STOR": 0,
+          "PUMP_STORAGE_PUMPING": 0,
+          "SCOTTISH_TRANSFER": 0,
+          "IFA_FLOW": 0,
+          "IFA2_FLOW": 0,
+          "BRITNED_FLOW": 0,
+          "MOYLE_FLOW": 0,
+          "EAST_WEST_FLOW": 0,
+          "NEMO_FLOW": 0,
+          "NSL_FLOW": 0,
+          "ELECLINK_FLOW": 0,
+          "VIKING_FLOW": 0,
+          "GREENLINK_FLOW": 0
+        },
+        {
+          "_id": 1958,
+          "SETTLEMENT_DATE": "2027-01-10",
+          "SETTLEMENT_PERIOD": 38,
+          "ND": 0,
+          "FORECAST_ACTUAL_INDICATOR": "F",
+          "TSD": 0,
+          "ENGLAND_WALES_DEMAND": 0,
+          "EMBEDDED_WIND_GENERATION": 2184,
+          "EMBEDDED_WIND_CAPACITY": 5908,
+          "EMBEDDED_SOLAR_GENERATION": 0,
+          "EMBEDDED_SOLAR_CAPACITY": 25014,
+          "NON_BM_STOR": 0,
+          "PUMP_STORAGE_PUMPING": 0,
+          "SCOTTISH_TRANSFER": 0,
+          "IFA_FLOW": 0,
+          "IFA2_FLOW": 0,
+          "BRITNED_FLOW": 0,
+          "MOYLE_FLOW": 0,
+          "EAST_WEST_FLOW": 0,
+          "NEMO_FLOW": 0,
+          "NSL_FLOW": 0,
+          "ELECLINK_FLOW": 0,
+          "VIKING_FLOW": 0,
+          "GREENLINK_FLOW": 0
+        },
+        {
+          "_id": 1957,
+          "SETTLEMENT_DATE": "2027-01-10",
+          "SETTLEMENT_PERIOD": 37,
+          "ND": 0,
+          "FORECAST_ACTUAL_INDICATOR": "F",
+          "TSD": 0,
+          "ENGLAND_WALES_DEMAND": 0,
+          "EMBEDDED_WIND_GENERATION": 2215,
+          "EMBEDDED_WIND_CAPACITY": 5908,
+          "EMBEDDED_SOLAR_GENERATION": 0,
+          "EMBEDDED_SOLAR_CAPACITY": 25014,
+          "NON_BM_STOR": 0,
+          "PUMP_STORAGE_PUMPING": 0,
+          "SCOTTISH_TRANSFER": 0,
+          "IFA_FLOW": 0,
+          "IFA2_FLOW": 0,
+          "BRITNED_FLOW": 0,
+          "MOYLE_FLOW": 0,
+          "EAST_WEST_FLOW": 0,
+          "NEMO_FLOW": 0,
+          "NSL_FLOW": 0,
+          "ELECLINK_FLOW": 0,
+          "VIKING_FLOW": 0,
+          "GREENLINK_FLOW": 0
+        },
+        {
+          "_id": 1956,
+          "SETTLEMENT_DATE": "2027-01-10",
+          "SETTLEMENT_PERIOD": 36,
+          "ND": 0,
+          "FORECAST_ACTUAL_INDICATOR": "F",
+          "TSD": 0,
+          "ENGLAND_WALES_DEMAND": 0,
+          "EMBEDDED_WIND_GENERATION": 2197,
+          "EMBEDDED_WIND_CAPACITY": 5908,
+          "EMBEDDED_SOLAR_GENERATION": 0,
+          "EMBEDDED_SOLAR_CAPACITY": 25014,
+          "NON_BM_STOR": 0,
+          "PUMP_STORAGE_PUMPING": 0,
+          "SCOTTISH_TRANSFER": 0,
+          "IFA_FLOW": 0,
+          "IFA2_FLOW": 0,
+          "BRITNED_FLOW": 0,
+          "MOYLE_FLOW": 0,
+          "EAST_WEST_FLOW": 0,
+          "NEMO_FLOW": 0,
+          "NSL_FLOW": 0,
+          "ELECLINK_FLOW": 0,
+          "VIKING_FLOW": 0,
+          "GREENLINK_FLOW": 0
+        },
+        {
+          "_id": 1955,
+          "SETTLEMENT_DATE": "2027-01-10",
+          "SETTLEMENT_PERIOD": 35,
+          "ND": 0,
+          "FORECAST_ACTUAL_INDICATOR": "F",
+          "TSD": 0,
+          "ENGLAND_WALES_DEMAND": 0,
+          "EMBEDDED_WIND_GENERATION": 2131,
+          "EMBEDDED_WIND_CAPACITY": 5908,
+          "EMBEDDED_SOLAR_GENERATION": 0,
+          "EMBEDDED_SOLAR_CAPACITY": 25014,
+          "NON_BM_STOR": 0,
+          "PUMP_STORAGE_PUMPING": 0,
+          "SCOTTISH_TRANSFER": 0,
+          "IFA_FLOW": 0,
+          "IFA2_FLOW": 0,
+          "BRITNED_FLOW": 0,
+          "MOYLE_FLOW": 0,
+          "EAST_WEST_FLOW": 0,
+          "NEMO_FLOW": 0,
+          "NSL_FLOW": 0,
+          "ELECLINK_FLOW": 0,
+          "VIKING_FLOW": 0,
+          "GREENLINK_FLOW": 0
+        },
+        {
+          "_id": 1954,
+          "SETTLEMENT_DATE": "2027-01-10",
           "SETTLEMENT_PERIOD": 34,
           "ND": 0,
           "FORECAST_ACTUAL_INDICATOR": "F",
           "TSD": 0,
           "ENGLAND_WALES_DEMAND": 0,
-          "EMBEDDED_WIND_GENERATION": 2084,
+          "EMBEDDED_WIND_GENERATION": 2074,
           "EMBEDDED_WIND_CAPACITY": 5908,
-          "EMBEDDED_SOLAR_GENERATION": 17,
+          "EMBEDDED_SOLAR_GENERATION": 15,
           "EMBEDDED_SOLAR_CAPACITY": 25014,
           "NON_BM_STOR": 0,
           "PUMP_STORAGE_PUMPING": 0,
@@ -1261,16 +1230,16 @@
           "GREENLINK_FLOW": 0
         },
         {
-          "_id": 1905,
-          "SETTLEMENT_DATE": "2027-01-09",
+          "_id": 1953,
+          "SETTLEMENT_DATE": "2027-01-10",
           "SETTLEMENT_PERIOD": 33,
           "ND": 0,
           "FORECAST_ACTUAL_INDICATOR": "F",
           "TSD": 0,
           "ENGLAND_WALES_DEMAND": 0,
-          "EMBEDDED_WIND_GENERATION": 2063,
+          "EMBEDDED_WIND_GENERATION": 2026,
           "EMBEDDED_WIND_CAPACITY": 5908,
-          "EMBEDDED_SOLAR_GENERATION": 805,
+          "EMBEDDED_SOLAR_GENERATION": 753,
           "EMBEDDED_SOLAR_CAPACITY": 25014,
           "NON_BM_STOR": 0,
           "PUMP_STORAGE_PUMPING": 0,
@@ -1287,16 +1256,16 @@
           "GREENLINK_FLOW": 0
         },
         {
-          "_id": 1904,
-          "SETTLEMENT_DATE": "2027-01-09",
+          "_id": 1952,
+          "SETTLEMENT_DATE": "2027-01-10",
           "SETTLEMENT_PERIOD": 32,
           "ND": 0,
           "FORECAST_ACTUAL_INDICATOR": "F",
           "TSD": 0,
           "ENGLAND_WALES_DEMAND": 0,
-          "EMBEDDED_WIND_GENERATION": 2047,
+          "EMBEDDED_WIND_GENERATION": 1988,
           "EMBEDDED_WIND_CAPACITY": 5908,
-          "EMBEDDED_SOLAR_GENERATION": 1343,
+          "EMBEDDED_SOLAR_GENERATION": 1080,
           "EMBEDDED_SOLAR_CAPACITY": 25014,
           "NON_BM_STOR": 0,
           "PUMP_STORAGE_PUMPING": 0,
@@ -1313,16 +1282,16 @@
           "GREENLINK_FLOW": 0
         },
         {
-          "_id": 1903,
-          "SETTLEMENT_DATE": "2027-01-09",
+          "_id": 1951,
+          "SETTLEMENT_DATE": "2027-01-10",
           "SETTLEMENT_PERIOD": 31,
           "ND": 0,
           "FORECAST_ACTUAL_INDICATOR": "F",
           "TSD": 0,
           "ENGLAND_WALES_DEMAND": 0,
-          "EMBEDDED_WIND_GENERATION": 2037,
+          "EMBEDDED_WIND_GENERATION": 1962,
           "EMBEDDED_WIND_CAPACITY": 5908,
-          "EMBEDDED_SOLAR_GENERATION": 1464,
+          "EMBEDDED_SOLAR_GENERATION": 1179,
           "EMBEDDED_SOLAR_CAPACITY": 25014,
           "NON_BM_STOR": 0,
           "PUMP_STORAGE_PUMPING": 0,
@@ -1339,16 +1308,16 @@
           "GREENLINK_FLOW": 0
         },
         {
-          "_id": 1902,
-          "SETTLEMENT_DATE": "2027-01-09",
+          "_id": 1950,
+          "SETTLEMENT_DATE": "2027-01-10",
           "SETTLEMENT_PERIOD": 30,
           "ND": 0,
           "FORECAST_ACTUAL_INDICATOR": "F",
           "TSD": 0,
           "ENGLAND_WALES_DEMAND": 0,
-          "EMBEDDED_WIND_GENERATION": 2032,
+          "EMBEDDED_WIND_GENERATION": 1947,
           "EMBEDDED_WIND_CAPACITY": 5908,
-          "EMBEDDED_SOLAR_GENERATION": 1582,
+          "EMBEDDED_SOLAR_GENERATION": 1281,
           "EMBEDDED_SOLAR_CAPACITY": 25014,
           "NON_BM_STOR": 0,
           "PUMP_STORAGE_PUMPING": 0,
@@ -1365,16 +1334,16 @@
           "GREENLINK_FLOW": 0
         },
         {
-          "_id": 1901,
-          "SETTLEMENT_DATE": "2027-01-09",
+          "_id": 1949,
+          "SETTLEMENT_DATE": "2027-01-10",
           "SETTLEMENT_PERIOD": 29,
           "ND": 0,
           "FORECAST_ACTUAL_INDICATOR": "F",
           "TSD": 0,
           "ENGLAND_WALES_DEMAND": 0,
-          "EMBEDDED_WIND_GENERATION": 2033,
+          "EMBEDDED_WIND_GENERATION": 1943,
           "EMBEDDED_WIND_CAPACITY": 5908,
-          "EMBEDDED_SOLAR_GENERATION": 1682,
+          "EMBEDDED_SOLAR_GENERATION": 1377,
           "EMBEDDED_SOLAR_CAPACITY": 25014,
           "NON_BM_STOR": 0,
           "PUMP_STORAGE_PUMPING": 0,
@@ -1392,14 +1361,14 @@
         }
       ],
       "latest": {
-        "_id": 1920,
-        "SETTLEMENT_DATE": "2027-01-09",
+        "_id": 1968,
+        "SETTLEMENT_DATE": "2027-01-10",
         "SETTLEMENT_PERIOD": 48,
         "ND": 0,
         "FORECAST_ACTUAL_INDICATOR": "F",
         "TSD": 0,
         "ENGLAND_WALES_DEMAND": 0,
-        "EMBEDDED_WIND_GENERATION": 2206,
+        "EMBEDDED_WIND_GENERATION": 2179,
         "EMBEDDED_WIND_CAPACITY": 5908,
         "EMBEDDED_SOLAR_GENERATION": 0,
         "EMBEDDED_SOLAR_CAPACITY": 25014,
@@ -1424,22 +1393,22 @@
     "Met Office": {
       "ok": true,
       "stale": false,
-      "last_success_at": "2027-01-02T06:15:02.950094+00:00"
+      "last_success_at": "2027-01-02T13:50:29.087820+00:00"
     },
     "Environment Agency": {
       "ok": true,
       "stale": false,
-      "last_success_at": "2027-01-02T06:15:02.950094+00:00"
+      "last_success_at": "2027-01-02T13:50:29.087820+00:00"
     },
     "Natural Resources Wales": {
       "ok": true,
       "stale": false,
-      "last_success_at": "2027-01-02T06:15:02.950094+00:00"
+      "last_success_at": "2027-01-02T13:50:29.087820+00:00"
     },
     "SEPA": {
       "ok": true,
       "stale": false,
-      "last_success_at": "2027-01-02T06:15:02.950094+00:00"
+      "last_success_at": "2027-01-02T13:50:29.087820+00:00"
     },
     "CISA KEV": {
       "ok": false,
@@ -1450,32 +1419,32 @@
     "NCSC": {
       "ok": true,
       "stale": false,
-      "last_success_at": "2027-01-02T06:15:02.950094+00:00"
+      "last_success_at": "2027-01-02T13:50:29.087820+00:00"
     },
     "UKHSA": {
       "ok": true,
       "stale": false,
-      "last_success_at": "2027-01-02T06:15:02.950094+00:00"
+      "last_success_at": "2027-01-02T13:50:29.087820+00:00"
     },
     "FSA Food Alerts": {
       "ok": true,
       "stale": false,
-      "last_success_at": "2027-01-02T06:15:02.950094+00:00"
+      "last_success_at": "2027-01-02T13:50:29.087820+00:00"
     },
     "USGS Earthquakes": {
       "ok": true,
       "stale": false,
-      "last_success_at": "2027-01-02T06:15:02.950094+00:00"
+      "last_success_at": "2027-01-02T13:50:29.087820+00:00"
     },
     "NOAA Space Weather": {
       "ok": true,
       "stale": false,
-      "last_success_at": "2027-01-02T06:15:02.950094+00:00"
+      "last_success_at": "2027-01-02T13:50:29.087820+00:00"
     },
     "NESO": {
       "ok": true,
       "stale": false,
-      "last_success_at": "2027-01-02T06:15:02.950094+00:00"
+      "last_success_at": "2027-01-02T13:50:29.087820+00:00"
     }
   },
   "risk_signals": [
@@ -1489,7 +1458,7 @@
       "source_url": "https://weather.metoffice.gov.uk/warnings-and-advice/uk-warnings",
       "published_at": null,
       "observed_at": null,
-      "collected_at": "2027-01-02T06:15:02.950094+00:00",
+      "collected_at": "2027-01-02T13:50:29.087820+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
@@ -1513,6 +1482,39 @@
       ]
     },
     {
+      "id": "risk:5b2974483de3eb84",
+      "schema_version": "1.0",
+      "risk_theme": "natural_and_environmental_hazards",
+      "risk_domain": "climate_and_weather",
+      "hazard": "severe weather",
+      "source": "Met Office",
+      "source_url": "https://weather.metoffice.gov.uk/warnings-and-advice/uk-warnings",
+      "published_at": null,
+      "observed_at": null,
+      "collected_at": "2027-01-02T13:50:29.087820+00:00",
+      "status": "active",
+      "severity": "moderate",
+      "geography": {
+        "scope": "Scotland"
+      },
+      "confidence": "high",
+      "description": "Yellow warning of snow, ice affecting Dumfries, Galloway, Lothian & Borders",
+      "change_type": "new",
+      "raw_reference": null,
+      "tags": [],
+      "source_record_id": "met:c11d02e8ac51d6e7",
+      "source_native_status": null,
+      "priority_model_version": "1.0",
+      "priority_score": 52,
+      "priority_band": "high",
+      "priority_basis": [
+        "severity:moderate",
+        "freshness:current",
+        "confidence:high",
+        "scope:Scotland"
+      ]
+    },
+    {
       "id": "risk:f84ddf0accca86b2",
       "schema_version": "1.0",
       "risk_theme": "natural_and_environmental_hazards",
@@ -1522,7 +1524,7 @@
       "source_url": "https://weather.metoffice.gov.uk/warnings-and-advice/uk-warnings",
       "published_at": null,
       "observed_at": null,
-      "collected_at": "2027-01-02T06:15:02.950094+00:00",
+      "collected_at": "2027-01-02T13:50:29.087820+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
@@ -1546,6 +1548,39 @@
       ]
     },
     {
+      "id": "risk:67980f11d0707cd2",
+      "schema_version": "1.0",
+      "risk_theme": "natural_and_environmental_hazards",
+      "risk_domain": "climate_and_weather",
+      "hazard": "severe weather",
+      "source": "Met Office",
+      "source_url": "https://weather.metoffice.gov.uk/warnings-and-advice/uk-warnings",
+      "published_at": null,
+      "observed_at": null,
+      "collected_at": "2027-01-02T13:50:29.087820+00:00",
+      "status": "active",
+      "severity": "moderate",
+      "geography": {
+        "scope": "England"
+      },
+      "confidence": "high",
+      "description": "Yellow warning of snow, ice affecting East Midlands",
+      "change_type": "new",
+      "raw_reference": null,
+      "tags": [],
+      "source_record_id": "met:9bd48144417848c1",
+      "source_native_status": null,
+      "priority_model_version": "1.0",
+      "priority_score": 52,
+      "priority_band": "high",
+      "priority_basis": [
+        "severity:moderate",
+        "freshness:current",
+        "confidence:high",
+        "scope:England"
+      ]
+    },
+    {
       "id": "risk:e0ffd69f325322cc",
       "schema_version": "1.0",
       "risk_theme": "natural_and_environmental_hazards",
@@ -1555,7 +1590,7 @@
       "source_url": "https://weather.metoffice.gov.uk/warnings-and-advice/uk-warnings",
       "published_at": null,
       "observed_at": null,
-      "collected_at": "2027-01-02T06:15:02.950094+00:00",
+      "collected_at": "2027-01-02T13:50:29.087820+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
@@ -1579,7 +1614,7 @@
       ]
     },
     {
-      "id": "risk:49b0671924a5e8ac",
+      "id": "risk:0170fadf19a43871",
       "schema_version": "1.0",
       "risk_theme": "natural_and_environmental_hazards",
       "risk_domain": "climate_and_weather",
@@ -1588,18 +1623,18 @@
       "source_url": "https://weather.metoffice.gov.uk/warnings-and-advice/uk-warnings",
       "published_at": null,
       "observed_at": null,
-      "collected_at": "2027-01-02T06:15:02.950094+00:00",
+      "collected_at": "2027-01-02T13:50:29.087820+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
         "scope": "Scotland"
       },
       "confidence": "high",
-      "description": "Yellow warning of ice affecting Grampian",
+      "description": "Yellow warning of snow, ice affecting Grampian",
       "change_type": "new",
       "raw_reference": null,
       "tags": [],
-      "source_record_id": "met:73395868474ab454",
+      "source_record_id": "met:625b47002baa4e78",
       "source_native_status": null,
       "priority_model_version": "1.0",
       "priority_score": 52,
@@ -1612,7 +1647,7 @@
       ]
     },
     {
-      "id": "risk:1533754ecd9e6247",
+      "id": "risk:bc2925c1da82322a",
       "schema_version": "1.0",
       "risk_theme": "natural_and_environmental_hazards",
       "risk_domain": "climate_and_weather",
@@ -1621,18 +1656,18 @@
       "source_url": "https://weather.metoffice.gov.uk/warnings-and-advice/uk-warnings",
       "published_at": null,
       "observed_at": null,
-      "collected_at": "2027-01-02T06:15:02.950094+00:00",
+      "collected_at": "2027-01-02T13:50:29.087820+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
         "scope": "Scotland"
       },
       "confidence": "high",
-      "description": "Yellow warning of ice affecting Highlands & Eilean Siar",
+      "description": "Yellow warning of snow, ice affecting Highlands & Eilean Siar",
       "change_type": "new",
       "raw_reference": null,
       "tags": [],
-      "source_record_id": "met:be4dfa5d2ac83682",
+      "source_record_id": "met:890322d2d61deedf",
       "source_native_status": null,
       "priority_model_version": "1.0",
       "priority_score": 52,
@@ -1645,7 +1680,7 @@
       ]
     },
     {
-      "id": "risk:beeafd866271acc7",
+      "id": "risk:d49b335f087a54ad",
       "schema_version": "1.0",
       "risk_theme": "natural_and_environmental_hazards",
       "risk_domain": "climate_and_weather",
@@ -1654,18 +1689,18 @@
       "source_url": "https://weather.metoffice.gov.uk/warnings-and-advice/uk-warnings",
       "published_at": null,
       "observed_at": null,
-      "collected_at": "2027-01-02T06:15:02.950094+00:00",
+      "collected_at": "2027-01-02T13:50:29.087820+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
         "scope": "England"
       },
       "confidence": "high",
-      "description": "Yellow warning of ice affecting North East England",
+      "description": "Yellow warning of snow, ice affecting North East England",
       "change_type": "new",
       "raw_reference": null,
       "tags": [],
-      "source_record_id": "met:a0e93534578e8549",
+      "source_record_id": "met:900ba1d59207e87c",
       "source_native_status": null,
       "priority_model_version": "1.0",
       "priority_score": 52,
@@ -1687,7 +1722,7 @@
       "source_url": "https://weather.metoffice.gov.uk/warnings-and-advice/uk-warnings",
       "published_at": null,
       "observed_at": null,
-      "collected_at": "2027-01-02T06:15:02.950094+00:00",
+      "collected_at": "2027-01-02T13:50:29.087820+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
@@ -1711,6 +1746,39 @@
       ]
     },
     {
+      "id": "risk:0c8429dedccef725",
+      "schema_version": "1.0",
+      "risk_theme": "natural_and_environmental_hazards",
+      "risk_domain": "climate_and_weather",
+      "hazard": "severe weather",
+      "source": "Met Office",
+      "source_url": "https://weather.metoffice.gov.uk/warnings-and-advice/uk-warnings",
+      "published_at": null,
+      "observed_at": null,
+      "collected_at": "2027-01-02T13:50:29.087820+00:00",
+      "status": "active",
+      "severity": "moderate",
+      "geography": {
+        "scope": "England"
+      },
+      "confidence": "high",
+      "description": "Yellow warning of snow, ice affecting North West England",
+      "change_type": "new",
+      "raw_reference": null,
+      "tags": [],
+      "source_record_id": "met:7e79c8e23540e81e",
+      "source_native_status": null,
+      "priority_model_version": "1.0",
+      "priority_score": 52,
+      "priority_band": "high",
+      "priority_basis": [
+        "severity:moderate",
+        "freshness:current",
+        "confidence:high",
+        "scope:England"
+      ]
+    },
+    {
       "id": "risk:1fdb02ee89da9a67",
       "schema_version": "1.0",
       "risk_theme": "natural_and_environmental_hazards",
@@ -1720,7 +1788,7 @@
       "source_url": "https://weather.metoffice.gov.uk/warnings-and-advice/uk-warnings",
       "published_at": null,
       "observed_at": null,
-      "collected_at": "2027-01-02T06:15:02.950094+00:00",
+      "collected_at": "2027-01-02T13:50:29.087820+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
@@ -1744,7 +1812,7 @@
       ]
     },
     {
-      "id": "risk:04ea0f56e8cd162b",
+      "id": "risk:84c7107ee81d6a29",
       "schema_version": "1.0",
       "risk_theme": "natural_and_environmental_hazards",
       "risk_domain": "climate_and_weather",
@@ -1753,18 +1821,18 @@
       "source_url": "https://weather.metoffice.gov.uk/warnings-and-advice/uk-warnings",
       "published_at": null,
       "observed_at": null,
-      "collected_at": "2027-01-02T06:15:02.950094+00:00",
+      "collected_at": "2027-01-02T13:50:29.087820+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
         "scope": "Scotland"
       },
       "confidence": "high",
-      "description": "Yellow warning of ice affecting Orkney & Shetland",
+      "description": "Yellow warning of snow, ice affecting Orkney & Shetland",
       "change_type": "new",
       "raw_reference": null,
       "tags": [],
-      "source_record_id": "met:10e3cf38ad0c66e3",
+      "source_record_id": "met:c7f75bf3bfa5cd42",
       "source_native_status": null,
       "priority_model_version": "1.0",
       "priority_score": 52,
@@ -1786,7 +1854,7 @@
       "source_url": "https://weather.metoffice.gov.uk/warnings-and-advice/uk-warnings",
       "published_at": null,
       "observed_at": null,
-      "collected_at": "2027-01-02T06:15:02.950094+00:00",
+      "collected_at": "2027-01-02T13:50:29.087820+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
@@ -1810,7 +1878,7 @@
       ]
     },
     {
-      "id": "risk:0bb3b0c91683409d",
+      "id": "risk:0d0251c9ce199e21",
       "schema_version": "1.0",
       "risk_theme": "natural_and_environmental_hazards",
       "risk_domain": "climate_and_weather",
@@ -1819,18 +1887,18 @@
       "source_url": "https://weather.metoffice.gov.uk/warnings-and-advice/uk-warnings",
       "published_at": null,
       "observed_at": null,
-      "collected_at": "2027-01-02T06:15:02.950094+00:00",
+      "collected_at": "2027-01-02T13:50:29.087820+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
         "scope": "Scotland"
       },
       "confidence": "high",
-      "description": "Yellow warning of ice affecting Central, Tayside & Fife",
+      "description": "Yellow warning of snow, ice affecting Central, Tayside & Fife",
       "change_type": "new",
       "raw_reference": null,
       "tags": [],
-      "source_record_id": "met:773d3d9d09fd816b",
+      "source_record_id": "met:1fbd8c3bd63b9db2",
       "source_native_status": null,
       "priority_model_version": "1.0",
       "priority_score": 52,
@@ -1852,7 +1920,7 @@
       "source_url": "https://weather.metoffice.gov.uk/warnings-and-advice/uk-warnings",
       "published_at": null,
       "observed_at": null,
-      "collected_at": "2027-01-02T06:15:02.950094+00:00",
+      "collected_at": "2027-01-02T13:50:29.087820+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
@@ -1876,6 +1944,39 @@
       ]
     },
     {
+      "id": "risk:808564b40fc78e56",
+      "schema_version": "1.0",
+      "risk_theme": "natural_and_environmental_hazards",
+      "risk_domain": "climate_and_weather",
+      "hazard": "severe weather",
+      "source": "Met Office",
+      "source_url": "https://weather.metoffice.gov.uk/warnings-and-advice/uk-warnings",
+      "published_at": null,
+      "observed_at": null,
+      "collected_at": "2027-01-02T13:50:29.087820+00:00",
+      "status": "active",
+      "severity": "moderate",
+      "geography": {
+        "scope": "England"
+      },
+      "confidence": "high",
+      "description": "Yellow warning of snow, ice affecting West Midlands",
+      "change_type": "new",
+      "raw_reference": null,
+      "tags": [],
+      "source_record_id": "met:a22fafb2220b03ad",
+      "source_native_status": null,
+      "priority_model_version": "1.0",
+      "priority_score": 52,
+      "priority_band": "high",
+      "priority_basis": [
+        "severity:moderate",
+        "freshness:current",
+        "confidence:high",
+        "scope:England"
+      ]
+    },
+    {
       "id": "risk:a186fb1ee8e835da",
       "schema_version": "1.0",
       "risk_theme": "natural_and_environmental_hazards",
@@ -1885,7 +1986,7 @@
       "source_url": "https://weather.metoffice.gov.uk/warnings-and-advice/uk-warnings",
       "published_at": null,
       "observed_at": null,
-      "collected_at": "2027-01-02T06:15:02.950094+00:00",
+      "collected_at": "2027-01-02T13:50:29.087820+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
@@ -1909,6 +2010,39 @@
       ]
     },
     {
+      "id": "risk:5862ebef58dbfbb3",
+      "schema_version": "1.0",
+      "risk_theme": "natural_and_environmental_hazards",
+      "risk_domain": "climate_and_weather",
+      "hazard": "severe weather",
+      "source": "Met Office",
+      "source_url": "https://weather.metoffice.gov.uk/warnings-and-advice/uk-warnings",
+      "published_at": null,
+      "observed_at": null,
+      "collected_at": "2027-01-02T13:50:29.087820+00:00",
+      "status": "active",
+      "severity": "moderate",
+      "geography": {
+        "scope": "England"
+      },
+      "confidence": "high",
+      "description": "Yellow warning of snow, ice affecting Yorkshire & Humber",
+      "change_type": "new",
+      "raw_reference": null,
+      "tags": [],
+      "source_record_id": "met:8377a0e7012cedb5",
+      "source_native_status": null,
+      "priority_model_version": "1.0",
+      "priority_score": 52,
+      "priority_band": "high",
+      "priority_basis": [
+        "severity:moderate",
+        "freshness:current",
+        "confidence:high",
+        "scope:England"
+      ]
+    },
+    {
       "id": "risk:56d2c5573762e638",
       "schema_version": "1.0",
       "risk_theme": "natural_and_environmental_hazards",
@@ -1918,7 +2052,7 @@
       "source_url": "https://weather.metoffice.gov.uk/warnings-and-advice/uk-warnings",
       "published_at": null,
       "observed_at": null,
-      "collected_at": "2027-01-02T06:15:02.950094+00:00",
+      "collected_at": "2027-01-02T13:50:29.087820+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
@@ -1942,7 +2076,7 @@
       ]
     },
     {
-      "id": "risk:e18d73da2813465c",
+      "id": "risk:3473703101540381",
       "schema_version": "1.0",
       "risk_theme": "natural_and_environmental_hazards",
       "risk_domain": "climate_and_weather",
@@ -1951,18 +2085,18 @@
       "source_url": "https://weather.metoffice.gov.uk/warnings-and-advice/uk-warnings",
       "published_at": null,
       "observed_at": null,
-      "collected_at": "2027-01-02T06:15:02.950094+00:00",
+      "collected_at": "2027-01-02T13:50:29.087820+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
         "scope": "Scotland"
       },
       "confidence": "high",
-      "description": "Yellow warning of ice affecting Strathclyde",
+      "description": "Yellow warning of snow, ice affecting Strathclyde",
       "change_type": "new",
       "raw_reference": null,
       "tags": [],
-      "source_record_id": "met:45a53af413ae90e2",
+      "source_record_id": "met:3560c123faf69c28",
       "source_native_status": null,
       "priority_model_version": "1.0",
       "priority_score": 52,
@@ -1984,7 +2118,7 @@
       "source_url": "https://check-for-flooding.service.gov.uk/",
       "published_at": null,
       "observed_at": null,
-      "collected_at": "2027-01-02T06:15:02.950094+00:00",
+      "collected_at": "2027-01-02T13:50:29.087820+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
@@ -2017,7 +2151,7 @@
       "source_url": "https://check-for-flooding.service.gov.uk/",
       "published_at": null,
       "observed_at": null,
-      "collected_at": "2027-01-02T06:15:02.950094+00:00",
+      "collected_at": "2027-01-02T13:50:29.087820+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
@@ -2041,204 +2175,6 @@
       ]
     },
     {
-      "id": "risk:72b46fd78e0b38d1",
-      "schema_version": "1.0",
-      "risk_theme": "natural_and_environmental_hazards",
-      "risk_domain": "flooding",
-      "hazard": "flooding",
-      "source": "Environment Agency",
-      "source_url": "https://check-for-flooding.service.gov.uk/",
-      "published_at": null,
-      "observed_at": null,
-      "collected_at": "2027-01-02T06:15:02.950094+00:00",
-      "status": "active",
-      "severity": "moderate",
-      "geography": {
-        "scope": "England"
-      },
-      "confidence": "high",
-      "description": "Climping Seafront",
-      "change_type": "new",
-      "raw_reference": null,
-      "tags": [],
-      "source_record_id": "ea:6e32d3729f58a354",
-      "source_native_status": "Alert",
-      "priority_model_version": "1.0",
-      "priority_score": 52,
-      "priority_band": "high",
-      "priority_basis": [
-        "severity:moderate",
-        "freshness:current",
-        "confidence:high",
-        "scope:England"
-      ]
-    },
-    {
-      "id": "risk:86993656d5e59459",
-      "schema_version": "1.0",
-      "risk_theme": "natural_and_environmental_hazards",
-      "risk_domain": "flooding",
-      "hazard": "flooding",
-      "source": "Environment Agency",
-      "source_url": "https://check-for-flooding.service.gov.uk/",
-      "published_at": null,
-      "observed_at": null,
-      "collected_at": "2027-01-02T06:15:02.950094+00:00",
-      "status": "active",
-      "severity": "moderate",
-      "geography": {
-        "scope": "England"
-      },
-      "confidence": "high",
-      "description": "Combe Haven",
-      "change_type": "new",
-      "raw_reference": null,
-      "tags": [],
-      "source_record_id": "ea:77caf1314a678e4d",
-      "source_native_status": "Alert",
-      "priority_model_version": "1.0",
-      "priority_score": 52,
-      "priority_band": "high",
-      "priority_basis": [
-        "severity:moderate",
-        "freshness:current",
-        "confidence:high",
-        "scope:England"
-      ]
-    },
-    {
-      "id": "risk:375eee5ebaa2f216",
-      "schema_version": "1.0",
-      "risk_theme": "natural_and_environmental_hazards",
-      "risk_domain": "flooding",
-      "hazard": "flooding",
-      "source": "Environment Agency",
-      "source_url": "https://check-for-flooding.service.gov.uk/",
-      "published_at": null,
-      "observed_at": null,
-      "collected_at": "2027-01-02T06:15:02.950094+00:00",
-      "status": "active",
-      "severity": "moderate",
-      "geography": {
-        "scope": "England"
-      },
-      "confidence": "high",
-      "description": "Redhill Brook at Redhill and Salfords Stream at Salfords",
-      "change_type": "new",
-      "raw_reference": null,
-      "tags": [],
-      "source_record_id": "ea:c875c735307cdd5a",
-      "source_native_status": "Alert",
-      "priority_model_version": "1.0",
-      "priority_score": 52,
-      "priority_band": "high",
-      "priority_basis": [
-        "severity:moderate",
-        "freshness:current",
-        "confidence:high",
-        "scope:England"
-      ]
-    },
-    {
-      "id": "risk:99b8136a5da7c50b",
-      "schema_version": "1.0",
-      "risk_theme": "natural_and_environmental_hazards",
-      "risk_domain": "flooding",
-      "hazard": "flooding",
-      "source": "Environment Agency",
-      "source_url": "https://check-for-flooding.service.gov.uk/",
-      "published_at": null,
-      "observed_at": null,
-      "collected_at": "2027-01-02T06:15:02.950094+00:00",
-      "status": "active",
-      "severity": "moderate",
-      "geography": {
-        "scope": "England"
-      },
-      "confidence": "high",
-      "description": "Upper River Mole, Ifield Brook, Gatwick Stream and Burstow Stream",
-      "change_type": "new",
-      "raw_reference": null,
-      "tags": [],
-      "source_record_id": "ea:c4d106bbcd9c4ebb",
-      "source_native_status": "Alert",
-      "priority_model_version": "1.0",
-      "priority_score": 52,
-      "priority_band": "high",
-      "priority_basis": [
-        "severity:moderate",
-        "freshness:current",
-        "confidence:high",
-        "scope:England"
-      ]
-    },
-    {
-      "id": "risk:849524e92e2ffb31",
-      "schema_version": "1.0",
-      "risk_theme": "natural_and_environmental_hazards",
-      "risk_domain": "flooding",
-      "hazard": "flooding",
-      "source": "Environment Agency",
-      "source_url": "https://check-for-flooding.service.gov.uk/",
-      "published_at": null,
-      "observed_at": null,
-      "collected_at": "2027-01-02T06:15:02.950094+00:00",
-      "status": "active",
-      "severity": "moderate",
-      "geography": {
-        "scope": "England"
-      },
-      "confidence": "high",
-      "description": "Western Rother",
-      "change_type": "new",
-      "raw_reference": null,
-      "tags": [],
-      "source_record_id": "ea:7028cf588aab83ec",
-      "source_native_status": "Alert",
-      "priority_model_version": "1.0",
-      "priority_score": 52,
-      "priority_band": "high",
-      "priority_basis": [
-        "severity:moderate",
-        "freshness:current",
-        "confidence:high",
-        "scope:England"
-      ]
-    },
-    {
-      "id": "risk:06a8309f270ac909",
-      "schema_version": "1.0",
-      "risk_theme": "natural_and_environmental_hazards",
-      "risk_domain": "flooding",
-      "hazard": "flooding",
-      "source": "Environment Agency",
-      "source_url": "https://check-for-flooding.service.gov.uk/",
-      "published_at": null,
-      "observed_at": null,
-      "collected_at": "2027-01-02T06:15:02.950094+00:00",
-      "status": "active",
-      "severity": "moderate",
-      "geography": {
-        "scope": "England"
-      },
-      "confidence": "high",
-      "description": "Upper River Tamar",
-      "change_type": "new",
-      "raw_reference": null,
-      "tags": [],
-      "source_record_id": "ea:41667257e85dbd77",
-      "source_native_status": "Alert",
-      "priority_model_version": "1.0",
-      "priority_score": 52,
-      "priority_band": "high",
-      "priority_basis": [
-        "severity:moderate",
-        "freshness:current",
-        "confidence:high",
-        "scope:England"
-      ]
-    },
-    {
       "id": "risk:cb23296a571c1508",
       "schema_version": "1.0",
       "risk_theme": "natural_and_environmental_hazards",
@@ -2248,7 +2184,7 @@
       "source_url": "https://check-for-flooding.service.gov.uk/",
       "published_at": null,
       "observed_at": null,
-      "collected_at": "2027-01-02T06:15:02.950094+00:00",
+      "collected_at": "2027-01-02T13:50:29.087820+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
@@ -2281,7 +2217,7 @@
       "source_url": "https://check-for-flooding.service.gov.uk/",
       "published_at": null,
       "observed_at": null,
-      "collected_at": "2027-01-02T06:15:02.950094+00:00",
+      "collected_at": "2027-01-02T13:50:29.087820+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
@@ -2314,7 +2250,7 @@
       "source_url": "https://check-for-flooding.service.gov.uk/",
       "published_at": null,
       "observed_at": null,
-      "collected_at": "2027-01-02T06:15:02.950094+00:00",
+      "collected_at": "2027-01-02T13:50:29.087820+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
@@ -2347,7 +2283,7 @@
       "source_url": "https://check-for-flooding.service.gov.uk/",
       "published_at": null,
       "observed_at": null,
-      "collected_at": "2027-01-02T06:15:02.950094+00:00",
+      "collected_at": "2027-01-02T13:50:29.087820+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
@@ -2371,39 +2307,6 @@
       ]
     },
     {
-      "id": "risk:dcd365e3f334aab7",
-      "schema_version": "1.0",
-      "risk_theme": "natural_and_environmental_hazards",
-      "risk_domain": "flooding",
-      "hazard": "flooding",
-      "source": "Environment Agency",
-      "source_url": "https://check-for-flooding.service.gov.uk/",
-      "published_at": null,
-      "observed_at": null,
-      "collected_at": "2027-01-02T06:15:02.950094+00:00",
-      "status": "active",
-      "severity": "moderate",
-      "geography": {
-        "scope": "England"
-      },
-      "confidence": "high",
-      "description": "Cuckmere River",
-      "change_type": "new",
-      "raw_reference": null,
-      "tags": [],
-      "source_record_id": "ea:3f3822bd1eee14d2",
-      "source_native_status": "Alert",
-      "priority_model_version": "1.0",
-      "priority_score": 52,
-      "priority_band": "high",
-      "priority_basis": [
-        "severity:moderate",
-        "freshness:current",
-        "confidence:high",
-        "scope:England"
-      ]
-    },
-    {
       "id": "risk:37f6bffe6db0401a",
       "schema_version": "1.0",
       "risk_theme": "natural_and_environmental_hazards",
@@ -2413,7 +2316,7 @@
       "source_url": "https://check-for-flooding.service.gov.uk/",
       "published_at": null,
       "observed_at": null,
-      "collected_at": "2027-01-02T06:15:02.950094+00:00",
+      "collected_at": "2027-01-02T13:50:29.087820+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
@@ -2437,7 +2340,7 @@
       ]
     },
     {
-      "id": "risk:d51f191a75a7e50b",
+      "id": "risk:ed80e4a3c8a53d6e",
       "schema_version": "1.0",
       "risk_theme": "natural_and_environmental_hazards",
       "risk_domain": "flooding",
@@ -2446,18 +2349,18 @@
       "source_url": "https://check-for-flooding.service.gov.uk/",
       "published_at": null,
       "observed_at": null,
-      "collected_at": "2027-01-02T06:15:02.950094+00:00",
+      "collected_at": "2027-01-02T13:50:29.087820+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
         "scope": "England"
       },
       "confidence": "high",
-      "description": "River Adur East Branch",
+      "description": "River Beult from Pluckley and Bethersden to Stilebridge",
       "change_type": "new",
       "raw_reference": null,
       "tags": [],
-      "source_record_id": "ea:a74d11ee5edfd0f1",
+      "source_record_id": "ea:7892af31c73eda79",
       "source_native_status": "Alert",
       "priority_model_version": "1.0",
       "priority_score": 52,
@@ -2479,7 +2382,7 @@
       "source_url": "https://check-for-flooding.service.gov.uk/",
       "published_at": null,
       "observed_at": null,
-      "collected_at": "2027-01-02T06:15:02.950094+00:00",
+      "collected_at": "2027-01-02T13:50:29.087820+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
@@ -2503,105 +2406,6 @@
       ]
     },
     {
-      "id": "risk:4e61ec88fb86a8ca",
-      "schema_version": "1.0",
-      "risk_theme": "natural_and_environmental_hazards",
-      "risk_domain": "flooding",
-      "hazard": "flooding",
-      "source": "Environment Agency",
-      "source_url": "https://check-for-flooding.service.gov.uk/",
-      "published_at": null,
-      "observed_at": null,
-      "collected_at": "2027-01-02T06:15:02.950094+00:00",
-      "status": "active",
-      "severity": "moderate",
-      "geography": {
-        "scope": "England"
-      },
-      "confidence": "high",
-      "description": "Langney Haven",
-      "change_type": "new",
-      "raw_reference": null,
-      "tags": [],
-      "source_record_id": "ea:e7e91978b14acfd2",
-      "source_native_status": "Alert",
-      "priority_model_version": "1.0",
-      "priority_score": 52,
-      "priority_band": "high",
-      "priority_basis": [
-        "severity:moderate",
-        "freshness:current",
-        "confidence:high",
-        "scope:England"
-      ]
-    },
-    {
-      "id": "risk:50ac2625f97a28a9",
-      "schema_version": "1.0",
-      "risk_theme": "natural_and_environmental_hazards",
-      "risk_domain": "flooding",
-      "hazard": "flooding",
-      "source": "Environment Agency",
-      "source_url": "https://check-for-flooding.service.gov.uk/",
-      "published_at": null,
-      "observed_at": null,
-      "collected_at": "2027-01-02T06:15:02.950094+00:00",
-      "status": "active",
-      "severity": "moderate",
-      "geography": {
-        "scope": "England"
-      },
-      "confidence": "high",
-      "description": "River Uck",
-      "change_type": "new",
-      "raw_reference": null,
-      "tags": [],
-      "source_record_id": "ea:45dc1693881206cc",
-      "source_native_status": "Alert",
-      "priority_model_version": "1.0",
-      "priority_score": 52,
-      "priority_band": "high",
-      "priority_basis": [
-        "severity:moderate",
-        "freshness:current",
-        "confidence:high",
-        "scope:England"
-      ]
-    },
-    {
-      "id": "risk:d30daf71ddbefc8b",
-      "schema_version": "1.0",
-      "risk_theme": "natural_and_environmental_hazards",
-      "risk_domain": "flooding",
-      "hazard": "flooding",
-      "source": "Environment Agency",
-      "source_url": "https://check-for-flooding.service.gov.uk/",
-      "published_at": null,
-      "observed_at": null,
-      "collected_at": "2027-01-02T06:15:02.950094+00:00",
-      "status": "active",
-      "severity": "moderate",
-      "geography": {
-        "scope": "England"
-      },
-      "confidence": "high",
-      "description": "River Cole, Dorcan Brook and South Marston Brook",
-      "change_type": "new",
-      "raw_reference": null,
-      "tags": [],
-      "source_record_id": "ea:d4c3f69eea6dcd71",
-      "source_native_status": "Alert",
-      "priority_model_version": "1.0",
-      "priority_score": 52,
-      "priority_band": "high",
-      "priority_basis": [
-        "severity:moderate",
-        "freshness:current",
-        "confidence:high",
-        "scope:England"
-      ]
-    },
-    {
       "id": "risk:9681e2750bd3571f",
       "schema_version": "1.0",
       "risk_theme": "natural_and_environmental_hazards",
@@ -2611,7 +2415,7 @@
       "source_url": "https://check-for-flooding.service.gov.uk/",
       "published_at": null,
       "observed_at": null,
-      "collected_at": "2027-01-02T06:15:02.950094+00:00",
+      "collected_at": "2027-01-02T13:50:29.087820+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
@@ -2635,39 +2439,6 @@
       ]
     },
     {
-      "id": "risk:feed9ac9e7c63f14",
-      "schema_version": "1.0",
-      "risk_theme": "natural_and_environmental_hazards",
-      "risk_domain": "flooding",
-      "hazard": "flooding",
-      "source": "Environment Agency",
-      "source_url": "https://check-for-flooding.service.gov.uk/",
-      "published_at": null,
-      "observed_at": null,
-      "collected_at": "2027-01-02T06:15:02.950094+00:00",
-      "status": "active",
-      "severity": "moderate",
-      "geography": {
-        "scope": "England"
-      },
-      "confidence": "high",
-      "description": "River Darent from Westerham to Dartford",
-      "change_type": "new",
-      "raw_reference": null,
-      "tags": [],
-      "source_record_id": "ea:000746919c18099a",
-      "source_native_status": "Alert",
-      "priority_model_version": "1.0",
-      "priority_score": 52,
-      "priority_band": "high",
-      "priority_basis": [
-        "severity:moderate",
-        "freshness:current",
-        "confidence:high",
-        "scope:England"
-      ]
-    },
-    {
       "id": "risk:78c84c9b28fe8f3f",
       "schema_version": "1.0",
       "risk_theme": "human_animal_and_plant_health",
@@ -2677,7 +2448,7 @@
       "source_url": "https://ukhsa-dashboard.data.gov.uk/syndromic-surveillance/respiratory-conditions",
       "published_at": null,
       "observed_at": "2026-12-28T00:00:00+00:00",
-      "collected_at": "2027-01-02T06:15:02.950094+00:00",
+      "collected_at": "2027-01-02T13:50:29.087820+00:00",
       "status": "monitoring",
       "severity": "unknown",
       "geography": {
@@ -2710,7 +2481,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-prin-58-2026",
       "published_at": "2026-12-31T16:47:30.792Z",
       "observed_at": null,
-      "collected_at": "2027-01-02T06:15:02.950094+00:00",
+      "collected_at": "2027-01-02T13:50:29.087820+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -2743,7 +2514,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-64-2026",
       "published_at": "2026-12-30T18:54:04.904Z",
       "observed_at": null,
-      "collected_at": "2027-01-02T06:15:02.950094+00:00",
+      "collected_at": "2027-01-02T13:50:29.087820+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -2776,7 +2547,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-fafa-04-2026",
       "published_at": "2026-12-23T09:12:48.934Z",
       "observed_at": null,
-      "collected_at": "2027-01-02T06:15:02.950094+00:00",
+      "collected_at": "2027-01-02T13:50:29.087820+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -2809,7 +2580,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-63-2026",
       "published_at": "2026-12-22T19:23:13.394Z",
       "observed_at": null,
-      "collected_at": "2027-01-02T06:15:02.950094+00:00",
+      "collected_at": "2027-01-02T13:50:29.087820+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -2842,7 +2613,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-56-2026-update-1",
       "published_at": "2026-12-18T18:55:05.13Z",
       "observed_at": null,
-      "collected_at": "2027-01-02T06:15:02.950094+00:00",
+      "collected_at": "2027-01-02T13:50:29.087820+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -2875,7 +2646,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-62-2026",
       "published_at": "2026-12-17T19:26:36.667Z",
       "observed_at": null,
-      "collected_at": "2027-01-02T06:15:02.950094+00:00",
+      "collected_at": "2027-01-02T13:50:29.087820+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -2908,7 +2679,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-61-2026",
       "published_at": "2026-12-17T17:59:29.163Z",
       "observed_at": null,
-      "collected_at": "2027-01-02T06:15:02.950094+00:00",
+      "collected_at": "2027-01-02T13:50:29.087820+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -2941,7 +2712,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-60-2026",
       "published_at": "2026-12-16T19:35:01.738Z",
       "observed_at": null,
-      "collected_at": "2027-01-02T06:15:02.950094+00:00",
+      "collected_at": "2027-01-02T13:50:29.087820+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -2974,7 +2745,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-prin-57-2026",
       "published_at": "2026-12-14T19:39:28.952Z",
       "observed_at": null,
-      "collected_at": "2027-01-02T06:15:02.950094+00:00",
+      "collected_at": "2027-01-02T13:50:29.087820+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -3007,7 +2778,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-59-2026",
       "published_at": "2026-12-09T20:43:45.809Z",
       "observed_at": null,
-      "collected_at": "2027-01-02T06:15:02.950094+00:00",
+      "collected_at": "2027-01-02T13:50:29.087820+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -3040,7 +2811,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-58-2026",
       "published_at": "2026-12-09T18:16:21.66Z",
       "observed_at": null,
-      "collected_at": "2027-01-02T06:15:02.950094+00:00",
+      "collected_at": "2027-01-02T13:50:29.087820+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -3073,7 +2844,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-54-2026-update-2",
       "published_at": "2026-12-09T17:28:35.972Z",
       "observed_at": null,
-      "collected_at": "2027-01-02T06:15:02.950094+00:00",
+      "collected_at": "2027-01-02T13:50:29.087820+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -3106,7 +2877,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-57-2026",
       "published_at": "2026-12-08T17:33:33.251Z",
       "observed_at": null,
-      "collected_at": "2027-01-02T06:15:02.950094+00:00",
+      "collected_at": "2027-01-02T13:50:29.087820+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -3139,7 +2910,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-56-2026",
       "published_at": "2026-12-04T14:45:54.435Z",
       "observed_at": null,
-      "collected_at": "2027-01-02T06:15:02.950094+00:00",
+      "collected_at": "2027-01-02T13:50:29.087820+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -3172,7 +2943,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-54-2026-update-1",
       "published_at": "2026-12-03T17:32:59.657Z",
       "observed_at": null,
-      "collected_at": "2027-01-02T06:15:02.950094+00:00",
+      "collected_at": "2027-01-02T13:50:29.087820+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -3205,7 +2976,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-prin-56-2026",
       "published_at": "2026-12-01T19:47:58.631Z",
       "observed_at": null,
-      "collected_at": "2027-01-02T06:15:02.950094+00:00",
+      "collected_at": "2027-01-02T13:50:29.087820+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -3238,7 +3009,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-55-2026",
       "published_at": "2026-11-26T18:43:15.12Z",
       "observed_at": null,
-      "collected_at": "2027-01-02T06:15:02.950094+00:00",
+      "collected_at": "2027-01-02T13:50:29.087820+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -3271,7 +3042,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-prin-55-2026",
       "published_at": "2026-11-25T16:48:45.905Z",
       "observed_at": null,
-      "collected_at": "2027-01-02T06:15:02.950094+00:00",
+      "collected_at": "2027-01-02T13:50:29.087820+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -3304,7 +3075,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-54-2026",
       "published_at": "2026-11-25T12:08:12.251Z",
       "observed_at": null,
-      "collected_at": "2027-01-02T06:15:02.950094+00:00",
+      "collected_at": "2027-01-02T13:50:29.087820+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -3337,7 +3108,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-prin-54-2026",
       "published_at": "2026-11-21T17:53:41.153Z",
       "observed_at": null,
-      "collected_at": "2027-01-02T06:15:02.950094+00:00",
+      "collected_at": "2027-01-02T13:50:29.087820+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -3370,7 +3141,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-prin-53-2026",
       "published_at": "2026-11-18T18:16:36.249Z",
       "observed_at": null,
-      "collected_at": "2027-01-02T06:15:02.950094+00:00",
+      "collected_at": "2027-01-02T13:50:29.087820+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -3403,7 +3174,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-53-2026",
       "published_at": "2026-11-13T18:29:17.594Z",
       "observed_at": null,
-      "collected_at": "2027-01-02T06:15:02.950094+00:00",
+      "collected_at": "2027-01-02T13:50:29.087820+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -3436,7 +3207,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-52-2026",
       "published_at": "2026-11-10T20:44:14.168Z",
       "observed_at": null,
-      "collected_at": "2027-01-02T06:15:02.950094+00:00",
+      "collected_at": "2027-01-02T13:50:29.087820+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -3469,7 +3240,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-prin-52-2026",
       "published_at": "2026-11-10T12:26:09.762Z",
       "observed_at": null,
-      "collected_at": "2027-01-02T06:15:02.950094+00:00",
+      "collected_at": "2027-01-02T13:50:29.087820+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -3502,7 +3273,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-51-2026",
       "published_at": "2026-11-05T12:46:12.397Z",
       "observed_at": null,
-      "collected_at": "2027-01-02T06:15:02.950094+00:00",
+      "collected_at": "2027-01-02T13:50:29.087820+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -3535,7 +3306,7 @@
       "source_url": "https://earthquake.usgs.gov/earthquakes/feed/",
       "published_at": null,
       "observed_at": "2027-01-02T04:35:58.015000+00:00",
-      "collected_at": "2027-01-02T06:15:02.950094+00:00",
+      "collected_at": "2027-01-02T13:50:29.087820+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
@@ -3549,11 +3320,11 @@
       "source_record_id": "us7000u9uc",
       "source_native_status": null,
       "priority_model_version": "1.0",
-      "priority_score": 30,
+      "priority_score": 27,
       "priority_band": "moderate",
       "priority_basis": [
         "severity:moderate",
-        "freshness:current",
+        "freshness:recent",
         "confidence:high",
         "scope:international"
       ]
@@ -3568,7 +3339,7 @@
       "source_url": "https://earthquake.usgs.gov/earthquakes/feed/",
       "published_at": null,
       "observed_at": "2027-01-01T22:43:33.385000+00:00",
-      "collected_at": "2027-01-02T06:15:02.950094+00:00",
+      "collected_at": "2027-01-02T13:50:29.087820+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
@@ -3601,7 +3372,7 @@
       "source_url": "https://earthquake.usgs.gov/earthquakes/feed/",
       "published_at": null,
       "observed_at": "2027-01-01T20:35:32.406000+00:00",
-      "collected_at": "2027-01-02T06:15:02.950094+00:00",
+      "collected_at": "2027-01-02T13:50:29.087820+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
@@ -3625,72 +3396,6 @@
       ]
     },
     {
-      "id": "risk:fa0bd3cde90eec19",
-      "schema_version": "1.0",
-      "risk_theme": "natural_and_environmental_hazards",
-      "risk_domain": "other",
-      "hazard": "earthquake",
-      "source": "USGS Earthquake Hazards Program",
-      "source_url": "https://earthquake.usgs.gov/earthquakes/feed/",
-      "published_at": null,
-      "observed_at": "2027-01-01T06:54:15.215000+00:00",
-      "collected_at": "2027-01-02T06:15:02.950094+00:00",
-      "status": "active",
-      "severity": "moderate",
-      "geography": {
-        "scope": "international"
-      },
-      "confidence": "high",
-      "description": "M5 earthquake: southeast of the Loyalty Islands.",
-      "change_type": "new",
-      "raw_reference": null,
-      "tags": [],
-      "source_record_id": "us7000u9qi",
-      "source_native_status": null,
-      "priority_model_version": "1.0",
-      "priority_score": 27,
-      "priority_band": "moderate",
-      "priority_basis": [
-        "severity:moderate",
-        "freshness:recent",
-        "confidence:high",
-        "scope:international"
-      ]
-    },
-    {
-      "id": "risk:14e25474762f6731",
-      "schema_version": "1.0",
-      "risk_theme": "natural_and_environmental_hazards",
-      "risk_domain": "other",
-      "hazard": "earthquake",
-      "source": "USGS Earthquake Hazards Program",
-      "source_url": "https://earthquake.usgs.gov/earthquakes/feed/",
-      "published_at": null,
-      "observed_at": "2027-01-01T06:44:49.406000+00:00",
-      "collected_at": "2027-01-02T06:15:02.950094+00:00",
-      "status": "active",
-      "severity": "moderate",
-      "geography": {
-        "scope": "international"
-      },
-      "confidence": "high",
-      "description": "M5.1 earthquake: Macquarie Island region.",
-      "change_type": "new",
-      "raw_reference": null,
-      "tags": [],
-      "source_record_id": "us7000u9qg",
-      "source_native_status": null,
-      "priority_model_version": "1.0",
-      "priority_score": 27,
-      "priority_band": "moderate",
-      "priority_basis": [
-        "severity:moderate",
-        "freshness:recent",
-        "confidence:high",
-        "scope:international"
-      ]
-    },
-    {
       "id": "risk:3375ecdafb10e4da",
       "schema_version": "1.0",
       "risk_theme": "natural_and_environmental_hazards",
@@ -3700,7 +3405,7 @@
       "source_url": "https://www.swpc.noaa.gov/",
       "published_at": null,
       "observed_at": null,
-      "collected_at": "2027-01-02T06:15:02.950094+00:00",
+      "collected_at": "2027-01-02T13:50:29.087820+00:00",
       "status": "monitoring",
       "severity": "unknown",
       "geography": {
@@ -3733,7 +3438,7 @@
       "source_url": "https://www.neso.energy/data-portal",
       "published_at": null,
       "observed_at": null,
-      "collected_at": "2027-01-02T06:15:02.950094+00:00",
+      "collected_at": "2027-01-02T13:50:29.087820+00:00",
       "status": "monitoring",
       "severity": "unknown",
       "geography": {
