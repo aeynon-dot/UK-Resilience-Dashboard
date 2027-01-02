@@ -1,7 +1,7 @@
 {
-  "updated_at": "2027-01-02T00:11:53.877131+00:00",
+  "updated_at": "2027-01-02T06:15:02.950094+00:00",
   "uk_weather": {
-    "summary": "National forecast available",
+    "summary": "A cold, frosty start followed by sunny spells and scattered showers, most frequent in the north and west, turning wintry over higher ground. Elsewhere, longer dry and bright spells. Rather windy in places, making it feel particularly cold throughout.",
     "source": "Met Office UK national forecast",
     "url": "https://weather.metoffice.gov.uk/forecast/uk"
   },
@@ -652,14 +652,25 @@
       ]
     },
     "usgs_earthquakes": {
-      "count": 4,
+      "count": 5,
       "items": [
+        {
+          "id": "us7000u9uc",
+          "magnitude": 5.1,
+          "place": "Southwest Indian Ridge",
+          "time": 1798864558015,
+          "updated": 1798865628040,
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9uc",
+          "longitude": 58.4697,
+          "latitude": -31.2736,
+          "depth_km": 10
+        },
         {
           "id": "us7000u9tn",
           "magnitude": 5.4,
           "place": "80 km WNW of Kirakira, Solomon Islands",
           "time": 1798843413385,
-          "updated": 1798845585377,
+          "updated": 1798851035125,
           "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9tn",
           "longitude": 161.2215,
           "latitude": -10.2383,
@@ -703,24 +714,12 @@
     "noaa_space_weather": {
       "headers": [],
       "latest": {
-        "time_tag": "2027-01-01T21:00:00",
-        "Kp": 3.33,
-        "a_running": 18,
+        "time_tag": "2027-01-02T03:00:00",
+        "Kp": 2.0,
+        "a_running": 7,
         "station_count": 6
       },
       "recent": [
-        {
-          "time_tag": "2026-12-30T00:00:00",
-          "Kp": 4.33,
-          "a_running": 32,
-          "station_count": 8
-        },
-        {
-          "time_tag": "2026-12-30T03:00:00",
-          "Kp": 3.33,
-          "a_running": 18,
-          "station_count": 8
-        },
         {
           "time_tag": "2026-12-30T06:00:00",
           "Kp": 3.33,
@@ -851,6 +850,18 @@
           "time_tag": "2027-01-01T21:00:00",
           "Kp": 3.33,
           "a_running": 18,
+          "station_count": 6
+        },
+        {
+          "time_tag": "2027-01-02T00:00:00",
+          "Kp": 3.33,
+          "a_running": 18,
+          "station_count": 6
+        },
+        {
+          "time_tag": "2027-01-02T03:00:00",
+          "Kp": 2.0,
+          "a_running": 7,
           "station_count": 6
         }
       ]
@@ -1413,22 +1424,22 @@
     "Met Office": {
       "ok": true,
       "stale": false,
-      "last_success_at": "2027-01-02T00:11:53.877131+00:00"
+      "last_success_at": "2027-01-02T06:15:02.950094+00:00"
     },
     "Environment Agency": {
       "ok": true,
       "stale": false,
-      "last_success_at": "2027-01-02T00:11:53.877131+00:00"
+      "last_success_at": "2027-01-02T06:15:02.950094+00:00"
     },
     "Natural Resources Wales": {
       "ok": true,
       "stale": false,
-      "last_success_at": "2027-01-02T00:11:53.877131+00:00"
+      "last_success_at": "2027-01-02T06:15:02.950094+00:00"
     },
     "SEPA": {
       "ok": true,
       "stale": false,
-      "last_success_at": "2027-01-02T00:11:53.877131+00:00"
+      "last_success_at": "2027-01-02T06:15:02.950094+00:00"
     },
     "CISA KEV": {
       "ok": false,
@@ -1439,32 +1450,32 @@
     "NCSC": {
       "ok": true,
       "stale": false,
-      "last_success_at": "2027-01-02T00:11:53.877131+00:00"
+      "last_success_at": "2027-01-02T06:15:02.950094+00:00"
     },
     "UKHSA": {
       "ok": true,
       "stale": false,
-      "last_success_at": "2027-01-02T00:11:53.877131+00:00"
+      "last_success_at": "2027-01-02T06:15:02.950094+00:00"
     },
     "FSA Food Alerts": {
       "ok": true,
       "stale": false,
-      "last_success_at": "2027-01-02T00:11:53.877131+00:00"
+      "last_success_at": "2027-01-02T06:15:02.950094+00:00"
     },
     "USGS Earthquakes": {
       "ok": true,
       "stale": false,
-      "last_success_at": "2027-01-02T00:11:53.877131+00:00"
+      "last_success_at": "2027-01-02T06:15:02.950094+00:00"
     },
     "NOAA Space Weather": {
       "ok": true,
       "stale": false,
-      "last_success_at": "2027-01-02T00:11:53.877131+00:00"
+      "last_success_at": "2027-01-02T06:15:02.950094+00:00"
     },
     "NESO": {
       "ok": true,
       "stale": false,
-      "last_success_at": "2027-01-02T00:11:53.877131+00:00"
+      "last_success_at": "2027-01-02T06:15:02.950094+00:00"
     }
   },
   "risk_signals": [
@@ -1478,7 +1489,7 @@
       "source_url": "https://weather.metoffice.gov.uk/warnings-and-advice/uk-warnings",
       "published_at": null,
       "observed_at": null,
-      "collected_at": "2027-01-02T00:11:53.877131+00:00",
+      "collected_at": "2027-01-02T06:15:02.950094+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
@@ -1511,7 +1522,7 @@
       "source_url": "https://weather.metoffice.gov.uk/warnings-and-advice/uk-warnings",
       "published_at": null,
       "observed_at": null,
-      "collected_at": "2027-01-02T00:11:53.877131+00:00",
+      "collected_at": "2027-01-02T06:15:02.950094+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
@@ -1544,7 +1555,7 @@
       "source_url": "https://weather.metoffice.gov.uk/warnings-and-advice/uk-warnings",
       "published_at": null,
       "observed_at": null,
-      "collected_at": "2027-01-02T00:11:53.877131+00:00",
+      "collected_at": "2027-01-02T06:15:02.950094+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
@@ -1577,7 +1588,7 @@
       "source_url": "https://weather.metoffice.gov.uk/warnings-and-advice/uk-warnings",
       "published_at": null,
       "observed_at": null,
-      "collected_at": "2027-01-02T00:11:53.877131+00:00",
+      "collected_at": "2027-01-02T06:15:02.950094+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
@@ -1610,7 +1621,7 @@
       "source_url": "https://weather.metoffice.gov.uk/warnings-and-advice/uk-warnings",
       "published_at": null,
       "observed_at": null,
-      "collected_at": "2027-01-02T00:11:53.877131+00:00",
+      "collected_at": "2027-01-02T06:15:02.950094+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
@@ -1643,7 +1654,7 @@
       "source_url": "https://weather.metoffice.gov.uk/warnings-and-advice/uk-warnings",
       "published_at": null,
       "observed_at": null,
-      "collected_at": "2027-01-02T00:11:53.877131+00:00",
+      "collected_at": "2027-01-02T06:15:02.950094+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
@@ -1676,7 +1687,7 @@
       "source_url": "https://weather.metoffice.gov.uk/warnings-and-advice/uk-warnings",
       "published_at": null,
       "observed_at": null,
-      "collected_at": "2027-01-02T00:11:53.877131+00:00",
+      "collected_at": "2027-01-02T06:15:02.950094+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
@@ -1709,7 +1720,7 @@
       "source_url": "https://weather.metoffice.gov.uk/warnings-and-advice/uk-warnings",
       "published_at": null,
       "observed_at": null,
-      "collected_at": "2027-01-02T00:11:53.877131+00:00",
+      "collected_at": "2027-01-02T06:15:02.950094+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
@@ -1742,7 +1753,7 @@
       "source_url": "https://weather.metoffice.gov.uk/warnings-and-advice/uk-warnings",
       "published_at": null,
       "observed_at": null,
-      "collected_at": "2027-01-02T00:11:53.877131+00:00",
+      "collected_at": "2027-01-02T06:15:02.950094+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
@@ -1775,7 +1786,7 @@
       "source_url": "https://weather.metoffice.gov.uk/warnings-and-advice/uk-warnings",
       "published_at": null,
       "observed_at": null,
-      "collected_at": "2027-01-02T00:11:53.877131+00:00",
+      "collected_at": "2027-01-02T06:15:02.950094+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
@@ -1808,7 +1819,7 @@
       "source_url": "https://weather.metoffice.gov.uk/warnings-and-advice/uk-warnings",
       "published_at": null,
       "observed_at": null,
-      "collected_at": "2027-01-02T00:11:53.877131+00:00",
+      "collected_at": "2027-01-02T06:15:02.950094+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
@@ -1841,7 +1852,7 @@
       "source_url": "https://weather.metoffice.gov.uk/warnings-and-advice/uk-warnings",
       "published_at": null,
       "observed_at": null,
-      "collected_at": "2027-01-02T00:11:53.877131+00:00",
+      "collected_at": "2027-01-02T06:15:02.950094+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
@@ -1874,7 +1885,7 @@
       "source_url": "https://weather.metoffice.gov.uk/warnings-and-advice/uk-warnings",
       "published_at": null,
       "observed_at": null,
-      "collected_at": "2027-01-02T00:11:53.877131+00:00",
+      "collected_at": "2027-01-02T06:15:02.950094+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
@@ -1907,7 +1918,7 @@
       "source_url": "https://weather.metoffice.gov.uk/warnings-and-advice/uk-warnings",
       "published_at": null,
       "observed_at": null,
-      "collected_at": "2027-01-02T00:11:53.877131+00:00",
+      "collected_at": "2027-01-02T06:15:02.950094+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
@@ -1940,7 +1951,7 @@
       "source_url": "https://weather.metoffice.gov.uk/warnings-and-advice/uk-warnings",
       "published_at": null,
       "observed_at": null,
-      "collected_at": "2027-01-02T00:11:53.877131+00:00",
+      "collected_at": "2027-01-02T06:15:02.950094+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
@@ -1973,7 +1984,7 @@
       "source_url": "https://check-for-flooding.service.gov.uk/",
       "published_at": null,
       "observed_at": null,
-      "collected_at": "2027-01-02T00:11:53.877131+00:00",
+      "collected_at": "2027-01-02T06:15:02.950094+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
@@ -2006,7 +2017,7 @@
       "source_url": "https://check-for-flooding.service.gov.uk/",
       "published_at": null,
       "observed_at": null,
-      "collected_at": "2027-01-02T00:11:53.877131+00:00",
+      "collected_at": "2027-01-02T06:15:02.950094+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
@@ -2039,7 +2050,7 @@
       "source_url": "https://check-for-flooding.service.gov.uk/",
       "published_at": null,
       "observed_at": null,
-      "collected_at": "2027-01-02T00:11:53.877131+00:00",
+      "collected_at": "2027-01-02T06:15:02.950094+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
@@ -2072,7 +2083,7 @@
       "source_url": "https://check-for-flooding.service.gov.uk/",
       "published_at": null,
       "observed_at": null,
-      "collected_at": "2027-01-02T00:11:53.877131+00:00",
+      "collected_at": "2027-01-02T06:15:02.950094+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
@@ -2105,7 +2116,7 @@
       "source_url": "https://check-for-flooding.service.gov.uk/",
       "published_at": null,
       "observed_at": null,
-      "collected_at": "2027-01-02T00:11:53.877131+00:00",
+      "collected_at": "2027-01-02T06:15:02.950094+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
@@ -2138,7 +2149,7 @@
       "source_url": "https://check-for-flooding.service.gov.uk/",
       "published_at": null,
       "observed_at": null,
-      "collected_at": "2027-01-02T00:11:53.877131+00:00",
+      "collected_at": "2027-01-02T06:15:02.950094+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
@@ -2171,7 +2182,7 @@
       "source_url": "https://check-for-flooding.service.gov.uk/",
       "published_at": null,
       "observed_at": null,
-      "collected_at": "2027-01-02T00:11:53.877131+00:00",
+      "collected_at": "2027-01-02T06:15:02.950094+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
@@ -2204,7 +2215,7 @@
       "source_url": "https://check-for-flooding.service.gov.uk/",
       "published_at": null,
       "observed_at": null,
-      "collected_at": "2027-01-02T00:11:53.877131+00:00",
+      "collected_at": "2027-01-02T06:15:02.950094+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
@@ -2237,7 +2248,7 @@
       "source_url": "https://check-for-flooding.service.gov.uk/",
       "published_at": null,
       "observed_at": null,
-      "collected_at": "2027-01-02T00:11:53.877131+00:00",
+      "collected_at": "2027-01-02T06:15:02.950094+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
@@ -2270,7 +2281,7 @@
       "source_url": "https://check-for-flooding.service.gov.uk/",
       "published_at": null,
       "observed_at": null,
-      "collected_at": "2027-01-02T00:11:53.877131+00:00",
+      "collected_at": "2027-01-02T06:15:02.950094+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
@@ -2303,7 +2314,7 @@
       "source_url": "https://check-for-flooding.service.gov.uk/",
       "published_at": null,
       "observed_at": null,
-      "collected_at": "2027-01-02T00:11:53.877131+00:00",
+      "collected_at": "2027-01-02T06:15:02.950094+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
@@ -2336,7 +2347,7 @@
       "source_url": "https://check-for-flooding.service.gov.uk/",
       "published_at": null,
       "observed_at": null,
-      "collected_at": "2027-01-02T00:11:53.877131+00:00",
+      "collected_at": "2027-01-02T06:15:02.950094+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
@@ -2369,7 +2380,7 @@
       "source_url": "https://check-for-flooding.service.gov.uk/",
       "published_at": null,
       "observed_at": null,
-      "collected_at": "2027-01-02T00:11:53.877131+00:00",
+      "collected_at": "2027-01-02T06:15:02.950094+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
@@ -2402,7 +2413,7 @@
       "source_url": "https://check-for-flooding.service.gov.uk/",
       "published_at": null,
       "observed_at": null,
-      "collected_at": "2027-01-02T00:11:53.877131+00:00",
+      "collected_at": "2027-01-02T06:15:02.950094+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
@@ -2435,7 +2446,7 @@
       "source_url": "https://check-for-flooding.service.gov.uk/",
       "published_at": null,
       "observed_at": null,
-      "collected_at": "2027-01-02T00:11:53.877131+00:00",
+      "collected_at": "2027-01-02T06:15:02.950094+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
@@ -2468,7 +2479,7 @@
       "source_url": "https://check-for-flooding.service.gov.uk/",
       "published_at": null,
       "observed_at": null,
-      "collected_at": "2027-01-02T00:11:53.877131+00:00",
+      "collected_at": "2027-01-02T06:15:02.950094+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
@@ -2501,7 +2512,7 @@
       "source_url": "https://check-for-flooding.service.gov.uk/",
       "published_at": null,
       "observed_at": null,
-      "collected_at": "2027-01-02T00:11:53.877131+00:00",
+      "collected_at": "2027-01-02T06:15:02.950094+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
@@ -2534,7 +2545,7 @@
       "source_url": "https://check-for-flooding.service.gov.uk/",
       "published_at": null,
       "observed_at": null,
-      "collected_at": "2027-01-02T00:11:53.877131+00:00",
+      "collected_at": "2027-01-02T06:15:02.950094+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
@@ -2567,7 +2578,7 @@
       "source_url": "https://check-for-flooding.service.gov.uk/",
       "published_at": null,
       "observed_at": null,
-      "collected_at": "2027-01-02T00:11:53.877131+00:00",
+      "collected_at": "2027-01-02T06:15:02.950094+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
@@ -2600,7 +2611,7 @@
       "source_url": "https://check-for-flooding.service.gov.uk/",
       "published_at": null,
       "observed_at": null,
-      "collected_at": "2027-01-02T00:11:53.877131+00:00",
+      "collected_at": "2027-01-02T06:15:02.950094+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
@@ -2633,7 +2644,7 @@
       "source_url": "https://check-for-flooding.service.gov.uk/",
       "published_at": null,
       "observed_at": null,
-      "collected_at": "2027-01-02T00:11:53.877131+00:00",
+      "collected_at": "2027-01-02T06:15:02.950094+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
@@ -2666,7 +2677,7 @@
       "source_url": "https://ukhsa-dashboard.data.gov.uk/syndromic-surveillance/respiratory-conditions",
       "published_at": null,
       "observed_at": "2026-12-28T00:00:00+00:00",
-      "collected_at": "2027-01-02T00:11:53.877131+00:00",
+      "collected_at": "2027-01-02T06:15:02.950094+00:00",
       "status": "monitoring",
       "severity": "unknown",
       "geography": {
@@ -2699,7 +2710,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-prin-58-2026",
       "published_at": "2026-12-31T16:47:30.792Z",
       "observed_at": null,
-      "collected_at": "2027-01-02T00:11:53.877131+00:00",
+      "collected_at": "2027-01-02T06:15:02.950094+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -2732,7 +2743,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-64-2026",
       "published_at": "2026-12-30T18:54:04.904Z",
       "observed_at": null,
-      "collected_at": "2027-01-02T00:11:53.877131+00:00",
+      "collected_at": "2027-01-02T06:15:02.950094+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -2765,7 +2776,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-fafa-04-2026",
       "published_at": "2026-12-23T09:12:48.934Z",
       "observed_at": null,
-      "collected_at": "2027-01-02T00:11:53.877131+00:00",
+      "collected_at": "2027-01-02T06:15:02.950094+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -2798,7 +2809,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-63-2026",
       "published_at": "2026-12-22T19:23:13.394Z",
       "observed_at": null,
-      "collected_at": "2027-01-02T00:11:53.877131+00:00",
+      "collected_at": "2027-01-02T06:15:02.950094+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -2831,7 +2842,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-56-2026-update-1",
       "published_at": "2026-12-18T18:55:05.13Z",
       "observed_at": null,
-      "collected_at": "2027-01-02T00:11:53.877131+00:00",
+      "collected_at": "2027-01-02T06:15:02.950094+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -2864,7 +2875,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-62-2026",
       "published_at": "2026-12-17T19:26:36.667Z",
       "observed_at": null,
-      "collected_at": "2027-01-02T00:11:53.877131+00:00",
+      "collected_at": "2027-01-02T06:15:02.950094+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -2897,7 +2908,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-61-2026",
       "published_at": "2026-12-17T17:59:29.163Z",
       "observed_at": null,
-      "collected_at": "2027-01-02T00:11:53.877131+00:00",
+      "collected_at": "2027-01-02T06:15:02.950094+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -2930,7 +2941,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-60-2026",
       "published_at": "2026-12-16T19:35:01.738Z",
       "observed_at": null,
-      "collected_at": "2027-01-02T00:11:53.877131+00:00",
+      "collected_at": "2027-01-02T06:15:02.950094+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -2963,7 +2974,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-prin-57-2026",
       "published_at": "2026-12-14T19:39:28.952Z",
       "observed_at": null,
-      "collected_at": "2027-01-02T00:11:53.877131+00:00",
+      "collected_at": "2027-01-02T06:15:02.950094+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -2996,7 +3007,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-59-2026",
       "published_at": "2026-12-09T20:43:45.809Z",
       "observed_at": null,
-      "collected_at": "2027-01-02T00:11:53.877131+00:00",
+      "collected_at": "2027-01-02T06:15:02.950094+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -3029,7 +3040,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-58-2026",
       "published_at": "2026-12-09T18:16:21.66Z",
       "observed_at": null,
-      "collected_at": "2027-01-02T00:11:53.877131+00:00",
+      "collected_at": "2027-01-02T06:15:02.950094+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -3062,7 +3073,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-54-2026-update-2",
       "published_at": "2026-12-09T17:28:35.972Z",
       "observed_at": null,
-      "collected_at": "2027-01-02T00:11:53.877131+00:00",
+      "collected_at": "2027-01-02T06:15:02.950094+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -3095,7 +3106,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-57-2026",
       "published_at": "2026-12-08T17:33:33.251Z",
       "observed_at": null,
-      "collected_at": "2027-01-02T00:11:53.877131+00:00",
+      "collected_at": "2027-01-02T06:15:02.950094+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -3128,7 +3139,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-56-2026",
       "published_at": "2026-12-04T14:45:54.435Z",
       "observed_at": null,
-      "collected_at": "2027-01-02T00:11:53.877131+00:00",
+      "collected_at": "2027-01-02T06:15:02.950094+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -3161,7 +3172,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-54-2026-update-1",
       "published_at": "2026-12-03T17:32:59.657Z",
       "observed_at": null,
-      "collected_at": "2027-01-02T00:11:53.877131+00:00",
+      "collected_at": "2027-01-02T06:15:02.950094+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -3194,7 +3205,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-prin-56-2026",
       "published_at": "2026-12-01T19:47:58.631Z",
       "observed_at": null,
-      "collected_at": "2027-01-02T00:11:53.877131+00:00",
+      "collected_at": "2027-01-02T06:15:02.950094+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -3227,7 +3238,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-55-2026",
       "published_at": "2026-11-26T18:43:15.12Z",
       "observed_at": null,
-      "collected_at": "2027-01-02T00:11:53.877131+00:00",
+      "collected_at": "2027-01-02T06:15:02.950094+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -3260,7 +3271,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-prin-55-2026",
       "published_at": "2026-11-25T16:48:45.905Z",
       "observed_at": null,
-      "collected_at": "2027-01-02T00:11:53.877131+00:00",
+      "collected_at": "2027-01-02T06:15:02.950094+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -3293,7 +3304,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-54-2026",
       "published_at": "2026-11-25T12:08:12.251Z",
       "observed_at": null,
-      "collected_at": "2027-01-02T00:11:53.877131+00:00",
+      "collected_at": "2027-01-02T06:15:02.950094+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -3326,7 +3337,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-prin-54-2026",
       "published_at": "2026-11-21T17:53:41.153Z",
       "observed_at": null,
-      "collected_at": "2027-01-02T00:11:53.877131+00:00",
+      "collected_at": "2027-01-02T06:15:02.950094+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -3359,7 +3370,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-prin-53-2026",
       "published_at": "2026-11-18T18:16:36.249Z",
       "observed_at": null,
-      "collected_at": "2027-01-02T00:11:53.877131+00:00",
+      "collected_at": "2027-01-02T06:15:02.950094+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -3392,7 +3403,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-53-2026",
       "published_at": "2026-11-13T18:29:17.594Z",
       "observed_at": null,
-      "collected_at": "2027-01-02T00:11:53.877131+00:00",
+      "collected_at": "2027-01-02T06:15:02.950094+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -3425,7 +3436,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-52-2026",
       "published_at": "2026-11-10T20:44:14.168Z",
       "observed_at": null,
-      "collected_at": "2027-01-02T00:11:53.877131+00:00",
+      "collected_at": "2027-01-02T06:15:02.950094+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -3458,7 +3469,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-prin-52-2026",
       "published_at": "2026-11-10T12:26:09.762Z",
       "observed_at": null,
-      "collected_at": "2027-01-02T00:11:53.877131+00:00",
+      "collected_at": "2027-01-02T06:15:02.950094+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -3491,7 +3502,7 @@
       "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-51-2026",
       "published_at": "2026-11-05T12:46:12.397Z",
       "observed_at": null,
-      "collected_at": "2027-01-02T00:11:53.877131+00:00",
+      "collected_at": "2027-01-02T06:15:02.950094+00:00",
       "status": "active",
       "severity": "unknown",
       "geography": {
@@ -3515,6 +3526,39 @@
       ]
     },
     {
+      "id": "risk:9ff6c2501e8c84d3",
+      "schema_version": "1.0",
+      "risk_theme": "natural_and_environmental_hazards",
+      "risk_domain": "other",
+      "hazard": "earthquake",
+      "source": "USGS Earthquake Hazards Program",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/feed/",
+      "published_at": null,
+      "observed_at": "2027-01-02T04:35:58.015000+00:00",
+      "collected_at": "2027-01-02T06:15:02.950094+00:00",
+      "status": "active",
+      "severity": "moderate",
+      "geography": {
+        "scope": "international"
+      },
+      "confidence": "high",
+      "description": "M5.1 earthquake: Southwest Indian Ridge.",
+      "change_type": "new",
+      "raw_reference": null,
+      "tags": [],
+      "source_record_id": "us7000u9uc",
+      "source_native_status": null,
+      "priority_model_version": "1.0",
+      "priority_score": 30,
+      "priority_band": "moderate",
+      "priority_basis": [
+        "severity:moderate",
+        "freshness:current",
+        "confidence:high",
+        "scope:international"
+      ]
+    },
+    {
       "id": "risk:2e1f945d920980d3",
       "schema_version": "1.0",
       "risk_theme": "natural_and_environmental_hazards",
@@ -3524,7 +3568,7 @@
       "source_url": "https://earthquake.usgs.gov/earthquakes/feed/",
       "published_at": null,
       "observed_at": "2027-01-01T22:43:33.385000+00:00",
-      "collected_at": "2027-01-02T00:11:53.877131+00:00",
+      "collected_at": "2027-01-02T06:15:02.950094+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
@@ -3538,11 +3582,11 @@
       "source_record_id": "us7000u9tn",
       "source_native_status": null,
       "priority_model_version": "1.0",
-      "priority_score": 30,
+      "priority_score": 27,
       "priority_band": "moderate",
       "priority_basis": [
         "severity:moderate",
-        "freshness:current",
+        "freshness:recent",
         "confidence:high",
         "scope:international"
       ]
@@ -3557,7 +3601,7 @@
       "source_url": "https://earthquake.usgs.gov/earthquakes/feed/",
       "published_at": null,
       "observed_at": "2027-01-01T20:35:32.406000+00:00",
-      "collected_at": "2027-01-02T00:11:53.877131+00:00",
+      "collected_at": "2027-01-02T06:15:02.950094+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
@@ -3571,11 +3615,11 @@
       "source_record_id": "us7000u9t0",
       "source_native_status": null,
       "priority_model_version": "1.0",
-      "priority_score": 30,
+      "priority_score": 27,
       "priority_band": "moderate",
       "priority_basis": [
         "severity:moderate",
-        "freshness:current",
+        "freshness:recent",
         "confidence:high",
         "scope:international"
       ]
@@ -3590,7 +3634,7 @@
       "source_url": "https://earthquake.usgs.gov/earthquakes/feed/",
       "published_at": null,
       "observed_at": "2027-01-01T06:54:15.215000+00:00",
-      "collected_at": "2027-01-02T00:11:53.877131+00:00",
+      "collected_at": "2027-01-02T06:15:02.950094+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
@@ -3623,7 +3667,7 @@
       "source_url": "https://earthquake.usgs.gov/earthquakes/feed/",
       "published_at": null,
       "observed_at": "2027-01-01T06:44:49.406000+00:00",
-      "collected_at": "2027-01-02T00:11:53.877131+00:00",
+      "collected_at": "2027-01-02T06:15:02.950094+00:00",
       "status": "active",
       "severity": "moderate",
       "geography": {
@@ -3656,7 +3700,7 @@
       "source_url": "https://www.swpc.noaa.gov/",
       "published_at": null,
       "observed_at": null,
-      "collected_at": "2027-01-02T00:11:53.877131+00:00",
+      "collected_at": "2027-01-02T06:15:02.950094+00:00",
       "status": "monitoring",
       "severity": "unknown",
       "geography": {
@@ -3689,7 +3733,7 @@
       "source_url": "https://www.neso.energy/data-portal",
       "published_at": null,
       "observed_at": null,
-      "collected_at": "2027-01-02T00:11:53.877131+00:00",
+      "collected_at": "2027-01-02T06:15:02.950094+00:00",
       "status": "monitoring",
       "severity": "unknown",
       "geography": {
